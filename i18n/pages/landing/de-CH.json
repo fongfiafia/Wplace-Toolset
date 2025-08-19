@@ -1,0 +1,961 @@
+{
+  "template": "wplace-live-guide",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Wplace live Guide",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Guide"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Bild zu Pixel",
+          "url": "/image-to-pixel-wplace"
+        },
+        {
+          "title": "In Wplace suäche",
+          "url": "/search-in-wplace"
+        },
+        {
+          "title": "Farbe-Palettä",
+          "url": "/wplace-colors-palette"
+        },
+        {
+          "title": "Blue Marble",
+          "url": "/blue-marble"
+        },
+        {
+          "title": "Blog",
+          "url": "/posts"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "De komplett Guide für Wplace.live - Tool, Ressource & Skript",
+    "highlight_text": "Komplett Guide",
+    "description": "Meister Wplace.live mit üsem umfassende Guide mit essentielle Tool, Browser-Erwiiterige und Automatisierigs-Skript. Schöpfe s volle Potenzial vo dere kollaborative Pixel-Art-Plattform us mit Experte-Tutorials, Community-Ressource und allem, was bruuchsch, um atemberaubendi Pixel-Kunst z'erschaffe.",
+    "announcement": {
+      "label": "Gratis",
+      "title": "🎨 Bild zu Pixel-Tool",
+      "url": "/image-to-pixel-wplace"
+    },
+    "buttons": [
+      {
+        "title": "Wplace.live bsueche",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "variant": "default"
+      },
+      {
+        "title": "Bild zu Pixel",
+        "url": "/image-to-pixel-wplace",
+        "target": "_blank",
+        "variant": "outline"
+      },
+      {
+        "title": "In Wplace suäche",
+        "url": "/search-in-wplace",
+        "target": "_blank",
+        "variant": "outline"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Was isch Wplace.live",
+    "label": "Iiführig",
+    "description": "Wplace.live isch e kollaborativi Pixel-Art-Wäbsite, wo de all 30 Sekunde e Pixel uf e Wältcharte setze chasch. Die innovativi Plattforme isch e spirituelle Nochfolger vo Reddit's r/Place und het e gigantischs 4 Billione Pixel gross Canvas, wo uf e interaktivi Wältcharte gleit isch.",
+    "image": {
+      "src": "https://www.youtube.com/watch?v=xOXtd-WzRxA"
+    },
+    "items": [
+      {
+        "title": "Echtzyt-Kollaboration",
+        "description": "Mool zäme mit Millione vo Nutze uf de ganze Wält uf emene beständige Canvas, wo Google Maps mit de Funktionalität vo MS Paint kombiniert.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Strategischs Gschpil",
+        "description": "Fang mit 30 Pixel aa, bechum all 30 Sekunde ein zrugg. Schaff mit andere zäme, um grossi Kunstwärk z'erschaffe und dini Kreatione z'bschiitze.",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Globali Leinwand",
+        "description": "Entdeck Kunstwärk vo de ganze Wält - vo Hannibal-Zitat in Florenz bis zu Fallout-Hommage in Las Vegas.",
+        "icon": "MdExplore"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Wie me Wplace.live schpilt",
+    "label": "Wie me schpilt",
+    "description": "Befolg die eifache Schritt, um dini Pixel-Art-Reis uf de kollaborative Leinwand z'starte.",
+    "items": [
+      {
+        "title": "Uf d'Leinwand zuegriffe",
+        "description": "Bsuech wplace.live i dim Browser - s'isch kei Download nötig. Erforsch die gigantisch 4 Billione Pixel gross Wältcharte-Leinwand und lueg di atemberaubendi Kunstwärk vo Nutze us de ganze Wält aa.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "D'Regele verstaa",
+        "description": "Fang mit 30 Pixel aa, setz all 30 Sekunde ein. Di Pixel-Pool wird grösser, wenn meh schpilsch, aber de Cooldown blibt konstant. Plan dini Strategie sorgfältig!",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Zämeschaffe & Erschaffe",
+        "description": "Tritt Discord-Communitys bi, koordinier di mit andere Künstler und mach bi grossi Projekt mit. Bruuch Vorlage und Automatisierigs-Tool, um wunderbari kollaborativi Kunst z'erschaffe.",
+        "icon": "MdGroups"
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Wplace.live Tip & Strategie",
+    "description": "Meister Wplace.live mit dene Profi-Tip und verbesser dis Pixel-Art-Gschpil:",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Schnell-Zeichne-Technik",
+        "description": "Halt d'Leertaste gedrückt, während de de Cursor über d'Charte bewegsch, um Pixel schneller z'zeiche. Die Technik isch essenziell für grösseri Projekt und zum di Kunstwärk z'bschiitze."
+      },
+      {
+        "title": "Bruuch Vorlage-Overlay",
+        "description": "Installier Browser-Erwiiterige wie Blue Marble, um Vorlage uf d'Leinwand z'lege. Das hilfft, präzisi, komplexi Design z'erschaffe und Team-Projekt z'koordinierä."
+      },
+      {
+        "title": "Strategischi Positionierig",
+        "description": "Wähl Standört gschickt us - beliebte Gägend werde schnäll übermalt. Zieh entlegeni Ort für permanenti Kunst i Betracht oder koordinier di mit Communitys für de Schutz."
+      },
+      {
+        "title": "Community-Koordination",
+        "description": "Tritt Discord-Server und Reddit-Communitys bi, um bi grossi kollaborativi Projekt mitzmache. Timing und Teamwork sind de Schlüssel für erfolgrichi Pixel-Chrieg!"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Atemberaubendi Pixel-Art, wo mit em Wplace live Guide erschaffe worde isch",
+    "description": "Entdeck unglaubliche kollaborativi Kunstwärk und Community-Projekt.",
+    "items": [
+      {
+        "title": "Pixel-Art-Meischterwärk",
+        "description": "Kollaborativi Community-Kunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Digitali Landschaft",
+        "description": "Grossi Umwält-Kunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Figurä-Galerie",
+        "description": "Community-Figurä-Kreatione",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Abstrakti Muster",
+        "description": "Geometrischi und abstrakti Kunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Logo-Nochebildig",
+        "description": "Marke- und Logo-Pixel-Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Gaming-Hommage",
+        "description": "Video-Gschpil-Figurä-Kunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Fahne-Mosaik",
+        "description": "Internationali Fahne-Aastellige",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Meme-Kultur",
+        "description": "Internet-Meme-Pixel-Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Community-Event",
+        "description": "Bsunderi Event-Fyrige",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      }
+    ]
+  },
+  "rules": {
+    "name": "rules",
+    "label": "Community-Richtlinie",
+    "title": "Wplace.live Regele",
+    "description": "Befolg die Community-Richtlinie, um e positivs und kreatives Umfäld für alli Künstler z'erhalte.",
+    "items": [
+      {
+        "title": "Kunstwärk nid eifach zuefällig übermale",
+        "description": "Mal nid eifach über anderi Kunstwärk mit zuefällige Farbe oder Muster, nume zum s'verhunze. Respektier d'Arbet vo andere Künstler.",
+        "icon": "RiBrushFill",
+        "label": "dont"
+      },
+      {
+        "title": "Kei unpassendi Inhält",
+        "description": "Kei +18 oder Hassgruppä-bezogeni Bild sind erlaubt. Halt d'Leinwand familiefreundlich und inklusiv.",
+        "icon": "RiProhibitedLine",
+        "label": "dont"
+      },
+      {
+        "title": "Kei unpassendi Wärbsite-Referenze",
+        "description": "Referenzier kei unpassendi Wärbsite oder schädlichi Inhält in dine Pixel-Art-Kreatione.",
+        "icon": "RiLinkUnlink",
+        "label": "dont"
+      },
+      {
+        "title": "Eis Konto pro Person",
+        "description": "Mal nid mit meh als eim Konto. Jede söll nume sis eigä Konto bruuche.",
+        "icon": "RiUserFill",
+        "label": "dont"
+      },
+      {
+        "title": "Kei automatisierte Bot",
+        "description": "D'Nutzig vo Bot isch nid erlaubt. Alli Pixel setze söll vo echte Nutze manuell gmacht werde.",
+        "icon": "RiRobot2Line",
+        "label": "dont"
+      },
+      {
+        "title": "Personeligi Date bschiitze",
+        "description": "D'Veröffentlig vo de personale Date vo andere Nutze isch nid erlaubt. Respektier d'Privatsphäre und d'Anonymität.",
+        "icon": "RiShieldUserLine",
+        "label": "dont"
+      },
+      {
+        "title": "Bestehendi Kunstwärk ergänze",
+        "description": "S'Übermale vo andere Kunstwärk, um sie z'ergänze oder e neui kollaborativi Zeichnig z'erschaffe, isch erlaubt und erwünscht.",
+        "icon": "RiPaletteFill",
+        "label": "do"
+      },
+      {
+        "title": "Politische Inhalt grieffe isch erlaubt",
+        "description": "S'Grieffe vo politische Parteifahne oder Porträt vo Politiker isch als Teil vo de kreative Uusdruckswiis erlaubt.",
+        "icon": "RiFlagFill",
+        "label": "do"
+      }
+    ]
+  },
+  "store": {
+    "name": "store",
+    "label": "Virtuelle Shop",
+    "title": "Wplace.live Shop: Droplets-Währig & Pixel-Art-Gegeständ",
+    "description": "Entdeck s'Wplace.live-Shop-System mit de virtuele Währig Droplets. Kauf Farb-Charge, Profilbild, Länderfahne und verbesser dis Pixel-Art-Erlebnis uf de Wältcharte-Leinwand.",
+    "buttons": [
+      {
+        "title": "Droplets verdiene"
+      },
+      {
+        "title": "Itäms-Shop"
+      },
+      {
+        "title": "Profil"
+      },
+      {
+        "title": "Länderfahne"
+      }
+    ],
+    "items": [
+      {
+        "title": "Pixel male",
+        "description": "Verdien 1 Droplet für jede Pixel, wo uf de Wplace.live Wältcharte-Leinwand molisch",
+        "icon": "RiBrushFill",
+        "label": "earning"
+      },
+      {
+        "title": "Level uufstiege",
+        "description": "Bechum jedes Mal 500 Droplets-Bonus, wenn bi Wplace.live e Level uufstigsch",
+        "icon": "RiTrophyFill",
+        "label": "earning"
+      },
+      {
+        "title": "Droplets kaufe",
+        "description": "Kauf Droplets mit 6 verschidene Priisstuufene ($5-$100), im Schnitt 5000 Droplets pro $1, höcheri Paket bötet Bonus-Währig",
+        "icon": "RiShoppingCartFill",
+        "label": "earning"
+      },
+      {
+        "title": "+5 Max. Charge",
+        "description": "Erhöhe dini maximali Farb-Charge-Kapazität für längeri Pixel-Art-Sessione",
+        "icon": "RiBatteryChargeFill",
+        "label": "store"
+      },
+      {
+        "title": "+30 Farb-Charge",
+        "description": "Lade di Farbvorrät uuf, um wiiterhi Pixel-Art uf Wplace.live z'erschaffe",
+        "icon": "RiRefreshFill",
+        "label": "store"
+      },
+      {
+        "title": "Profilbild",
+        "description": "Lade dis eigä 16x16 Pixel-Avatar uuf und zeigs uf Wplace.live.",
+        "icon": "RiUser3Fill",
+        "label": "profile"
+      },
+      {
+        "title": "Landesfahnä",
+        "description": "Zeig dini Landesfahnä näbe dim Nutzernamä ah und bechum 10% vo de Farb-Charge zrugg, wenn Pixel-Art in Regiooene erschaffsch, wo zu dim kauftä Landesfahnä passe",
+        "icon": "RiFlagFill",
+        "label": "flag"
+      }
+    ],
+    "currency": {
+      "title": "Droplets-Währig",
+      "subtitle": "Virtuelli Währig für Wplace.live",
+      "description": "Droplets sind di wichtigsti virtuelli Währig i Wplace.live, wo brucht wird, um Itäms z'kaufe und dis Pixel-Mool-Erlebnis uf de Wältcharte-Leinwand z'verbessere."
+    },
+    "pricing": {
+      "droplets_suffix": " Droplets",
+      "earning_prefix": "+",
+      "cost_prefix": ""
+    },
+    "messages": {
+      "no_items": "I dere Kategori sind no kei Itäms verfiegbar.",
+      "cta_message": "Fang aa Droplets z'verdiene und verbesser dis Pixel-Art-Erlebnis!"
+    }
+  },
+  "community": {
+    "name": "community",
+    "label": "Community",
+    "title": "Tritt de Wplace.live Community bi",
+    "description": "Vernetzed di mit Tausende vo Pixel-Künstler vo de ganze Wält. Teilet eui Kreatione, bechömed Hilf, meldet Fehler und mached bi Community-Event uf verschidene Plattforme mit.",
+    "items": [
+      {
+        "title": "Discord-Server",
+        "description": "Tritt üsere aktive Discord-Community bi für Echtzyt-Chat, Hilf und Community-Event",
+        "icon": "RiDiscordFill",
+        "url": "https://discord.gg/nKyDX9JhMT",
+        "target": "_blank",
+        "label": "discord"
+      },
+      {
+        "title": "Reddit-Community",
+        "description": "Stöber Dskussione dure, teilet Kunstwärk und blibet uf üsem Subreddit uf em neischte Stand",
+        "icon": "RiRedditFill",
+        "url": "https://www.reddit.com/r/WplaceLive/",
+        "target": "_blank",
+        "label": "reddit"
+      },
+      {
+        "title": "Fehlermeldige",
+        "description": "Meldet Fehler und fraget Funktionä ah, um Wplace.live für alli z'verbessere",
+        "icon": "RiBugFill",
+        "url": "https://www.reddit.com/r/WplaceLive/comments/1lhzmmq/bug_reports_and_feature_requests/",
+        "target": "_blank",
+        "label": "feedback"
+      },
+      {
+        "title": "Instagram",
+        "description": "Folget üs für visuelle Updates, bsunderi Kunstwärk und Inblicke hinger d'Kulisse",
+        "icon": "RiInstagramFill",
+        "url": "https://www.instagram.com/wplace.live/",
+        "target": "_blank",
+        "label": "instagram"
+      }
+    ],
+    "platforms": {
+      "discord": "Live-Chat",
+      "reddit": "Dskussione",
+      "feedback": "Fehlermeldige",
+      "instagram": "Visuelli Updates",
+      "join_title": "Tritt üsere wachsendä Community bi",
+      "join_description": "Vernetzed di mit Tausende vo Pixel-Künstler, teilet eui Kreatione, bechömed Hilf und mached bi Community-Event mit. Egal öb de Afänger oder Experte bisch, alli sind willkomme!",
+      "join_discord": "Discord biiträte",
+      "browse_reddit": "Reddit dureblättere",
+      "cta_message": "Wär Teil vo de kreativschte Pixel-Art-Community!"
+    }
+  },
+  "colors": {
+    "name": "colors",
+    "label": "Wpalce.live Farbe-Palettä",
+    "title": "Wplace.live Farbe-Palettä: Alli verfüegbare Farbe",
+    "description": "Erforsch di komplett Sammlig vo Farbe, wo uf Wplace.live verfüegbar isch. Wähl us de gratis Farbe oder schalt mit Droplets-Währig Premium-Optionä frei.",
+    "items": [
+      {
+        "title": "Schwarz",
+        "description": "#000000",
+        "label": "free"
+      },
+      {
+        "title": "Dunkelgrau",
+        "description": "#3c3c3c",
+        "label": "free"
+      },
+      {
+        "title": "Grau",
+        "description": "#787878",
+        "label": "free"
+      },
+      {
+        "title": "Hellgrau",
+        "description": "#d2d2d2",
+        "label": "free"
+      },
+      {
+        "title": "Wyss",
+        "description": "#ffffff",
+        "label": "free"
+      },
+      {
+        "title": "Tiefrot",
+        "description": "#600018",
+        "label": "free"
+      },
+      {
+        "title": "Rot",
+        "description": "#ed1c24",
+        "label": "free"
+      },
+      {
+        "title": "Orange",
+        "description": "#ff7f27",
+        "label": "free"
+      },
+      {
+        "title": "Gold",
+        "description": "#f6aa09",
+        "label": "free"
+      },
+      {
+        "title": "Gälb",
+        "description": "#f9dd3b",
+        "label": "free"
+      },
+      {
+        "title": "Hellgälb",
+        "description": "#fffabc",
+        "label": "free"
+      },
+      {
+        "title": "Dunkelgrüen",
+        "description": "#0eb968",
+        "label": "free"
+      },
+      {
+        "title": "Grüen",
+        "description": "#13e67b",
+        "label": "free"
+      },
+      {
+        "title": "Hellgrüen",
+        "description": "#87ff5e",
+        "label": "free"
+      },
+      {
+        "title": "Dunkel-Teal",
+        "description": "#0c816e",
+        "label": "free"
+      },
+      {
+        "title": "Teal",
+        "description": "#10ae82",
+        "label": "free"
+      },
+      {
+        "title": "Hell-Teal",
+        "description": "#13e1be",
+        "label": "free"
+      },
+      {
+        "title": "Cyan",
+        "description": "#60f7f2",
+        "label": "free"
+      },
+      {
+        "title": "Dunkelblau",
+        "description": "#28509e",
+        "label": "free"
+      },
+      {
+        "title": "Blau",
+        "description": "#4093e4",
+        "label": "free"
+      },
+      {
+        "title": "Indigo",
+        "description": "#6b50f6",
+        "label": "free"
+      },
+      {
+        "title": "Hell-Indigo",
+        "description": "#99b1fb",
+        "label": "free"
+      },
+      {
+        "title": "Dunkel-Lila",
+        "description": "#780c99",
+        "label": "free"
+      },
+      {
+        "title": "Lila",
+        "description": "#aa38b9",
+        "label": "free"
+      },
+      {
+        "title": "Hell-Lila",
+        "description": "#e09ff9",
+        "label": "free"
+      },
+      {
+        "title": "Dunkel-Rosa",
+        "description": "#cb007a",
+        "label": "free"
+      },
+      {
+        "title": "Rosa",
+        "description": "#ec1f80",
+        "label": "free"
+      },
+      {
+        "title": "Hell-Rosa",
+        "description": "#f38da9",
+        "label": "free"
+      },
+      {
+        "title": "Dunkelbruun",
+        "description": "#684634",
+        "label": "free"
+      },
+      {
+        "title": "Bruun",
+        "description": "#95682a",
+        "label": "free"
+      },
+      {
+        "title": "Beige",
+        "description": "#f8b277",
+        "label": "free"
+      },
+      {
+        "title": "Transparent",
+        "description": "transparent",
+        "label": "free"
+      },
+      {
+        "title": "Mittelgrau",
+        "description": "#aaaaaa",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkelrot",
+        "description": "#a50e1e",
+        "label": "paid"
+      },
+      {
+        "title": "Hellrot",
+        "description": "#fa8072",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkelorange",
+        "description": "#e45c1a",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkelgoldrute",
+        "description": "#9c8431",
+        "label": "paid"
+      },
+      {
+        "title": "Goldrute",
+        "description": "#c5ad31",
+        "label": "paid"
+      },
+      {
+        "title": "Hellgoldrute",
+        "description": "#e8d45f",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Olive",
+        "description": "#4a6b3a",
+        "label": "paid"
+      },
+      {
+        "title": "Olive",
+        "description": "#5a944a",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Olive",
+        "description": "#84c573",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Cyan",
+        "description": "#0f799f",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Cyan",
+        "description": "#bbfaf2",
+        "label": "paid"
+      },
+      {
+        "title": "Hellblau",
+        "description": "#7dc7ff",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Indigo",
+        "description": "#4d31b8",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Schieferblau",
+        "description": "#4a4284",
+        "label": "paid"
+      },
+      {
+        "title": "Schieferblau",
+        "description": "#7a71c4",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Schieferblau",
+        "description": "#b5aef1",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Pfirsich",
+        "description": "#9b5249",
+        "label": "paid"
+      },
+      {
+        "title": "Pfirsich",
+        "description": "#d18078",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Pfirsich",
+        "description": "#fab6a4",
+        "label": "paid"
+      },
+      {
+        "title": "Hellbruun",
+        "description": "#dba463",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Lohfarbe",
+        "description": "#7b6352",
+        "label": "paid"
+      },
+      {
+        "title": "Lohfarbe",
+        "description": "#9c846b",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Lohfarbe",
+        "description": "#d6b594",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Beige",
+        "description": "#d18051",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Beige",
+        "description": "#ffc5a5",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Stei",
+        "description": "#6d643f",
+        "label": "paid"
+      },
+      {
+        "title": "Stei",
+        "description": "#948c6b",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Stei",
+        "description": "#cdc59e",
+        "label": "paid"
+      },
+      {
+        "title": "Dunkel-Schiefer",
+        "description": "#333941",
+        "label": "paid"
+      },
+      {
+        "title": "Schiefer",
+        "description": "#6d758d",
+        "label": "paid"
+      },
+      {
+        "title": "Hell-Schiefer",
+        "description": "#b3b9d1",
+        "label": "paid"
+      }
+    ],
+    "colors": {
+      "free_tab": "Gratis Farbe",
+      "paid_tab": "Premium-Farbe",
+      "free_count": "Gratis Farbe",
+      "paid_count": "Premium-Farbe",
+      "free_title": "Gratis Wplace.live Farbe",
+      "free_description": "Für alli Nutze ohni Zahlige verfüegbar",
+      "paid_title": "Premium Wplace.live Farbe",
+      "paid_description": "Mit Droplets-Währig freischalte für meh Kreativität",
+      "info_title": "Kompletti Farb-Sammlig",
+      "info_description": "Entdeck s'vollständige Farbspektrum uf Wplace.live. Vo de grundlegende Gratis-Farbe bis zu de Premium-Optionä - findet de perfekt Farbton für dis Pixel-Art-Meischterwärk.",
+      "start_painting": "Aafange z'male",
+      "no_colors": "I dere Kategori sind kei Farbe verfiegbar.",
+      "cta_message": "Klick uf e Farb, um de Hex-Code z'kopiere!"
+    }
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Usfüehrlichi",
+    "title": "Was d'Schpiler über Wplace.live säged",
+    "description": "Lueg, was Community-Mitglied, wo Wplace.live mit üsne Tool verbesseret hend, säged.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Alex Rivera",
+        "label": "Digital-Künstler & Community-Leiter",
+        "description": "De Wplace live Guide het mini Aaschtellig zu kollaborativer Pixel-Art revolutioniert. D'Automatisierigs-Tool hend mer Stundä bi grosse Projekt gschiiteret, und d'Community-Funktione hend mer gholfe, fantastischi Gruppe-Kunstwärk z'organisiere!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-1.png"
+        }
+      },
+      {
+        "title": "Maya Chen",
+        "label": "Game-Entwickleri & Pixel-Art-Enthusiastin",
+        "description": "De Bild-Konverter isch unglaublich! Ich chann mini Konzäpt im Nu i Pixel-Art für Wplace.live umwandle. D'Farbe-Palettä-Tool hilffed mer, Konsischtänz i allne mine Projekt z'erhalte.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-2.png"
+        }
+      },
+      {
+        "title": "Jordan Smith",
+        "label": "Community-Organisator",
+        "description": "Grossi kollaborativi Projekt z'verwalte isch mit em Wplace live Guide so vill eifacher worde. D'Planigs-Tool und d'Automatisierigs-Skript hilfed, Hunderte vo Mitwirkende nahtlos z'koordinierä.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-3.png"
+        }
+      },
+      {
+        "title": "Luna Park",
+        "label": "Kunstschüäleri & Niikömmlingi",
+        "description": "Als Neuling i de Pixel-Art sind d'Tutorials und Guide unbezahlbar gsi. I bi i nur wenige Wuche vom komplette Afänger zumene Mitwirkende an grosse Community-Projekt worde!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-4.png"
+        }
+      },
+      {
+        "title": "Sam Wilson",
+        "label": "Professionelle Künstler",
+        "description": "D'Leinwand-Navigation und d'Koordinaten-Tool sind Game-Changer für präzisi Arbet. Ich chann detaillierti Kunstwärk mitere Genauigkeit erschaffe, wo ich ufere so grosse Leinwand nie für möglich ghalte hätti.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-5.png"
+        }
+      },
+      {
+        "title": "Zoe Martinez",
+        "label": "Creative Director",
+        "description": "D'Community-Projekt-Funktione hend üses Team wie nie zuvor zämegschweisst. Mir hend mit de Planigs- und Koordinierigs-Tool einigi vo üsne beschte kollaborative Wärk erschaffe.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Häufigi Gstellti Frage zu Wplace.live",
+    "description": "Alles, was me über d'kollaborativ Pixel-Art-Plattform wüsse muess.",
+    "items": [
+      {
+        "title": "Was isch Wplace.live?",
+        "description": "Wplace.live isch e kollaborativi Pixel-Art-Plattform, wo d'Nutze Pixel uf e gmeinsami digitali Leinwand setze chönd, um zäme Kunstwärk z'erschaffe. S'het e riesigi Leinwand, wo uf e Wältcharte gleit isch, uf dere Millione vo Nutze i Echtzyt zämeschaffe."
+      },
+      {
+        "title": "Wie chumm i dezuä?",
+        "description": "Bsuech eifach wplace.live i dim Webbrowser und fang aa, Pixel uf d'Leinwand z'setze. Kei Registrierig oder bsunderi Software isch nötig. Wähl zuerst en Ort uf de Charte und zoom in, bis es e gwüsse Zoom-Level het, wähl den e verfüegbari Farb und klick dört hi, wo male willsch."
+      },
+      {
+        "title": "Isch Wplace.live gratis?",
+        "description": "Di meischte Funktione uf Wplace.live sind gratis, aber e Teil vo de Pixelfarbe muess me zahle, um sie freizschalte. Me chann zahle, um meh Farbe z'überchoh und e verbesserts Erlebnis mit de Premium-Funktione z'ha."
+      },
+      {
+        "title": "Wie chann i uf Wplace.live schneller male?",
+        "description": "Halt d'LEERTASTE gedrückt und beweg de Cursor über d'Charte, um schneller z'male. Die Technik isch essenziell für grösseri Projekt und wenn e grösseri Flächi schnäll bedeckt werde muess."
+      },
+      {
+        "title": "Chann i zruggneh oder lösche, was i gmolä han?",
+        "description": "Ja, de chasch de Radiergummi bruuche, um Pixel z'entferne. Nachdäm de de Radiergummi gwählt hesch, klick uf de Pixel, wo lösche willsch. Zum schneller lösche, chasch au d'LEERTASTE gedrückt halte und de Cursor über d'Charte bewege."
+      },
+      {
+        "title": "Was isch d'Wplace.live-Leaderboard?",
+        "description": "Wplace.live het e Leaderboard, wo d'Schpiler, Allianze, Länder und Regione uf Grundlag vo de Aazahl vo de gmolte Pixel rangiert. D'Rankinge chönd für verschideni Zytperiode aagzeigt werde, wie zum Biischpil täglich, wöchelich, mönetlich und allzyt."
+      },
+      {
+        "title": "Was bedütet de Knopf 'Zoom in to see the pixels'?",
+        "description": "Wplace.live brucht OpenStreetMap-Zoom-Stufe vo 1-19. De Knopf 'Zoom in to see the pixels' springt uf Zoom-Stufe 10. Under de Stufe 10 isch Pixel-Art nid sichtbar, aber über de Stufe 10 chasch d'Pixel-Kunst sehn, wo uf d'Leinwand gleit isch."
+      },
+      {
+        "title": "Warum gsehni Server-Fehlermeldige?",
+        "description": "Fehlermeldige wie 'Kei Internetzugang' oder 'Server sind offline' erscheined typisch, wenn Wplace.live e hochi Traffic-Belastig oder temporäri Wartig het. Überprüef zuerst dini Internetverbindig, wart den e paar Minutä und erfrisch d'Sitä."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Erforsch Wplace.live jetz sofort",
+    "description": "Tauch i di kollaborativ Wält vo Wplace.live ii mit üsem komplettä Guide.",
+    "buttons": [
+      {
+        "title": "Wplace.live bsueche",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Wplace live Guide",
+      "description": "Dis umfassende Handbuech zu Wplace.live - de kollaborative Pixel-Art-Plattform. Zuegang zu Tool, Tutorials, Skript und Community-Ressource.",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Guide"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Wplace live Guide All rights reserved.",
+    "nav": {
+      "items": [
+        {
+          "title": "Aafangä",
+          "children": [
+            {
+              "title": "Was isch Wplace.live",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "Wie me Wplace.live schpilt",
+              "url": "/#benefit",
+              "target": "_self"
+            },
+            {
+              "title": "Fortgschrittäni Tip & Strategie",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Regele",
+              "url": "/#rules",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Shop",
+              "url": "/#store",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Farbe-Palettä",
+              "url": "/#colors",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Tool & Ressource",
+          "children": [
+            {
+              "title": "Bild zu Pixel Wplace",
+              "url": "/image-to-pixel-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Farbe-Palettä",
+              "url": "/wplace-colors-palette",
+              "target": "_self"
+            },
+            {
+              "title": "In Wplace suäche",
+              "url": "/search-in-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Blue Marble",
+              "url": "/blue-marble",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Community & Support",
+          "children": [
+            {
+              "title": "Wplace.live Community biiträte",
+              "url": "/#community",
+              "target": "_self"
+            },
+            {
+              "title": "Schpiler-Usfüehrige",
+              "url": "/#testimonial",
+              "target": "_self"
+            },
+            {
+              "title": "Häufigi Frage",
+              "url": "/#faq",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Statischtik",
+              "url": "/#stats",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Datäschutziirichtlinie",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Nutzigsbedingige",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "badge": "Wplace Araçları - Resimden Piksele",
+  "title": "Wplace Araçları – Wplace için Hızlı Resimden Pixel Art Dönüştürücü",
+  "description": "Resminizi Wplace araçlarıyla anında pixel art'a dönüştürün. Hızlı, cihaz üzerinde çalışan resimden piksele dönüşüm işlemi renkleri resmi Wplace paletine uyarlar. Ayarlanabilir piksel boyutu, ücretsiz/premium renk seçimi, üzerine gelince renk bilgisi gösteren canlı önizleme ve orijinal çözünürlükte PNG indirme özellikleriyle Wplace resimden piksele dönüştürücü.",
+  "buttons": {
+    "browse_tools": "Wplace Araçlarını Keşfet",
+    "join_community": "Wplace Topluluğuna Katıl"
+  },
+  "converter": {
+    "title": "Wplace Araçları - Resimden Piksele Dönüştürücü",
+    "description": "Resminizi Wplace araçlarıyla resmi Wplace renk eşlemesini kullanarak pixel art'a dönüştürün.",
+    "upload_label": "Resmi Piksele Dönüştür",
+    "controls": {
+      "scale": "Ölçek",
+      "zoom": "Yakınlaştırma",
+      "pixel_size": "Piksel Boyutu",
+      "saturation": "Doygunluk",
+      "remove_semi": "Yarı saydam pikselleri kaldır"
+    },
+    "palettes": {
+      "title": "Wplace Araçları Renk Paletleri",
+      "free_title": "Ücretsiz Renkler",
+      "free_select_all": "Tüm Ücretsiz Renkleri Seç",
+      "free_unselect_all": "Tüm Ücretsiz Renklerin Seçimini Kaldır",
+      "paid_title": "Ücretli Renkler (her biri 2000💧)",
+      "paid_select_all": "Tüm Ücretli Renkleri Seç",
+      "paid_unselect_all": "Tüm Ücretli Renklerin Seçimini Kaldır"
+    },
+    "actions": {
+      "download": "PNG İndir",
+      "copy": "Panoya Kopyala",
+      "go_wplace": "Wplace'a Git",
+      "reset": "Sıfırla"
+    },
+    "metrics": {
+      "render_time": "Oluşturma süresi"
+    },
+    "hover_tip": "Renk ve koordinatları önizlemek için üzerine gelin"
+  },
+  "cta": {
+    "title": "Wplace Araçlarıyla Wplace'da Boyamaya Hazır mısınız?",
+    "description": "Wplace araçlarıyla saniyeler içinde resmi piksele dönüştürün, resmi renklerle pixel-perfect PNG olarak dışa aktarın ve dünya haritasında boyamaya başlayın.",
+    "button": "Wplace.live'ı Ziyaret Edin"
+  },
+  "seo": {
+    "why": {
+      "title": "Neden Wplace Araçları - Wplace Resimden Piksele Aracını Kullanmalısınız?",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "Yıldırım hızında, cihaz üzerinde resimden piksele dönüşüm",
+          "description": "Wplace araçlarıyla istemci tarafında işleme - yükleme veya sunucu gidiş-dönüşü yok - orta boy resimler için genellikle milisaniyeler sürer."
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "Resmi Wplace Paleti Eşlemesi",
+          "description": "Her piksel Wplace araçlarıyla %100 Wplace uyumluluğu için resmi Wplace ücretsiz ve ücretli renklerine eşlenir."
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "Orijinal çözünürlükte dışa aktar",
+          "description": "Wplace araçları ile net bir Wplace resmi için görselin orijinal boyutunda şeffaf PNG indirin."
+        }
+      ]
+    },
+    "how": {
+      "title": "Wplace Araçları nasıl kullanılır - Wplace Görselden Piksele Aracı",
+      "steps": [
+        "Görselinizi piksel dönüştürücüsüne yükleyin (şeffaflık için PNG önerilir)",
+        "Wplace araçları ile Ücretsiz/Ücretli renkleri seçin (gerektiğinde Seç/Bırak arasında geçiş yapın)",
+        "Görsel doğru görünene kadar Piksel Boyutu, Ölçek ve Doygunluğu Wplace araçları ile ayarlayın",
+        "Önizlemede piksel dönüştürücüsünde renk + koordinatları kontrol etmek için imleci üzerine getirin",
+        "PNG indirin ve Wplace.live üzerinde Wplace araçları ile boyamaya başlayın"
+      ]
+    },
+    "faq": {
+      "title": "Wplace Araçları - Görselden Piksele SSS",
+      "items": [
+        {
+          "q": "Wplace araçlarından dışa aktarılan PNG yalnızca Wplace renklerini mi içerir?",
+          "a": "Evet. Wplace araçları seçtiğiniz resmi palete (ücretsiz/ücretli) dönüştürerek renklerin tam olarak eşleşmesini sağlar."
+        },
+        {
+          "q": "Wplace görselden piksele dönüştürücüde neden boş/şeffaf alanlar görüyorum?",
+          "a": "Tüm renkleri kaldırırsanız veya 'yarı saydam pikselleri kaldır' seçeneğini etkinleştirirseniz, bazı bölgeler tasarım gereği şeffaf kalabilir."
+        },
+        {
+          "q": "Wplace araçları hangi görsel türlerini destekler?",
+          "a": "PNG/JPEG/GIF/BMP gibi yaygın formatlar Wplace araçlarıyla çalışır. Şeffaf PNG en iyi sonuçlar için önerilir."
+        }
+      ]
+    }
+  }
+}

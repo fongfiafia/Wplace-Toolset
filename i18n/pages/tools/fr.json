@@ -1,0 +1,104 @@
+{
+  "badge": "Wplace Tools - Image en Pixel",
+  "title": "Wplace Tools – Convertisseur Rapide d'Image en Pixel Art pour Wplace",
+  "description": "Téléchargez et convertissez instantanément votre image en pixel art avec Wplace Tools. Traitement ultra-rapide directement sur votre appareil qui mappe les couleurs vers la palette officielle Wplace. Convertisseur d'image en pixels avec taille de pixel ajustable, choix de couleurs gratuites/premium, prévisualisation en direct avec info couleur au survol, et téléchargement en PNG à la résolution originale.",
+  "buttons": {
+    "browse_tools": "Explorer Wplace Tools",
+    "join_community": "Rejoindre la Communauté Wplace"
+  },
+  "converter": {
+    "title": "Wplace Tools - Convertisseur Image en Pixel",
+    "description": "Transformez votre image en pixel art avec Wplace Tools en utilisant le mappage de couleurs officiel Wplace.",
+    "upload_label": "Télécharger une Image à Convertir",
+    "controls": {
+      "scale": "Échelle",
+      "zoom": "Zoom",
+      "pixel_size": "Taille des Pixels",
+      "saturation": "Saturation",
+      "remove_semi": "Supprimer les pixels semi-transparents"
+    },
+    "palettes": {
+      "title": "Palettes de Couleurs Wplace Tools",
+      "free_title": "Couleurs Gratuites",
+      "free_select_all": "Tout Sélectionner",
+      "free_unselect_all": "Tout Désélectionner",
+      "paid_title": "Couleurs Payantes (2000💧 chacune)",
+      "paid_select_all": "Tout Sélectionner",
+      "paid_unselect_all": "Tout Désélectionner"
+    },
+    "actions": {
+      "download": "Télécharger PNG",
+      "copy": "Copier dans le Presse-papier",
+      "go_wplace": "Aller sur Wplace",
+      "reset": "Réinitialiser"
+    },
+    "metrics": {
+      "render_time": "Temps de rendu"
+    },
+    "hover_tip": "Survolez pour prévisualiser la couleur et les coordonnées"
+  },
+  "cta": {
+    "title": "Prêt à Peindre sur Wplace avec Wplace Tools ?",
+    "description": "Convertissez une image en pixels en quelques secondes avec Wplace Tools, exportez un PNG pixel-perfect avec les couleurs officielles, et commencez à peindre sur la carte du monde.",
+    "button": "Visiter Wplace.live"
+  },
+  "seo": {
+    "why": {
+      "title": "Pourquoi Utiliser Wplace Tools - Outil Image en Pixel ?",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "Conversion ultra-rapide directement sur l'appareil",
+          "description": "Rendu côté client avec Wplace Tools - aucun téléchargement ni aller-retour serveur - typiquement quelques millisecondes pour des images moyennes."
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "Mappage vers la Palette Officielle Wplace",
+          "description": "Chaque pixel est mappé aux couleurs gratuites ou payantes officielles Wplace pour une compatibilité 100% Wplace."
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "Contrôles Précis avec Wplace Tools",
+          "description": "Ajustez la taille des pixels, saturation, échelle et zoom de prévisualisation pour des résultats parfaits sur tout appareil."
+        },
+        {
+          "icon": "RiEyeLine",
+          "title": "Prévisualisation Live + Infos au Survol",
+          "description": "Inspectez la couleur exacte et les coordonnées sur le canvas avant export."
+        },
+        {
+          "icon": "RiDownloadLine",
+          "title": "Export à la Résolution Originale",
+          "description": "Téléchargez un PNG transparent à la taille native pour un rendu net sur Wplace."
+        }
+      ]
+    },
+    "how": {
+      "title": "Comment utiliser Wplace Tools - Outil image vers pixel",
+      "steps": [
+        "Téléchargez votre image dans le convertisseur de pixels (PNG recommandé pour la transparence)",
+        "Choisissez des couleurs gratuites/payantes avec les outils Wplace (activez/désactivez la sélection si nécessaire)",
+        "Ajustez la taille des pixels, l'échelle et la saturation avec les outils Wplace jusqu'à ce que le rendu soit correct",
+        "Survolez l'aperçu pour vérifier la couleur + les coordonnées dans le convertisseur image vers pixel",
+        "Téléchargez le PNG et commencez à peindre sur Wplace.live avec les outils Wplace"
+      ]
+    },
+    "faq": {
+      "title": "Wplace Tools - FAQ image vers pixel",
+      "items": [
+        {
+          "q": "Le PNG exporté depuis Wplace Tools ne contiendra-t-il que les couleurs Wplace ?",
+          "a": "Oui. Les outils Wplace quantifient vers la palette officielle que vous avez sélectionnée (gratuite/payante), garantissant des correspondances exactes de couleur."
+        },
+        {
+          "q": "Pourquoi vois-je des zones vides/transparentes dans le convertisseur image vers pixel de Wplace ?",
+          "a": "Si vous désélectionnez toutes les couleurs dans Wplace Tools ou activez 'supprimer les pixels semi-transparents', certaines zones peuvent rester transparentes par conception."
+        },
+        {
+          "q": "Quels types d'image sont pris en charge par Wplace Tools ?",
+          "a": "Les formats courants comme PNG/JPEG/GIF/BMP fonctionnent avec Wplace Tools. PNG avec transparence est recommandé pour de meilleurs résultats."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Wplace Aracı Arama - Wplace'te Bireysel Pikselleri veya Şehirleri Bul",
+  "subtitle": "Wplace aracı ile bir şehir veya yer girin, bir sonuç seçin, ardından Wplace arama aracını kullanarak paylaşılabilir bir wplace.live harita bağlantısı alın.",
+  "input_placeholder": "Şehir veya yer (örn. Tokyo, Eyfel Kulesi) - Wplace arama aracı",
+  "search_button": "Wplace Arama Aracı",
+  "select_hint": "Wplace aracı ile wplace.live bağlantısı oluşturmak için bir sonuç seçin",
+  "zoom_label": "Yakınlaştırma",
+  "result_label": "Wplace Arama Aracı Sonuçları",
+  "copy_link": "Wplace Bağlantısını Kopyala",
+  "open_link": "Wplace'ta Aç",
+  "copied": "Kopyalandı!",
+  "data_source": "Veri kaynağı: OpenStreetMap Nominatim. Lütfen kullanım politikasına uyun ve atıf bırakın.",
+  "seo": {
+    "meta_title": "Wplace Aracı – Wplace'te Bireysel Pikselleri veya Şehirleri Bul",
+    "meta_description": "Wplace'te bireysel piksellerin veya şehirlerin enlem/boylamını bulun, paylaşılabilir bir wplace.live harita bağlantısı oluşturun.",
+    "keywords": "wplace aracı, wplace arama aracı, wplace aracı şehir arama, wplace aracı piksel arama, wplace coğrafi kodlama, wplace harita bağlantısı, enlem boylam, nominatim, wplace arama"
+  },
+  "faq": {
+    "title": "Wplace Arama Aracı SSS",
+    "items": [
+      {
+        "q": "Wplace aracı ile koordinatları nasıl bulurum?",
+        "a": "Wplace arama aracına bir şehir veya yer girin, Ara'ya tıklayın, ardından koordinatlarını ve Wplace aracı kullanılarak oluşturulan bir wplace.live bağlantısını almak için bir sonuç seçin."
+      },
+      {
+        "q": "Wplace arama aracı hangi yakınlaştırma seviyelerini destekler?",
+        "a": "Wplace aracı 1–19 arası yakınlaştırma seviyelerini destekler. Wplace aracı şehir aramasında yakınlaştırmayı ayarlayın ve bağlantı otomatik olarak güncellenecektir."
+      },
+      {
+        "q": "Wplace aracında sorgularım saklanıyor mu?",
+        "a": "Hayır. İstekler doğrudan Nominatim'e gider; Wplace arama aracı aramalarınızı bir sunucuda saklamaz."
+      }
+    ]
+  },
+  "what": {
+    "title": "Wplace Arama Aracı Nedir",
+    "description": "Herhangi bir şehir veya yer için enlem/boylam bulan ve paylaşılabilir bir wplace.live harita bağlantısı oluşturan basit bir Wplace aracı. Wplace arama aracı, yerel aramanın mevcut olmadığı Wplace için bir yardımcı olarak tasarlanmıştır. Konum bulmak için Wplace aracı şehir aramasını veya hassas koordinatlar için Wplace aracı piksel aramasını kullanın."
+  },
+  "how": {
+    "title": "Wplace Arama Aracı Nasıl Çalışır",
+    "steps": [
+      "Wplace arama aracı kutusuna bir şehir, önemli bir yer veya adres girin",
+      "Wplace aracı şehir arama listesinden doğru sonucu seçin",
+      "Wplace aracında gerektiğinde yakınlaştır mayı ayarlayın",
+      "Wplace aracı kullanılarak oluşturulan wplace.live bağlantısını alın"
+    ]
+  },
+  "why": {
+    "title": "Bu Wplace Araç Aramasını Neden Kullanmalı?",
+    "bullets": [
+      "Resmi wplace.live arayüzü yerleşik bir konum arama özelliği sunmaz – Wplace aracı bu boşluğu doldurur",
+      "Bir şehri bulmak için dünya haritasında manuel gezinmek yavaş ve kesin değildir – Wplace şehir arama aracı daha hızlıdır",
+      "Wplace arama aracı size hızlı bir coğrafi kod + doğrudan wplace.live bağlantısı sağlar, böylece doğru noktaya anında gidebilirsiniz",
+      "Kesin koordinat bulma ve eşleme için Wplace piksel arama aracını kullanın"
+    ]
+  }
+}

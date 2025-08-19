@@ -1,0 +1,66 @@
+{
+  "header": {
+    "title": "Pixel Drawing for Wplace — Wplace Pixel Drawing Editor",
+    "subtitle": "Create pixel drawing, pixel art, and pixel drawing for wplace with the Wplace pixel drawing editor. Wplace makes it simple to design pixel drawing assets fast."
+  },
+  "seo": {
+    "meta_title": "Wplace Pixel Drawing — Pixel Drawing for Wplace",
+    "meta_description": "Create pixel drawing and pixel art for Wplace with our editor. Export PNGs, manage palettes, and build assets for Wplace.",
+    "keywords": "wplace, pixel drawing, pixel drawing for wplace, pixel art, wplace pixel art"
+  },
+  "tools": {
+    "title": "Tools",
+    "pencil": "Pencil",
+    "eraser": "Eraser"
+  },
+  "canvas": {
+    "title": "Canvas",
+    "gridSizeLabel": "Grid Size",
+    "gridSizeOptions": {
+      "16": "16x16",
+      "32": "32x32",
+      "64": "64x64"
+    },
+    "pixelSizeLabel": "Pixel Size",
+    "pixelSizeValue": "{{pixelSize}}px",
+    "showGrid": "Show Grid"
+  },
+  "actions": {
+    "title": "Actions",
+    "clear": "Clear",
+    "download": "Download",
+    "upload": "Upload"
+  },
+  "colors": {
+    "title": "Colors",
+    "freeColorsTitle": "Free Colors",
+    "premiumColorsTitle": "Premium Colors",
+    "premiumColorTooltip": "{{colorName}} (Premium)"
+  },
+  "gallery": {
+    "title": "Wplace Pixel Art Gallery",
+    "subtitle": "A curated gallery of pixel drawing examples for Wplace. Upload your own Wplace pixel drawing assets to showcase here.",
+    "images": [
+      { "url": "/images/gallery-1.png", "alt": "A pixel art sword created for Wplace" },
+      { "url": "/images/gallery-2.png", "alt": "A pixel art character created for Wplace" },
+      { "url": "/images/gallery-3.png", "alt": "A pixel art landscape created for Wplace" }
+    ]
+  },
+  "faq": {
+    "title": "FAQ — Pixel Drawing for Wplace",
+    "items": [
+      {
+        "question": "What is Wplace pixel drawing?",
+        "answer": "Wplace pixel drawing refers to pixel art assets formatted and optimized for Wplace integrations and projects."
+      },
+      {
+        "question": "How do I export pixel art for Wplace?",
+        "answer": "Use the Download button to export a PNG. Make sure to match the grid size required by your Wplace project."
+      },
+      {
+        "question": "Can I use premium palettes?",
+        "answer": "Yes — premium palettes include richer colors suitable for advanced Wplace pixel drawing."
+      }
+    ]
+  }
+}

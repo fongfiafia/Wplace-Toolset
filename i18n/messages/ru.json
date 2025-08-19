@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "title": "Wplace.live Руководство - Инструменты, Скрипты и Полное Введение",
+    "description": "Полное руководство по wplace.live с полезными инструментами, расширениями для браузеров, скриптами автоматизации и детальным введением. Улучшите свой опыт создания пиксельной графики с нашими комплексными ресурсами.",
+    "keywords": "руководство wplace.live, инструменты wplace, скрипты для пиксельной графики, расширения для браузеров, инструменты автоматизации, введение в wplace, ресурсы для пиксельной графики"
+  },
+  "user": {
+    "sign_in": "Войти",
+    "sign_out": "Выйти",
+    "credits": "Кредиты",
+    "api_keys": "API Ключи",
+    "my_orders": "Мои заказы",
+    "my_images": "Мои изображения",
+    "user_center": "Личный кабинет",
+    "admin_system": "Административная система"
+  },
+  "sign_modal": {
+    "sign_in_title": "Вход",
+    "sign_in_description": "Войдите в свой аккаунт",
+    "sign_up_title": "Регистрация",
+    "sign_up_description": "Создать аккаунт",
+    "email_title": "Email",
+    "email_placeholder": "Введите ваш email",
+    "password_title": "Пароль",
+    "password_placeholder": "Введите ваш пароль",
+    "forgot_password": "Забыли пароль?",
+    "or": "Или",
+    "continue": "Продолжить",
+    "no_account": "Нет аккаунта?",
+    "email_sign_in": "Войти с помощью Email",
+    "google_sign_in": "Войти через Google",
+    "github_sign_in": "Войти через GitHub",
+    "close_title": "Закрыть",
+    "cancel_title": "Отмена"
+  },
+  "my_orders": {
+    "title": "Мои заказы",
+    "description": "заказы, оплаченные через Wplace.live Guide.",
+    "no_orders": "Заказы не найдены",
+    "tip": "",
+    "activate_order": "Активировать заказ",
+    "actived": "Активирован",
+    "join_discord": "Присоединиться к Wplace Discord",
+    "read_docs": "Прочитать руководство Wplace",
+    "table": {
+      "order_no": "Номер заказа",
+      "email": "Email",
+      "product_name": "Название товара",
+      "amount": "Сумма",
+      "paid_at": "Дата оплаты",
+      "github_username": "Имя пользователя GitHub",
+      "status": "Статус"
+    }
+  },
+  "my_credits": {
+    "title": "Мои кредиты",
+    "left_tip": "осталось кредитов: {left_credits}",
+    "no_credits": "Нет записей о кредитах",
+    "recharge": "Пополнить",
+    "table": {
+      "trans_no": "Номер транзакции",
+      "trans_type": "Тип транзакции",
+      "credits": "Кредиты",
+      "updated_at": "Обновлено",
+      "status": "Статус"
+    }
+  },
+  "blog": {
+    "title": "Блог Wplace",
+    "description": "Новости, ресурсы и обновления об инструментах и руководствах Wplace.live",
+    "read_more_text": "Подробнее о Wplace"
+  },
+  "down-detect": {
+    "title": "Детектор сбоев Wplace.live",
+    "services": {
+      "frontend": "Фронтенд",
+      "backend": "Бэкенд",
+      "maps": "Карты",
+      "tiles": "Тайлы"
+    },
+    "status": {
+      "loading": "Загрузка...",
+      "error": "Не удалось проверить статус Wplace, попробуйте через 5 минут",
+      "last_updated": "Последнее обновление: {time}",
+      "failed_to_fetch": "Не удалось получить статус"
+    },
+   "latency": {
+     "milliseconds": "{value}мс",
+      "seconds": "{value}с"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+    "title": "Clasificación de Wplace",
+    "description": "Seguimiento de los mejores performers entre regiones, países, jugadores y alianzas en Wplace. Consulta las clasificaciones de hoy, semana, mes y de todos los tiempos.",
+    "seo": {
+      "meta_title": "Clasificación de Wplace - Clasificaciones de las Mejores Regiones, Países, Jugadores y Alianzas",
+      "meta_description": "Descubre las regiones, países, jugadores y alianzas con mejor rendimiento en Wplace.live. Con clasificaciones diarias, semanales, mensuales y de todos los tiempos.",
+      "keywords": "clasificación de wplace, rankings de wplace, mejores jugadores de wplace, rango de regiones de wplace, rango de países de wplace, alianzas de wplace"
+    },
+    "sections": {
+      "regions": {
+        "title": "Rango de Regiones en la Clasificación de Wplace",
+        "periods": {
+          "today": "Clasificación de Regiones de Wplace de Hoy",
+          "week": "Clasificación Semanal de Regiones de Wplace",
+          "month": "Clasificación Mensual de Regiones de Wplace",
+          "all_time": "Clasificación de Regiones de Wplace de Todos los Tiempos"
+        }
+      },
+      "countries": {
+        "title": "Rango de Países en la Clasificación de Wplace",
+        "periods": {
+          "today": "Clasificación de Países de Wplace de Hoy",
+          "week": "Clasificación Semanal de Países de Wplace",
+          "month": "Clasificación Mensual de Países de Wplace",
+          "all_time": "Clasificación de Países de Wplace de Todos los Tiempos"
+        }
+      },
+      "players": {
+        "title": "Rango de Jugadores en la Clasificación de Wplace",
+        "periods": {
+          "today": "Clasificación de Jugadores de Wplace de Hoy",
+          "week": "Clasificación Semanal de Jugadores de Wplace",
+          "month": "Clasificación Mensual de Jugadores de Wplace",
+          "all_time": "Clasificación de Jugadores de Wplace de Todos los Tiempos"
+        }
+      },
+      "alliances": {
+        "title": "Rango de Alianzas en la Clasificación de Wplace",
+        "periods": {
+          "today": "Clasificación de Alianzas de Wplace de Hoy",
+          "week": "Clasificación Semanal de Alianzas de Wplace",
+          "month": "Clasificación Mensual de Alianzas de Wplace",
+          "all_time": "Clasificación de Alianzas de Wplace de Todos los Tiempos"
+        }
+      }
+    },
+    "loading_text": "Cargando datos de la clasificación...",
+    "no_data_text": "Servicio Wplace.live no disponible",
+    "seo_section": {
+      "about": {
+        "badge": "Acerca de la Clasificación de Wplace",
+        "title": "¿Qué es la Clasificación de Wplace?",
+        "description": "Descubre todo sobre el sistema de clasificación de Wplace, las clasificaciones y cómo ascender en los rangos de la clasificación de Wplace.",
+        "items": [
+          {
+            "title": "¿Qué es el Sistema de Clasificación de la Clasificación de Wplace?",
+            "description": "La clasificación de Wplace es el sistema de clasificación oficial para Wplace.live, que registra el rendimiento en la pintura de píxeles entre regiones, países, jugadores y alianzas. La clasificación de Wplace proporciona información en tiempo real sobre quién lidera la comunidad de Wplace."
+          },
+          {
+            "title": "¿Cuál es la Fuente de Datos de la Clasificación de Wplace?",
+            "description": "Los datos de la clasificación de Wplace provienen directamente de los servidores de Wplace.live, garantizando clasificaciones precisas y actualizadas. La clasificación de Wplace se actualiza regularmente para reflejar la última actividad de pintura de píxeles en Wplace."
+          }
+        ]
+      },
+      "faq": {
+        "badge": "Preguntas Frecuentes sobre la Clasificación de Wplace",
+        "title": "Preguntas Frecuentes sobre la Clasificación de Wplace",
+        "description": "Obtén respuestas a preguntas comunes sobre las clasificaciones de la clasificación de Wplace, sus funciones y cómo usar el sistema de clasificación de Wplace.",
+        "items": [
+          {
+            "question": "¿Qué es Wplace y cómo funciona la clasificación de Wplace?",
+            "answer": "Wplace es una plataforma de arte de píxeles colaborativo donde los usuarios pintan píxeles en un lienzo compartido. La clasificación de Wplace clasifica a los participantes según su actividad de pintura de píxeles, actualizándose en tiempo real para mostrar a los campeones de Wplace de hoy, semanales, mensuales y de todos los tiempos."
+          },
+          {
+            "question": "¿Qué se registra en las clasificaciones de la clasificación de Wplace?",
+            "answer": "La clasificación de Wplace registra los píxeles pintados por regiones, países, jugadores individuales y alianzas. Cada categoría de la clasificación de Wplace muestra los 10 mejores performers con su número exacto de píxeles y sus clasificaciones actuales en Wplace."
+          },
+          {
+            "question": "¿Cuál es la diferencia entre los períodos de la clasificación de Wplace?",
+            "answer": "La clasificación de Wplace ofrece cuatro períodos de tiempo: Hoy muestra la actividad de Wplace del día actual, Semana muestra el rendimiento de Wplace de 7 días, Mes realiza un seguimiento de los líderes mensuales de Wplace y Todos los tiempos muestra a los mayores contribuyentes de Wplace hasta la fecha."
+          },
+          {
+            "question": "¿Qué es la función de actualización en la clasificación de Wplace?",
+            "answer": "La función de actualización de la clasificación de Wplace te permite actualizar las clasificaciones con los últimos datos de Wplace. Haz clic en actualizar en cualquier sección de la clasificación de Wplace para obtener actualizaciones en tiempo real de la actividad y las clasificaciones actuales de Wplace."
+          }
+        ]
+      }
+    }
+  }

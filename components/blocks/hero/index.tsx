@@ -1,0 +1,158 @@
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import HappyUsers from "./happy-users";
+import HeroBg from "./bg";
+import { Hero as HeroType } from "@/types/blocks/hero";
+import Icon from "@/components/icon";
+import Link from "next/link";
+
+export default function Hero({ hero }: { hero: HeroType }) {
+  if (hero.disabled) {
+    return null;
+  }
+
+  const highlightText = hero.highlight_text;
+  let texts = null;
+  if (highlightText) {
+    texts = hero.title?.split(highlightText, 2);
+  }
+
+  return (
+    <>
+      {/* <HeroBg /> */}
+      <section className="py-10">
+        <div className="container">
+          {/* {hero.show_badge && (
+            <div className="flex items-center justify-center mb-8">
+              <img
+                src="/imgs/badges/phdaily.svg"
+                alt="phdaily"
+                className="h-10 object-cover"
+              />
+            </div>
+          )} */}
+          <div className="text-center">
+            {/* {hero.announcement && (
+              <a
+                href={hero.announcement.url}
+                className="mx-auto mb-3 inline-flex items-center gap-3 rounded-full border px-2 py-1 text-sm"
+              >
+                {hero.announcement.label && (
+                  <Badge>{hero.announcement.label}</Badge>
+                )}
+                {hero.announcement.title}
+              </a>
+            )} */}
+
+            {texts && texts.length > 1 ? (
+              <h1 className="mx-auto mb-3 mt-4 max-w-5xl text-balance text-3xl font-bold lg:mb-7 lg:text-5xl">
+                {texts[0]}
+                <span className="bg-gradient-to-r from-primary via-primary to-primary bg-clip-text text-transparent">
+                  {highlightText}
+                </span>
+                {texts[1]}
+              </h1>
+            ) : (
+              <h1 className="mx-auto mb-3 mt-4 max-w-5xl text-balance text-4xl font-bold lg:mb-7 lg:text-7xl">
+                {hero.title}
+              </h1>
+            )}
+
+            <p
+              className="m mx-auto max-w-4xl text-muted-foreground lg:text-xl"
+              dangerouslySetInnerHTML={{ __html: hero.description || "" }}
+            />
+            {hero.buttons && (
+              <div className="mt-8 space-y-8">
+                {/* Group buttons by type */}
+                {(() => {
+                  // Group buttons by type
+                  const groupedButtons = hero.buttons.reduce(
+                    (groups: Record<string, any[]>, button) => {
+                      const type = button.type || "main";
+                      if (!groups[type]) {
+                        groups[type] = [];
+                      }
+                      groups[type].push(button);
+                      return groups;
+                    },
+                    {}
+                  );
+
+                  return Object.entries(groupedButtons).map(
+                    ([type, buttons]) => {
+                      if (type === "main") {
+                        // Main buttons - display in a single row
+                        return (
+                          <div
+                            key={type}
+                            className="flex flex-col justify-center gap-4 sm:flex-row"
+                          >
+                            {buttons.map((item, i) => (
+                              <Link
+                                key={i}
+                                href={item.url || ""}
+                                target={item.target || ""}
+                                className="flex items-center"
+                              >
+                                <Button
+                                  className="w-full"
+                                  size="lg"
+                                  variant={item.variant || "default"}
+                                >
+                                  {item.title}
+                                  {item.icon && (
+                                    <Icon name={item.icon} className="ml-1" />
+                                  )}
+                                </Button>
+                              </Link>
+                            ))}
+                          </div>
+                        );
+                      } else {
+                        // Tools or other types - display with section name and 2-column grid
+                        return (
+                          <div key={type} className="space-y-4">
+                            <h3 className="text-md font-semibold text-center">
+                              {buttons[0]?.name ||
+                                type.charAt(0).toUpperCase() + type.slice(1)}
+                            </h3>
+                            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
+                              {buttons.map((item, i) => (
+                                <Link
+                                  key={i}
+                                  href={item.url || ""}
+                                  target={item.target || ""}
+                                  className="flex items-center"
+                                >
+                                  <Button
+                                    className="w-full"
+                                    size="lg"
+                                    variant={item.variant || "outline"}
+                                  >
+                                    {item.title}
+                                    {item.icon && (
+                                      <Icon name={item.icon} className="ml-1" />
+                                    )}
+                                  </Button>
+                                </Link>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      }
+                    }
+                  );
+                })()}
+              </div>
+            )}
+            {hero.tip && (
+              <p className="mt-8 text-md text-muted-foreground">{hero.tip}</p>
+            )}
+            {hero.show_happy_users && <HappyUsers />}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

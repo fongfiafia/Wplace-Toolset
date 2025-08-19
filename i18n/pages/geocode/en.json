@@ -1,0 +1,57 @@
+{
+  "title": "Wplace Tool Search - Find Individual Pixels or Cities in Wplace",
+  "subtitle": "Enter a city or place with Wplace tool, select a result, then get a shareable wplace.live map link using Wplace tool search.",
+  "input_placeholder": "City or place (e.g. Tokyo, Eiffel Tower) - Wplace tool search",
+  "search_button": "Wplace Tool Search",
+  "select_hint": "Select a result to generate the wplace.live link with Wplace tool",
+  "zoom_label": "Zoom",
+  "result_label": "Wplace Tool Search Results",
+  "copy_link": "Copy Wplace Link",
+  "open_link": "Open on Wplace",
+  "copied": "Copied!",
+  "data_source": "Data source: OpenStreetMap Nominatim. Please follow the usage policy and keep attribution.",
+  "seo": {
+    "meta_title": "Wplace Tool – Find Individual Pixels or Cities in Wplace",
+    "meta_description": "Find Individual Pixels or Cities latitude/longitude in Wplace, generate a shareable wplace.live map link.",
+    "keywords": "wplace tool, wplace tool search, wplace tool search city, wplace tool search pixel, wplace geocode, wplace map link, latitude longitude, nominatim, wplace search"
+  },
+  "faq": {
+    "title": "Wplace Tool Search FAQ",
+    "items": [
+      {
+        "q": "How do I find coordinates with Wplace tool?",
+        "a": "Enter a city or place in Wplace tool search, click Search, then select a result to get its coordinates and a wplace.live link using Wplace tool."
+      },
+      {
+        "q": "What zoom levels are supported by Wplace tool search?",
+        "a": "Wplace tool supports zoom levels 1–19. Adjust zoom in Wplace tool search city and the link updates automatically."
+      },
+      {
+        "q": "Do you store my queries in Wplace tool?",
+        "a": "No. Requests go directly to Nominatim; Wplace tool search doesn't store your searches on a server."
+      }
+    ]
+  },
+  "what": {
+    "title": "What is the Wplace Tool Search",
+    "description": "A simple Wplace tool that finds latitude/longitude for any city or place and generates a shareable wplace.live map link. Wplace tool search is designed as a companion to Wplace where native search is not available. Use Wplace tool search city to find locations or Wplace tool search pixel for precise coordinates."
+  },
+  "how": {
+    "title": "How Wplace Tool Search Works",
+    "steps": [
+      "Enter a city, landmark or address in the Wplace tool search box",
+      "Pick the correct result from the Wplace tool search city list",
+      "Adjust the zoom level (1–19) as needed in Wplace tool",
+      "Copy the generated wplace.live link or open it directly with Wplace tool search"
+    ]
+  },
+  "why": {
+    "title": "Why Use This Wplace Tool Search?",
+    "bullets": [
+      "The official wplace.live interface does not provide a built‑in place search - Wplace tool fills this gap",
+      "Manually panning the world map to find a city is slow and imprecise - Wplace tool search city is faster",
+      "Wplace tool search gives you a fast geocode + direct wplace.live link so you can jump to the right spot instantly",
+      "Use Wplace tool search pixel for precise coordinate finding and mapping"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "badge": "Wplace Tools - Chuyển đổi Ảnh thành Pixel",
+  "title": "Wplace Tools – Công cụ Chuyển đổi Ảnh thành Pixel Art nhanh chóng cho Wplace",
+  "description": "Tải lên và chuyển đổi ảnh của bạn thành pixel art ngay lập tức với Wplace Tools. Xử lý ảnh thành pixel siêu tốc trên thiết bị, ánh xạ màu sắc theo bảng màu chính thức của Wplace. Công cụ chuyển đổi ảnh thành pixel với kích thước pixel điều chỉnh được, chọn màu miễn phí/trả phí, xem trước trực tiếp với thông tin màu khi di chuột và tải xuống PNG ở độ phân giải gốc của ảnh.",
+  "buttons": {
+    "browse_tools": "Xem Wplace Tools",
+    "join_community": "Tham gia Cộng đồng Wplace"
+  },
+  "converter": {
+    "title": "Wplace Tools - Công cụ Chuyển đổi Ảnh thành Pixel",
+    "description": "Biến ảnh của bạn thành pixel art với Wplace Tools bằng cách sử dụng ánh xạ màu chính thức từ ảnh sang pixel của Wplace.",
+    "upload_label": "Tải Ảnh lên để Chuyển thành Pixel",
+    "controls": {
+      "scale": "Tỷ lệ",
+      "zoom": "Phóng to",
+      "pixel_size": "Kích thước Pixel",
+      "saturation": "Độ bão hòa",
+      "remove_semi": "Loại bỏ pixel bán trong suốt"
+    },
+    "palettes": {
+      "title": "Bảng màu Wplace Tools",
+      "free_title": "Màu miễn phí",
+      "free_select_all": "Chọn tất cả màu miễn phí",
+      "free_unselect_all": "Bỏ chọn tất cả màu miễn phí",
+      "paid_title": "Màu trả phí (2000💧 mỗi màu)",
+      "paid_select_all": "Chọn tất cả màu trả phí",
+      "paid_unselect_all": "Bỏ chọn tất cả màu trả phí"
+    },
+    "actions": {
+      "download": "Tải xuống PNG",
+      "copy": "Sao chép vào Clipboard",
+      "go_wplace": "Đến Wplace",
+      "reset": "Đặt lại"
+    },
+    "metrics": {
+      "render_time": "Thời gian xử lý"
+    },
+    "hover_tip": "Di chuột để xem trước màu và tọa độ"
+  },
+  "cta": {
+    "title": "Sẵn sàng Vẽ trên Wplace với Wplace Tools?",
+    "description": "Chuyển đổi ảnh thành pixel trong vài giây với Wplace Tools, xuất PNG hoàn hảo với màu sắc chính thức và bắt đầu vẽ trên bản đồ thế giới.",
+    "button": "Truy cập Wplace.live"
+  },
+  "seo": {
+    "why": {
+      "title": "Tại sao nên sử dụng Wplace Tools - Công cụ Chuyển Ảnh thành Pixel?",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "Chuyển đổi ảnh thành pixel siêu nhanh trên thiết bị",
+          "description": "Xử lý phía máy khách với Wplace Tools - không cần tải lên hoặc gửi đến máy chủ - thường chỉ mất mili giây cho ảnh cỡ trung."
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "Ánh xạ Bảng màu Wplace Chính thức",
+          "description": "Mỗi pixel được ánh xạ tới màu miễn phí/trả phí chính thức của Wplace để đảm bảo 100% tương thích với Wplace."
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "Điều khiển chi tiết với Wplace Tools",
+          "description": "Đi đến Wplace Tools để điều chỉnh kích thước pixel, độ bão hòa và loại bỏ pixel bán trong suốt."
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "Xuất ở độ phân giải gốc",
+          "description": "Tải xuống PNG trong suốt ở kích thước gốc của hình ảnh để có bức tranh Wplace sắc nét với các công cụ Wplace."
+        }
+      ]
+    },
+    "how": {
+      "title": "Cách sử dụng Wplace Tools - Công cụ chuyển đổi ảnh sang pixel",
+      "steps": [
+        "Tải ảnh của bạn lên trình chuyển đổi pixel (khuyến nghị PNG cho hình ảnh trong suốt)",
+        "Chọn màu miễn phí/trả phí với các công cụ Wplace (bật/tắt Chọn/Bỏ chọn khi cần)",
+        "Điều chỉnh kích thước pixel, tỷ lệ và độ bão hòa bằng các công cụ Wplace cho đến khi thấy phù hợp",
+        "Di chuột qua bản xem trước để kiểm tra màu + tọa độ trong trình chuyển đổi ảnh sang pixel",
+        "Tải PNG và bắt đầu vẽ trên Wplace.live bằng các công cụ Wplace"
+      ]
+    },
+    "faq": {
+      "title": "Wplace Tools - Câu hỏi thường gặp về ảnh sang pixel",
+      "items": [
+        {
+          "q": "PNG xuất ra từ Wplace Tools có chỉ chứa màu Wplace không?",
+          "a": "Có. Wplace Tools lượng tử hóa sang bảng màu chính thức bạn đã chọn (miễn phí/trả phí), đảm bảo khớp màu chính xác."
+        },
+        {
+          "q": "Tại sao tôi thấy các vùng trống/trong suốt trong trình chuyển đổi ảnh sang pixel của Wplace?",
+          "a": "Nếu bạn bỏ chọn tất cả màu trong Wplace Tools hoặc bật 'xóa pixel bán trong suốt', một số vùng có thể cố ý để trong suốt."
+        },
+        {
+          "q": "Những loại ảnh nào được Wplace Tools hỗ trợ?",
+          "a": "Các định dạng phổ biến như PNG/JPEG/GIF/BMP hoạt động với Wplace Tools. PNG trong suốt được khuyến nghị cho kết quả tốt nhất."
+        }
+      ]
+    }
+  }
+}

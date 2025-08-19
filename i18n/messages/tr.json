@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "title": "Wplace.live Kılavuzu - Araçlar, Betikler & Tam Tanıtım",
+    "description": "Yararlı araçlar, tarayıcı eklentileri, otomasyon betikleri ve detaylı tanıtım ile wplace.live için eksiksiz kılavuz. Kapsamlı kaynaklarımızla piksel sanatı deneyiminizi geliştirin.",
+    "keywords": "wplace.live kılavuzu, wplace araçları, piksel sanat betikleri, tarayıcı eklentileri, otomasyon araçları, wplace tanıtımı, piksel sanat kaynakları"
+  },
+  "user": {
+    "sign_in": "Giriş Yap",
+    "sign_out": "Çıkış Yap",
+    "credits": "Krediler",
+    "api_keys": "API Anahtarları",
+    "my_orders": "Siparişlerim",
+    "my_images": "Resimlerim",
+    "user_center": "Kullanıcı Merkezi",
+    "admin_system": "Yönetici Paneli"
+  },
+  "sign_modal": {
+    "sign_in_title": "Giriş Yap",
+    "sign_in_description": "Hesabınıza giriş yapın",
+    "sign_up_title": "Kayıt Ol",
+    "sign_up_description": "Hesap oluşturun",
+    "email_title": "E-posta",
+    "email_placeholder": "E-postanızı buraya girin",
+    "password_title": "Şifre",
+    "password_placeholder": "Şifrenizi buraya girin",
+    "forgot_password": "Şifremi unuttum?",
+    "or": "Veya",
+    "continue": "Devam Et",
+    "no_account": "Hesabınız yok mu?",
+    "email_sign_in": "E-posta ile Giriş Yap",
+    "google_sign_in": "Google ile Giriş Yap",
+    "github_sign_in": "GitHub ile Giriş Yap",
+    "close_title": "Kapat",
+    "cancel_title": "İptal"
+  },
+  "my_orders": {
+    "title": "Siparişlerim",
+    "description": "Wplace.live Kılavuzu ile ödenen siparişler.",
+    "no_orders": "Sipariş bulunamadı",
+    "tip": "",
+    "activate_order": "Siparişi Etkinleştir",
+    "actived": "Etkinleştirildi",
+    "join_discord": "Wplace Discord'a Katıl",
+    "read_docs": "Wplace Kılavuzunu Oku",
+    "table": {
+      "order_no": "Sipariş No",
+      "email": "E-posta",
+      "product_name": "Ürün Adı",
+      "amount": "Tutar",
+      "paid_at": "Ödeme Tarihi",
+      "github_username": "GitHub Kullanıcı Adı",
+      "status": "Durum"
+    }
+  },
+  "my_credits": {
+    "title": "Kredilerim",
+    "left_tip": "kalan kredi: {left_credits}",
+    "no_credits": "Kredi kaydı bulunamadı",
+    "recharge": "Yükleme Yap",
+    "table": {
+      "trans_no": "İşlem No",
+      "trans_type": "İşlem Türü",
+      "credits": "Kredi",
+      "updated_at": "Güncelleme Tarihi",
+      "status": "Durum"
+    }
+  },
+  "blog": {
+    "title": "Wplace Blog",
+    "description": "Wplace.live araçları ve kılavuzları hakkında haberler, kaynaklar ve güncellemeler",
+    "read_more_text": "Wplace Hakkında Daha Fazla Oku"
+  },
+  "down-detect": {
+    "title": "Wplace.live Kesinti Tespit",
+    "services": {
+      "frontend": "Ön Yüz",
+      "backend": "Arka Yüz",
+      "maps": "Haritalar",
+      "tiles": "Karo Görüntüler"
+    },
+"status": {
+  "loading": "Yükleniyor...",
+  "error": "Wplace Durum Kontrolü Başarısız, tekrar denemek için 5 dakika bekleyin",
+  "last_updated": "Son güncelleme: {time}",
+  "failed_to_fetch": "Durum alınamadı"
+},
+"latency": {
+  "milliseconds": "{value}ms",
+  "seconds": "{value}s"
+}
+  }
+}

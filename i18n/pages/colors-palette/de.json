@@ -1,0 +1,350 @@
+{
+  "section": {
+    "colors": {
+      "cta_message": "Klicke auf eine Farbe, um ihren Hex-Code zu kopieren!",
+      "free_count": "kostenlose Farben",
+      "free_description": "Für alle Spieler verfügbar",
+      "free_tab": "Kostenlose Farben",
+      "free_title": "Kostenlose Wplace.live-Farben",
+      "info_description": "Entdecke das gesamte Farbspektrum, das auf Wplace.live verfügbar ist.",
+      "info_title": "Vollständige Farbkollektion",
+      "no_colors": "In dieser Kategorie sind keine Farben verfügbar.",
+      "paid_count": "Premium-Farben",
+      "paid_description": "Mit Tropfen freischalten",
+      "paid_tab": "Premium-Farben",
+      "paid_title": "Premium-Wplace.live-Farben",
+      "start_painting": "Anfangen zu malen"
+    },
+    "description": "Durchstöbere die vollständige Wplace-Farbpalette. Vorschau jeder Farbe, kopiere ihren HEX-Code und erfahre, welche Farben kostenlos und welche kostenpflichtig sind.",
+    "items": [
+      {
+        "description": "#000000",
+        "label": "kostenlos",
+        "title": "Schwarz"
+      },
+      {
+        "description": "#3c3c3c",
+        "label": "kostenlos",
+        "title": "Dunkelgrau"
+      },
+      {
+        "description": "#787878",
+        "label": "kostenlos",
+        "title": "Grau"
+      },
+      {
+        "description": "#d2d2d2",
+        "label": "kostenlos",
+        "title": "Hellgrau"
+      },
+      {
+        "description": "#ffffff",
+        "label": "kostenlos",
+        "title": "Weiß"
+      },
+      {
+        "description": "#600018",
+        "label": "kostenlos",
+        "title": "Tiefes Rot"
+      },
+      {
+        "description": "#ed1c24",
+        "label": "kostenlos",
+        "title": "Rot"
+      },
+      {
+        "description": "#ff7f27",
+        "label": "kostenlos",
+        "title": "Orange"
+      },
+      {
+        "description": "#f6aa09",
+        "label": "kostenlos",
+        "title": "Gold"
+      },
+      {
+        "description": "#f9dd3b",
+        "label": "kostenlos",
+        "title": "Gelb"
+      },
+      {
+        "description": "#fffabc",
+        "label": "kostenlos",
+        "title": "Hellgelb"
+      },
+      {
+        "description": "#0eb968",
+        "label": "kostenlos",
+        "title": "Dunkelgrün"
+      },
+      {
+        "description": "#13e67b",
+        "label": "kostenlos",
+        "title": "Grün"
+      },
+      {
+        "description": "#87ff5e",
+        "label": "kostenlos",
+        "title": "Hellgrün"
+      },
+      {
+        "description": "#0c816e",
+        "label": "kostenlos",
+        "title": "Dunkel Türkis"
+      },
+      {
+        "description": "#10ae82",
+        "label": "kostenlos",
+        "title": "Türkis"
+      },
+      {
+        "description": "#13e1be",
+        "label": "kostenlos",
+        "title": "Hell Türkis"
+      },
+      {
+        "description": "#60f7f2",
+        "label": "kostenlos",
+        "title": "Cyan"
+      },
+      {
+        "description": "#28509e",
+        "label": "kostenlos",
+        "title": "Dunkelblau"
+      },
+      {
+        "description": "#4093e4",
+        "label": "kostenlos",
+        "title": "Blau"
+      },
+      {
+        "description": "#6b50f6",
+        "label": "kostenlos",
+        "title": "Indigo"
+      },
+      {
+        "description": "#99b1fb",
+        "label": "kostenlos",
+        "title": "Hell Indigo"
+      },
+      {
+        "description": "#780c99",
+        "label": "kostenlos",
+        "title": "Dunkelviolett"
+      },
+      {
+        "description": "#aa38b9",
+        "label": "kostenlos",
+        "title": "Violett"
+      },
+      {
+        "description": "#e09ff9",
+        "label": "kostenlos",
+        "title": "Hellviolett"
+      },
+      {
+        "description": "#cb007a",
+        "label": "kostenlos",
+        "title": "Dunkelrosa"
+      },
+      {
+        "description": "#ec1f80",
+        "label": "kostenlos",
+        "title": "Rosa"
+      },
+      {
+        "description": "#f38da9",
+        "label": "kostenlos",
+        "title": "Hellrosa"
+      },
+      {
+        "description": "#684634",
+        "label": "kostenlos",
+        "title": "Dunkelbraun"
+      },
+      {
+        "description": "#95682a",
+        "label": "kostenlos",
+        "title": "Braun"
+      },
+      {
+        "description": "#f8b277",
+        "label": "kostenlos",
+        "title": "Beige"
+      },
+      {
+        "description": "transparent",
+        "label": "kostenlos",
+        "title": "Transparent"
+      },
+      {
+        "description": "#aaaaaa",
+        "label": "kostenpflichtig",
+        "title": "Mittelgrau"
+      },
+      {
+        "description": "#a50e1e",
+        "label": "kostenpflichtig",
+        "title": "Dunkelrot"
+      },
+      {
+        "description": "#fa8072",
+        "label": "kostenpflichtig",
+        "title": "Hellrot"
+      },
+      {
+        "description": "#e45c1a",
+        "label": "kostenpflichtig",
+        "title": "Dunkelorange"
+      },
+      {
+        "description": "#9c8431",
+        "label": "kostenpflichtig",
+        "title": "Dunkelgoldgelb"
+      },
+      {
+        "description": "#c5ad31",
+        "label": "kostenpflichtig",
+        "title": "Goldgelb"
+      },
+      {
+        "description": "#e8d45f",
+        "label": "kostenpflichtig",
+        "title": "Hellgoldgelb"
+      },
+      {
+        "description": "#4a6b3a",
+        "label": "kostenpflichtig",
+        "title": "Dunkeloliv"
+      },
+      {
+        "description": "#5a944a",
+        "label": "kostenpflichtig",
+        "title": "Oliv"
+      },
+      {
+        "description": "#84c573",
+        "label": "kostenpflichtig",
+        "title": "Helloliv"
+      },
+      {
+        "description": "#0f799f",
+        "label": "kostenpflichtig",
+        "title": "Dunkelcyan"
+      },
+      {
+        "description": "#bbfaf2",
+        "label": "kostenpflichtig",
+        "title": "Hellcyan"
+      },
+      {
+        "description": "#7dc7ff",
+        "label": "kostenpflichtig",
+        "title": "Hellblau"
+      },
+      {
+        "description": "#4d31b8",
+        "label": "kostenpflichtig",
+        "title": "Dunkelindigo"
+      },
+      {
+        "description": "#4a4284",
+        "label": "kostenpflichtig",
+        "title": "Dunkel-Schieferblau"
+      },
+      {
+        "description": "#7a71c4",
+        "label": "kostenpflichtig",
+        "title": "Schieferblau"
+      },
+      {
+        "description": "#b5aef1",
+        "label": "kostenpflichtig",
+        "title": "Hell-Schieferblau"
+      },
+      {
+        "description": "#9b5249",
+        "label": "kostenpflichtig",
+        "title": "Dunkelpfirsich"
+      },
+      {
+        "description": "#d18078",
+        "label": "kostenpflichtig",
+        "title": "Pfirsich"
+      },
+      {
+        "description": "#fab6a4",
+        "label": "kostenpflichtig",
+        "title": "Hellpfirsich"
+      },
+      {
+        "description": "#dba463",
+        "label": "kostenpflichtig",
+        "title": "Hellbraun"
+      },
+      {
+        "description": "#7b6352",
+        "label": "kostenpflichtig",
+        "title": "Dunkelbeige"
+      },
+      {
+        "description": "#9c846b",
+        "label": "kostenpflichtig",
+        "title": "Beige"
+      },
+      {
+        "description": "#d6b594",
+        "label": "kostenpflichtig",
+        "title": "Hellbeige"
+      },
+      {
+        "description": "#d18051",
+        "label": "kostenpflichtig",
+        "title": "Dunkelbeige"
+      },
+      {
+        "description": "#ffc5a5",
+        "label": "kostenpflichtig",
+        "title": "Hellbeige"
+      },
+      {
+        "description": "#6d643f",
+        "label": "kostenpflichtig",
+        "title": "Dunkelstein"
+      },
+      {
+        "description": "#948c6b",
+        "label": "kostenpflichtig",
+        "title": "Stein"
+      },
+      {
+        "description": "#cdc59e",
+        "label": "kostenpflichtig",
+        "title": "Hellstein"
+      },
+      {
+        "description": "#333941",
+        "label": "kostenpflichtig",
+        "title": "Dunkelschiefer"
+      },
+      {
+        "description": "#6d758d",
+        "label": "kostenpflichtig",
+        "title": "Schiefer"
+      },
+      {
+        "description": "#b3b9d1",
+        "label": "kostenpflichtig",
+        "title": "Hellschiefer"
+      }
+    ],
+    "label": "Farbpalette",
+    "name": "Farben",
+    "title": "Wplace Farbpalette – Kostenlose und kostenpflichtige offizielle Farben"
+  },
+  "seo": {
+    "keywords": "Wplace Farbpalette, Wplace Palette, Wplace Farben, Pixelkunst-Farben, Wplace kostenlose Farben, Wplace kostenpflichtige Farben",
+    "meta_description": "Sehe dir die offizielle Wplace-Farbpalette (kostenlos und kostenpflichtig) an. Kopiere HEX-Codes, vergleiche Farbtöne und wähle die richtige Farbe für deine Pixelkunst aus.",
+    "meta_title": "Wplace Farbpalette – Vollständige Liste der kostenlosen und kostenpflichtigen Farben"
+  }
+}

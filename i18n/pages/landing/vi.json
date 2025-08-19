@@ -1,0 +1,1061 @@
+{
+  "template": "wplace-live-guide",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Hướng dẫn Wplace live",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Hướng dẫn Wplace live"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Công cụ Wplace",
+          "url": "#",
+          "children": [
+            {
+              "title": "Chuyển ảnh thành pixel cho Wplace",
+              "url": "/image-to-pixel-wplace"
+            },
+            {
+              "title": "Tìm kiếm trong Wplace",
+              "url": "/search-in-wplace"
+            },
+            {
+              "title": "Vẽ pixel cho Wplace",
+              "url": "/pixel-drawing-wplace"
+            },
+            {
+              "title": "Phát hiện sự cố Wplace",
+              "url": "/wplace-down-detector"
+            }
+          ]
+        },
+        {
+          "title": "Kịch bản Wplace",
+          "children": [
+            {
+              "title": "Bảng màu",
+              "url": "/wplace-colors-palette"
+            },
+            {
+              "title": "Hòn đá xanh",
+              "url": "/blue-marble"
+            }
+          ]
+        },
+        {
+          "title": "Chia sẻ tác phẩm nghệ thuật",
+          "url": "#"
+        },
+        {
+          "title": "Bảng xếp hạng",
+          "url": "/wplace-leaderboard"
+        },
+        {
+          "title": "Blog",
+          "url": "/posts"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Hướng dẫn đầy đủ về Wplace.live - Công cụ, Tài nguyên & Script",
+    "highlight_text": "Hướng dẫn đầy đủ",
+    "description": "Làm chủ wplace.live với hướng dẫn toàn diện của chúng tôi, bao gồm các công cụ thiết yếu, tiện ích mở rộng trình duyệt và script tự động hóa. Khai thác toàn bộ tiềm năng của nền tảng nghệ thuật pixel cộng tác này với các hướng dẫn chuyên sâu, tài nguyên cộng đồng và mọi thứ bạn cần để tạo ra những tác phẩm nghệ thuật pixel tuyệt đẹp.",
+    "announcement": {
+      "label": "Miễn phí",
+      "title": "🎨 Công cụ Chuyển ảnh thành Pixel",
+      "url": "/image-to-pixel-wplace"
+    },
+    "buttons": [
+      {
+        "title": "Thăm Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "variant": "default",
+        "type": "main"
+      },
+      {
+        "title": "Hình ảnh sang Điểm ảnh",
+        "url": "/image-to-pixel-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Công cụ tốt nhất của Wplace.live"
+      },
+      {
+        "title": "Tìm kiếm trong Wplace",
+        "url": "/search-in-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Công cụ tốt nhất của Wplace.live"
+      },
+      {
+        "title": "Vẽ Pixel cho Wplace",
+        "url": "/pixel-drawing-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Công cụ tốt nhất của Wplace"
+      },
+      {
+        "title": "Bộ phát hiện sự cố Wplace",
+        "url": "/wplace-down-detector",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Công cụ tốt nhất của Wplace.live"
+      },
+      {
+        "title": "Bảng màu",
+        "url": "/wplace-colors-palette",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Bổ trợ và Skrip phủ của Wplace.live"
+      },
+      {
+        "title": "Bóng đá xanh",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Bổ trợ và Skrip phủ của Wplace.live"
+      },
+      {
+        "title": "Tin tức Wplace",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Tin tức và Thảo luận về Wplace.live"
+      },
+      {
+        "title": "Bảng xếp hạng Wplace",
+        "url": "/wplace-leaderboard",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Tin tức, Thảo luận và Thông tin về Wplace.live"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Wplace.live là gì?",
+    "label": "Giới thiệu",
+    "description": "Wplace.live là một trang web nghệ thuật pixel cộng tác cho phép bạn đặt một pixel màu mỗi 30 giây trên một bản đồ thế giới. Nền tảng sáng tạo này đóng vai trò là phiên bản kế thừa tinh thần của r/Place trên Reddit, với một khung vẽ khổng lồ 4 nghìn tỷ pixel được phủ lên một bản đồ thế giới tương tác.",
+    "image": {
+      "src": "https://www.youtube.com/watch?v=xOXtd-WzRxA"
+    },
+    "items": [
+      {
+        "title": "Cộng tác theo thời gian thực",
+        "description": "Cùng vẽ với hàng triệu người dùng trên khắp thế giới trên một khung vẽ bền vững, kết hợp Google Maps với chức năng của MS Paint.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Lối chơi chiến lược",
+        "description": "Bắt đầu với 30 pixel, phục hồi một pixel sau mỗi 30 giây. Cộng tác với người khác để tạo ra các tác phẩm nghệ thuật quy mô lớn và bảo vệ tác phẩm của bạn.",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Khung vẽ toàn cầu",
+        "description": "Khám phá các tác phẩm nghệ thuật từ khắp nơi trên thế giới - từ các câu trích dẫn của Hannibal ở Florence đến các cống phẩm Fallout ở Las Vegas.",
+        "icon": "MdExplore"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Cách chơi Wplace.live",
+    "label": "Cách chơi",
+    "description": "Làm theo các bước đơn giản này để bắt đầu hành trình nghệ thuật pixel của bạn trên khung vẽ cộng tác.",
+    "items": [
+      {
+        "title": "Truy cập khung vẽ",
+        "description": "Truy cập wplace.live trong trình duyệt của bạn - không cần tải xuống. Khám phá khung vẽ bản đồ thế giới khổng lồ 4 nghìn tỷ pixel và xem những tác phẩm nghệ thuật tuyệt vời từ người dùng trên toàn thế giới.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Hiểu luật chơi",
+        "description": "Bắt đầu với 30 pixel, đặt một pixel sau mỗi 30 giây. Kho pixel của bạn sẽ mở rộng khi bạn chơi nhiều hơn, nhưng thời gian hồi chiêu vẫn không đổi. Hãy lên kế hoạch chiến lược cẩn thận!",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Cộng tác & Sáng tạo",
+        "description": "Tham gia cộng đồng Discord, phối hợp với các nghệ sĩ khác và tham gia vào các dự án quy mô lớn. Sử dụng các mẫu và công cụ tự động hóa để tạo ra những tác phẩm nghệ thuật cộng tác tuyệt vời.",
+        "icon": "MdGroups"
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Mẹo & Chiến lược Wplace.live",
+    "description": "Làm chủ Wplace.live với những mẹo chuyên nghiệp này và nâng cấp trò chơi nghệ thuật pixel của bạn:",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Kỹ thuật vẽ nhanh",
+        "description": "Giữ phím cách trong khi di chuyển con trỏ trên bản đồ để vẽ pixel nhanh hơn. Kỹ thuật này rất cần thiết cho các dự án lớn hơn và bảo vệ tác phẩm nghệ thuật của bạn."
+      },
+      {
+        "title": "Sử dụng lớp phủ mẫu",
+        "description": "Cài đặt các tiện ích mở rộng trình duyệt như Blue Marble để phủ các mẫu lên khung vẽ. Điều này giúp tạo ra các thiết kế phức tạp, chính xác và phối hợp các dự án nhóm."
+      },
+      {
+        "title": "Định vị chiến lược",
+        "description": "Chọn vị trí khôn ngoan - các khu vực phổ biến bị ghi đè rất nhanh. Hãy cân nhắc các vị trí xa xôi để có tác phẩm nghệ thuật vĩnh viễn hoặc phối hợp với cộng đồng để được bảo vệ."
+      },
+      {
+        "title": "Phối hợp cộng đồng",
+        "description": "Tham gia các máy chủ Discord và cộng đồng Reddit để tham gia vào các dự án cộng tác quy mô lớn. Thời gian và tinh thần đồng đội là chìa khóa để thành công trong các cuộc chiến pixel!"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Nghệ thuật Pixel Tuyệt vời được tạo bằng Hướng dẫn Wplace live",
+    "description": "Khám phá các tác phẩm nghệ thuật cộng tác đáng kinh ngạc và các dự án cộng đồng.",
+    "items": [
+      {
+        "title": "Kiệt tác nghệ thuật Pixel",
+        "description": "Nghệ thuật cộng đồng",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Cảnh quan kỹ thuật số",
+        "description": "Nghệ thuật môi trường quy mô lớn",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Bộ sưu tập nhân vật",
+        "description": "Sáng tạo nhân vật của cộng đồng",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Họa tiết trừu tượng",
+        "description": "Nghệ thuật hình học và trừu tượng",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Tái tạo Logo",
+        "description": "Nghệ thuật pixel thương hiệu và logo",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Tưởng nhớ trò chơi",
+        "description": "Nghệ thuật pixel nhân vật trò chơi điện tử",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Khảm cờ",
+        "description": "Trưng bày cờ quốc tế",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Văn hóa Meme",
+        "description": "Nghệ thuật pixel meme trên Internet",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Sự kiện cộng đồng",
+        "description": "Kỷ niệm các sự kiện đặc biệt",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      }
+    ]
+  },
+  "rules": {
+    "name": "rules",
+    "label": "Nguyên tắc cộng đồng",
+    "title": "Quy tắc Wplace.live",
+    "description": "Tuân thủ các nguyên tắc cộng đồng này để giúp duy trì một môi trường tích cực và sáng tạo cho tất cả các nghệ sĩ.",
+    "items": [
+      {
+        "title": "Không vẽ đè lên các tác phẩm nghệ thuật một cách ngẫu nhiên",
+        "description": "Không vẽ đè lên các tác phẩm nghệ thuật khác bằng cách sử dụng các màu hoặc họa tiết ngẫu nhiên chỉ để phá hoại. Tôn trọng tác phẩm của các nghệ sĩ khác.",
+        "icon": "RiBrushFill",
+        "label": "dont"
+      },
+      {
+        "title": "Không có nội dung không phù hợp",
+        "description": "Không được phép vẽ các bức tranh liên quan đến nội dung 18+ hoặc các nhóm thù địch. Giữ cho khung vẽ thân thiện và hòa nhập.",
+        "icon": "RiProhibitedLine",
+        "label": "dont"
+      },
+      {
+        "title": "Không có tham chiếu đến trang web không phù hợp",
+        "description": "Không được tham chiếu đến các trang web không phù hợp hoặc nội dung có hại trong các tác phẩm nghệ thuật pixel của bạn.",
+        "icon": "RiLinkUnlink",
+        "label": "dont"
+      },
+      {
+        "title": "Một tài khoản cho mỗi người",
+        "description": "Không được vẽ bằng nhiều hơn một tài khoản. Mỗi người chỉ nên sử dụng tài khoản của riêng mình.",
+        "icon": "RiUserFill",
+        "label": "dont"
+      },
+      {
+        "title": "Không có bot tự động",
+        "description": "Không được phép sử dụng bot. Tất cả các pixel phải được đặt thủ công bởi người dùng thật.",
+        "icon": "RiRobot2Line",
+        "label": "dont"
+      },
+      {
+        "title": "Bảo vệ thông tin cá nhân",
+        "description": "Không được phép tiết lộ thông tin cá nhân của người dùng khác. Tôn trọng quyền riêng tư và ẩn danh.",
+        "icon": "RiShieldUserLine",
+        "label": "dont"
+      },
+      {
+        "title": "Bổ sung cho các tác phẩm nghệ thuật hiện có",
+        "description": "Việc vẽ đè lên các tác phẩm nghệ thuật khác để bổ sung cho chúng hoặc tạo ra một bức tranh cộng tác mới được cho phép và khuyến khích.",
+        "icon": "RiPaletteFill",
+        "label": "do"
+      },
+      {
+        "title": "Được phép phá hoại nội dung chính trị",
+        "description": "Phá hoại cờ của các đảng phái chính trị hoặc chân dung của các chính trị gia được cho phép như một phần của sự thể hiện sáng tạo.",
+        "icon": "RiFlagFill",
+        "label": "do"
+      }
+    ]
+  },
+  "store": {
+    "name": "store",
+    "label": "Cửa hàng ảo",
+    "title": "Cửa hàng Wplace.live: Tiền tệ Droplets & Vật phẩm nghệ thuật Pixel",
+    "description": "Khám phá hệ thống cửa hàng wplace.live với tiền tệ ảo Droplets. Mua phí vẽ, ảnh đại diện, cờ quốc gia và nâng cao trải nghiệm nghệ thuật pixel của bạn trên khung vẽ bản đồ thế giới.",
+    "buttons": [
+      {
+        "title": "Kiếm Droplets"
+      },
+      {
+        "title": "Cửa hàng vật phẩm"
+      },
+      {
+        "title": "Hồ sơ"
+      },
+      {
+        "title": "Cờ quốc gia"
+      }
+    ],
+    "items": [
+      {
+        "title": "Vẽ pixel",
+        "description": "Kiếm 1 Droplet cho mỗi pixel bạn vẽ trên khung vẽ bản đồ thế giới wplace.live",
+        "icon": "RiBrushFill",
+        "label": "earning"
+      },
+      {
+        "title": "Lên cấp",
+        "description": "Nhận thưởng 500 Droplets mỗi khi bạn lên cấp trong wplace.live",
+        "icon": "RiTrophyFill",
+        "label": "earning"
+      },
+      {
+        "title": "Mua Droplets",
+        "description": "Mua Droplets với 6 mức giá khác nhau (5$-100$), trung bình 5000 Droplets mỗi 1$, các gói cao hơn bao gồm tiền thưởng",
+        "icon": "RiShoppingCartFill",
+        "label": "earning"
+      },
+      {
+        "title": "+5 Sạc tối đa",
+        "description": "Tăng dung lượng sạc màu tối đa của bạn cho các phiên nghệ thuật pixel kéo dài",
+        "icon": "RiBatteryChargeFill",
+        "label": "store"
+      },
+      {
+        "title": "+30 Sạc màu",
+        "description": "Nạp lại nguồn cung cấp màu của bạn để tiếp tục tạo nghệ thuật pixel trên wplace.live",
+        "icon": "RiRefreshFill",
+        "label": "store"
+      },
+      {
+        "title": "Ảnh đại diện",
+        "description": "Tải lên và hiển thị hình đại diện pixel 16x16 tùy chỉnh của bạn trên wplace.live.",
+        "icon": "RiUser3Fill",
+        "label": "profile"
+      },
+      {
+        "title": "Cờ quốc gia",
+        "description": "Hiển thị cờ quốc gia của bạn bên cạnh tên người dùng và phục hồi 10% phí vẽ khi tạo nghệ thuật pixel ở các khu vực phù hợp với cờ quốc gia bạn đã mua",
+        "icon": "RiFlagFill",
+        "label": "flag"
+      }
+    ],
+    "currency": {
+      "title": "Tiền tệ Droplets",
+      "subtitle": "Tiền tệ ảo cho Wplace.live",
+      "description": "Droplets là tiền tệ ảo chính trong Wplace.live, được sử dụng để mua vật phẩm và nâng cao trải nghiệm vẽ pixel của bạn trên khung vẽ bản đồ thế giới."
+    },
+    "pricing": {
+      "droplets_suffix": "Droplets",
+      "earning_prefix": "+",
+      "cost_prefix": ""
+    },
+    "messages": {
+      "no_items": "Chưa có vật phẩm nào trong danh mục này.",
+      "cta_message": "Bắt đầu kiếm Droplets và nâng cao trải nghiệm nghệ thuật pixel của bạn!"
+    }
+  },
+  "community": {
+    "name": "community",
+    "label": "Cộng đồng",
+    "title": "Tham gia Cộng đồng Wplace.live",
+    "description": "Kết nối với hàng ngàn nghệ sĩ pixel trên khắp thế giới. Chia sẻ tác phẩm của bạn, nhận trợ giúp, báo cáo lỗi và tham gia các sự kiện cộng đồng trên nhiều nền tảng.",
+    "items": [
+      {
+        "title": "Máy chủ Discord",
+        "description": "Tham gia cộng đồng Discord hoạt động tích cực của chúng tôi để trò chuyện, nhận trợ giúp và tham gia các sự kiện cộng đồng trong thời gian thực",
+        "icon": "RiDiscordFill",
+        "url": "https://discord.gg/nKyDX9JhMT",
+        "target": "_blank",
+        "label": "discord"
+      },
+      {
+        "title": "Cộng đồng Reddit",
+        "description": "Duyệt các cuộc thảo luận, chia sẻ tác phẩm nghệ thuật và cập nhật tin tức mới nhất trên subreddit của chúng tôi",
+        "icon": "RiRedditFill",
+        "url": "https://www.reddit.com/r/WplaceLive/",
+        "target": "_blank",
+        "label": "reddit"
+      },
+      {
+        "title": "Báo cáo lỗi",
+        "description": "Báo cáo lỗi và yêu cầu tính năng để giúp cải thiện Wplace.live cho mọi người",
+        "icon": "RiBugFill",
+        "url": "https://www.reddit.com/r/WplaceLive/comments/1lhzmmq/bug_reports_and_feature_requests/",
+        "target": "_blank",
+        "label": "feedback"
+      },
+      {
+        "title": "Instagram",
+        "description": "Theo dõi chúng tôi để cập nhật hình ảnh, các tác phẩm nghệ thuật nổi bật và nội dung hậu trường",
+        "icon": "RiInstagramFill",
+        "url": "https://www.instagram.com/wplace.live/",
+        "target": "_blank",
+        "label": "instagram"
+      }
+    ],
+    "platforms": {
+      "discord": "Trò chuyện trực tiếp",
+      "reddit": "Thảo luận",
+      "feedback": "Báo cáo lỗi",
+      "instagram": "Cập nhật hình ảnh",
+      "join_title": "Tham gia Cộng đồng đang phát triển của chúng tôi",
+      "join_description": "Kết nối với hàng ngàn nghệ sĩ pixel, chia sẻ tác phẩm của bạn, nhận trợ giúp và tham gia các sự kiện cộng đồng. Dù bạn là người mới bắt đầu hay chuyên gia, mọi người đều được chào đón!",
+      "join_discord": "Tham gia Discord",
+      "browse_reddit": "Duyệt Reddit",
+      "cta_message": "Trở thành một phần của cộng đồng nghệ thuật pixel sáng tạo nhất!"
+    }
+  },
+  "colors": {
+    "name": "colors",
+    "label": "Bảng màu Wplace.live",
+    "title": "Bảng màu Wplace.live: Tất cả các màu có sẵn",
+    "description": "Khám phá bộ sưu tập màu sắc đầy đủ có sẵn trên Wplace.live. Chọn từ các màu miễn phí hoặc mở khóa các tùy chọn cao cấp bằng tiền tệ Droplets.",
+    "items": [
+      {
+        "title": "Đen",
+        "description": "#000000",
+        "label": "free"
+      },
+      {
+        "title": "Xám đậm",
+        "description": "#3c3c3c",
+        "label": "free"
+      },
+      {
+        "title": "Xám",
+        "description": "#787878",
+        "label": "free"
+      },
+      {
+        "title": "Xám nhạt",
+        "description": "#d2d2d2",
+        "label": "free"
+      },
+      {
+        "title": "Trắng",
+        "description": "#ffffff",
+        "label": "free"
+      },
+      {
+        "title": "Đỏ sẫm",
+        "description": "#600018",
+        "label": "free"
+      },
+      {
+        "title": "Đỏ",
+        "description": "#ed1c24",
+        "label": "free"
+      },
+      {
+        "title": "Cam",
+        "description": "#ff7f27",
+        "label": "free"
+      },
+      {
+        "title": "Vàng kim",
+        "description": "#f6aa09",
+        "label": "free"
+      },
+      {
+        "title": "Vàng",
+        "description": "#f9dd3b",
+        "label": "free"
+      },
+      {
+        "title": "Vàng nhạt",
+        "description": "#fffabc",
+        "label": "free"
+      },
+      {
+        "title": "Xanh lá cây đậm",
+        "description": "#0eb968",
+        "label": "free"
+      },
+      {
+        "title": "Xanh lá cây",
+        "description": "#13e67b",
+        "label": "free"
+      },
+      {
+        "title": "Xanh lá cây nhạt",
+        "description": "#87ff5e",
+        "label": "free"
+      },
+      {
+        "title": "Xanh mòng két đậm",
+        "description": "#0c816e",
+        "label": "free"
+      },
+      {
+        "title": "Xanh mòng két",
+        "description": "#10ae82",
+        "label": "free"
+      },
+      {
+        "title": "Xanh mòng két nhạt",
+        "description": "#13e1be",
+        "label": "free"
+      },
+      {
+        "title": "Xanh lơ",
+        "description": "#60f7f2",
+        "label": "free"
+      },
+      {
+        "title": "Xanh dương đậm",
+        "description": "#28509e",
+        "label": "free"
+      },
+      {
+        "title": "Xanh dương",
+        "description": "#4093e4",
+        "label": "free"
+      },
+      {
+        "title": "Chàm",
+        "description": "#6b50f6",
+        "label": "free"
+      },
+      {
+        "title": "Chàm nhạt",
+        "description": "#99b1fb",
+        "label": "free"
+      },
+      {
+        "title": "Tím đậm",
+        "description": "#780c99",
+        "label": "free"
+      },
+      {
+        "title": "Tím",
+        "description": "#aa38b9",
+        "label": "free"
+      },
+      {
+        "title": "Tím nhạt",
+        "description": "#e09ff9",
+        "label": "free"
+      },
+      {
+        "title": "Hồng đậm",
+        "description": "#cb007a",
+        "label": "free"
+      },
+      {
+        "title": "Hồng",
+        "description": "#ec1f80",
+        "label": "free"
+      },
+      {
+        "title": "Hồng nhạt",
+        "description": "#f38da9",
+        "label": "free"
+      },
+      {
+        "title": "Nâu đậm",
+        "description": "#684634",
+        "label": "free"
+      },
+      {
+        "title": "Nâu",
+        "description": "#95682a",
+        "label": "free"
+      },
+      {
+        "title": "Be",
+        "description": "#f8b277",
+        "label": "free"
+      },
+      {
+        "title": "Trong suốt",
+        "description": "trong suốt",
+        "label": "free"
+      },
+      {
+        "title": "Xám trung bình",
+        "description": "#aaaaaa",
+        "label": "paid"
+      },
+      {
+        "title": "Đỏ sậm",
+        "description": "#a50e1e",
+        "label": "paid"
+      },
+      {
+        "title": "Đỏ nhạt",
+        "description": "#fa8072",
+        "label": "paid"
+      },
+      {
+        "title": "Cam đậm",
+        "description": "#e45c1a",
+        "label": "paid"
+      },
+      {
+        "title": "Vàng kim sa đậm",
+        "description": "#9c8431",
+        "label": "paid"
+      },
+      {
+        "title": "Vàng kim sa",
+        "description": "#c5ad31",
+        "label": "paid"
+      },
+      {
+        "title": "Vàng kim sa nhạt",
+        "description": "#e8d45f",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh ô liu đậm",
+        "description": "#4a6b3a",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh ô liu",
+        "description": "#5a944a",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh ô liu nhạt",
+        "description": "#84c573",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh lơ đậm",
+        "description": "#0f799f",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh lơ nhạt",
+        "description": "#bbfaf2",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh dương nhạt",
+        "description": "#7dc7ff",
+        "label": "paid"
+      },
+      {
+        "title": "Chàm đậm",
+        "description": "#4d31b8",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh đá phiến đậm",
+        "description": "#4a4284",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh đá phiến",
+        "description": "#7a71c4",
+        "label": "paid"
+      },
+      {
+        "title": "Xanh đá phiến nhạt",
+        "description": "#b5aef1",
+        "label": "paid"
+      },
+      {
+        "title": "Đào đậm",
+        "description": "#9b5249",
+        "label": "paid"
+      },
+      {
+        "title": "Đào",
+        "description": "#d18078",
+        "label": "paid"
+      },
+      {
+        "title": "Đào nhạt",
+        "description": "#fab6a4",
+        "label": "paid"
+      },
+      {
+        "title": "Nâu nhạt",
+        "description": "#dba463",
+        "label": "paid"
+      },
+      {
+        "title": "Vàng sẫm đậm",
+        "description": "#7b6352",
+        "label": "paid"
+      },
+      {
+        "title": "Vàng sẫm",
+        "description": "#9c846b",
+        "label": "paid"
+      },
+      {
+        "title": "Vàng sẫm nhạt",
+        "description": "#d6b594",
+        "label": "paid"
+      },
+      {
+        "title": "Be đậm",
+        "description": "#d18051",
+        "label": "paid"
+      },
+      {
+        "title": "Be nhạt",
+        "description": "#ffc5a5",
+        "label": "paid"
+      },
+      {
+        "title": "Màu đá đậm",
+        "description": "#6d643f",
+        "label": "paid"
+      },
+      {
+        "title": "Màu đá",
+        "description": "#948c6b",
+        "label": "paid"
+      },
+      {
+        "title": "Màu đá nhạt",
+        "description": "#cdc59e",
+        "label": "paid"
+      },
+      {
+        "title": "Xám đậm",
+        "description": "#333941",
+        "label": "paid"
+      },
+      {
+        "title": "Xám",
+        "description": "#6d758d",
+        "label": "paid"
+      },
+      {
+        "title": "Xám nhạt",
+        "description": "#b3b9d1",
+        "label": "paid"
+      }
+    ],
+    "colors": {
+      "free_tab": "Màu miễn phí",
+      "paid_tab": "Màu cao cấp",
+      "free_count": "màu miễn phí",
+      "paid_count": "màu cao cấp",
+      "free_title": "Màu miễn phí của Wplace.live",
+      "free_description": "Mọi người dùng đều có thể sử dụng mà không cần thanh toán",
+      "paid_title": "Màu cao cấp của Wplace.live",
+      "paid_description": "Mở khóa bằng tiền tệ Droplets để tăng cường sự sáng tạo",
+      "info_title": "Bộ sưu tập màu sắc đầy đủ",
+      "info_description": "Khám phá toàn bộ phổ màu có sẵn trên Wplace.live. Từ các màu cơ bản miễn phí đến các tùy chọn cao cấp, hãy tìm thấy màu sắc hoàn hảo cho kiệt tác nghệ thuật pixel của bạn.",
+      "start_painting": "Bắt đầu vẽ",
+      "no_colors": "Chưa có màu nào trong danh mục này.",
+      "cta_message": "Nhấp vào bất kỳ màu nào để sao chép mã hex của nó!"
+    }
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Lời chứng thực",
+    "title": "Người chơi nói gì về Wplace.live",
+    "description": "Nghe từ các thành viên cộng đồng đã nâng cao trải nghiệm Wplace.live của họ với các công cụ của chúng tôi.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Alex Rivera",
+        "label": "Nghệ sĩ Kỹ thuật số & Trưởng cộng đồng",
+        "description": "Hướng dẫn Wplace live đã thay đổi cách tôi tiếp cận nghệ thuật pixel cộng tác. Các công cụ tự động hóa đã giúp tôi tiết kiệm hàng giờ cho các dự án lớn và các tính năng cộng đồng đã giúp tôi tổ chức các tác phẩm nghệ thuật nhóm tuyệt vời!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-1.png"
+        }
+      },
+      {
+        "title": "Maya Chen",
+        "label": "Nhà phát triển trò chơi & Người đam mê nghệ thuật Pixel",
+        "description": "Công cụ chuyển đổi hình ảnh thật tuyệt vời! Tôi có thể nhanh chóng biến các ý tưởng của mình thành nghệ thuật pixel cho Wplace.live. Các công cụ bảng màu giúp duy trì tính nhất quán trên tất cả các dự án của tôi.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-2.png"
+        }
+      },
+      {
+        "title": "Jordan Smith",
+        "label": "Người tổ chức cộng đồng",
+        "description": "Việc quản lý các dự án cộng tác lớn trở nên dễ dàng hơn rất nhiều với Hướng dẫn Wplace live. Các công cụ lập kế hoạch và script tự động hóa giúp phối hợp hàng trăm người đóng góp một cách liền mạch.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-3.png"
+        }
+      },
+      {
+        "title": "Luna Park",
+        "label": "Sinh viên nghệ thuật & Người mới",
+        "description": "Là một người mới làm quen với nghệ thuật pixel, các hướng dẫn và tài liệu hướng dẫn rất có giá trị. Tôi đã từ một người hoàn toàn mới bắt đầu trở thành người đóng góp cho các dự án lớn của cộng đồng chỉ trong vài tuần!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-4.png"
+        }
+      },
+      {
+        "title": "Sam Wilson",
+        "label": "Nghệ sĩ chuyên nghiệp",
+        "description": "Các công cụ điều hướng khung vẽ và tọa độ là yếu tố thay đổi cuộc chơi cho công việc đòi hỏi độ chính xác. Tôi có thể tạo ra các tác phẩm nghệ thuật chi tiết với độ chính xác mà tôi chưa bao giờ nghĩ là có thể trên một khung vẽ khổng lồ như vậy.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-5.png"
+        }
+      },
+      {
+        "title": "Zoe Martinez",
+        "label": "Giám đốc sáng tạo",
+        "description": "Các tính năng của dự án cộng đồng đã gắn kết đội ngũ của chúng tôi hơn bao giờ hết. Chúng tôi đã tạo ra một số tác phẩm cộng tác tốt nhất của mình bằng cách sử dụng các công cụ lập kế hoạch và phối hợp.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "Câu hỏi thường gặp",
+    "title": "Câu hỏi thường gặp về Wplace.live",
+    "description": "Mọi thứ bạn cần biết về nền tảng nghệ thuật pixel cộng tác.",
+    "items": [
+      {
+        "title": "Wplace.live là gì?",
+        "description": "Wplace.live là một nền tảng nghệ thuật pixel cộng tác, nơi người dùng có thể đặt các pixel trên một khung vẽ kỹ thuật số được chia sẻ để cùng nhau tạo ra tác phẩm nghệ thuật. Nền tảng này có một khung vẽ khổng lồ được phủ lên bản đồ thế giới, nơi hàng triệu người dùng cộng tác trong thời gian thực."
+      },
+      {
+        "title": "Làm cách nào để tham gia?",
+        "description": "Chỉ cần truy cập wplace.live trong trình duyệt web của bạn và bắt đầu đặt các pixel trên khung vẽ. Không cần đăng ký hoặc phần mềm đặc biệt. Đầu tiên, hãy chọn một vị trí trên bản đồ và phóng to đến một mức nhất định, sau đó chọn một màu có sẵn và nhấp vào nơi bạn muốn vẽ."
+      },
+      {
+        "title": "Sử dụng Wplace.live có miễn phí không?",
+        "description": "Hầu hết các tính năng trên Wplace.live đều miễn phí, nhưng một số màu pixel yêu cầu thanh toán để mở khóa. Bạn có thể trả tiền để truy cập nhiều màu hơn và tận hưởng trải nghiệm nâng cao với các tính năng cao cấp."
+      },
+      {
+        "title": "Làm thế nào để vẽ nhanh hơn trên Wplace.live?",
+        "description": "Giữ phím CÁCH và di chuyển con trỏ qua bản đồ để vẽ nhanh hơn. Kỹ thuật này rất cần thiết cho các dự án lớn hơn và khi bạn cần bao phủ một khu vực rộng lớn hơn một cách nhanh chóng."
+      },
+      {
+        "title": "Tôi có thể hoàn tác hoặc xóa những gì tôi đã vẽ không?",
+        "description": "Có, bạn có thể sử dụng công cụ tẩy để xóa pixel. Sau khi chọn công cụ tẩy, hãy nhấp vào pixel bạn muốn xóa. Để xóa nhanh hơn, bạn cũng có thể giữ phím CÁCH và di chuyển con trỏ qua bản đồ."
+      },
+      {
+        "title": "Bảng xếp hạng Wplace.live là gì?",
+        "description": "Wplace.live có một bảng xếp hạng xếp hạng người chơi, liên minh, quốc gia và khu vực dựa trên số lượng pixel họ đã vẽ. Bảng xếp hạng có thể được xem trong các khoảng thời gian khác nhau, chẳng hạn như hàng ngày, hàng tuần, hàng tháng và mọi lúc."
+      },
+      {
+        "title": "Nút 'Phóng to để xem pixel' có nghĩa là gì?",
+        "description": "Wplace.live sử dụng các mức phóng to của OpenStreetMap từ 1-19. Nút 'Phóng to để xem pixel' sẽ chuyển đến mức phóng to 10. Dưới mức 10, tác phẩm nghệ thuật pixel sẽ không hiển thị, nhưng trên mức 10, bạn có thể thấy tác phẩm nghệ thuật pixel được phủ lên khung vẽ."
+      },
+      {
+        "title": "Tại sao tôi thấy thông báo lỗi máy chủ?",
+        "description": "Các thông báo lỗi như 'Không có truy cập internet' hoặc 'máy chủ ngoại tuyến' thường xuất hiện khi Wplace.live đang trải qua tải lượng truy cập cao hoặc bảo trì tạm thời. Trước tiên, hãy kiểm tra kết nối internet của bạn, sau đó đợi vài phút và làm mới trang."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Khám phá Wplace.live ngay bây giờ",
+    "description": "Đắm mình vào thế giới cộng tác của Wplace.live với hướng dẫn đầy đủ của chúng tôi.",
+    "buttons": [
+      {
+        "title": "Truy cập Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Hướng dẫn Wplace live",
+      "description": "Hướng dẫn toàn diện của bạn về Wplace.live - nền tảng nghệ thuật pixel cộng tác. Truy cập các công cụ, hướng dẫn, script và tài nguyên cộng đồng.",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Hướng dẫn Wplace live"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Hướng dẫn Wplace live. Mọi quyền được bảo lưu.",
+    "nav": {
+      "items": [
+        {
+          "title": "Bắt đầu",
+          "children": [
+            {
+              "title": "Wplace.live là gì",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "Cách chơi Wplace.live",
+              "url": "/#benefit",
+              "target": "_self"
+            },
+            {
+              "title": "Mẹo & Chiến lược nâng cao",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Quy tắc Wplace.live",
+              "url": "/#rules",
+              "target": "_self"
+            },
+            {
+              "title": "Cửa hàng Wplace.live",
+              "url": "/#store",
+              "target": "_self"
+            },
+            {
+              "title": "Bảng màu Wplace.live",
+              "url": "/#colors",
+              "target": "_self"
+            },
+            {
+              "title": "Tham gia Cộng đồng Wplace.live",
+              "url": "/#community",
+              "target": "_self"
+            },
+            {
+              "title": "Lời chứng thực của người chơi",
+              "url": "/#testimonial",
+              "target": "_self"
+            },
+            {
+              "title": "Câu hỏi thường gặp",
+              "url": "/#faq",
+              "target": "_self"
+            },
+            {
+              "title": "Thống kê Wplace.live",
+              "url": "/#stats",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Công cụ & Tài nguyên",
+          "children": [
+            {
+              "title": "Chuyển ảnh thành Pixel Wplace",
+              "url": "/image-to-pixel-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Bảng màu Wplace",
+              "url": "/wplace-colors-palette",
+              "target": "_self"
+            },
+            {
+              "title": "Tìm kiếm trên Wplace",
+              "url": "/search-in-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Phát hiện sự cố",
+              "url": "/wplace-down-detector",
+              "target": "_self"
+            },
+            {
+              "title": "Blue Marble",
+              "url": "/blue-marble",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Đọc thêm về Wplace.live",
+          "children": [
+            {
+              "title": "Wplace.live là gì",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            },
+            {
+              "title": "Cách chơi Wplace.live",
+              "url": "/posts/how-to-import-pixel-arts-or-images-into-wplace-live",
+              "target": "_self"
+            },
+            {
+              "title": "Cách chơi Wplace.live",
+              "url": "/posts/how-to-search-cities-in-wplace-live",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Chính sách quyền riêng tư",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Điều khoản dịch vụ",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

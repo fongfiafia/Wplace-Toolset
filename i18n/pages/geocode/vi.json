@@ -1,0 +1,57 @@
+{
+  "title": "Wplace Tool Search - Tìm Pixel Riêng Lẻ hoặc Thành Phố trong Wplace",
+  "subtitle": "Nhập tên thành phố hoặc địa điểm bằng công cụ Wplace, chọn kết quả, sau đó nhận liên kết bản đồ wplace.live có thể chia sẻ bằng công cụ tìm kiếm Wplace.",
+  "input_placeholder": "Thành phố hoặc địa điểm (ví dụ: Hà Nội, Tháp Eiffel) - Tìm kiếm bằng Wplace tool",
+  "search_button": "Tìm Kiếm bằng Wplace Tool",
+  "select_hint": "Chọn kết quả để tạo liên kết wplace.live bằng công cụ Wplace",
+  "zoom_label": "Mức Thu Phóng",
+  "result_label": "Kết Quả Tìm Kiếm Wplace Tool",
+  "copy_link": "Sao Chép Liên Kết Wplace",
+  "open_link": "Mở Trên Wplace",
+  "copied": "Đã Sao Chép!",
+  "data_source": "Nguồn dữ liệu: OpenStreetMap Nominatim. Vui lòng tuân thủ chính sách sử dụng và giữ nguyên thông tin nguồn.",
+  "seo": {
+    "meta_title": "Wplace Tool – Tìm Pixel Riêng Lẻ hoặc Thành Phố trong Wplace",
+    "meta_description": "Tìm tọa độ vĩ độ/kinh độ của các pixel riêng lẻ hoặc thành phố trong Wplace, tạo liên kết bản đồ wplace.live có thể chia sẻ.",
+    "keywords": "công cụ wplace, tìm kiếm bằng wplace tool, tìm thành phố bằng wplace tool, tìm pixel bằng wplace tool, mã địa lý wplace, liên kết bản đồ wplace, vĩ độ kinh độ, nominatim, tìm kiếm wplace"
+  },
+  "faq": {
+    "title": "Câu Hỏi Thường Gặp về Wplace Tool Search",
+    "items": [
+      {
+        "q": "Làm thế nào để tìm tọa độ bằng công cụ Wplace?",
+        "a": "Nhập tên thành phố hoặc địa điểm vào công cụ tìm kiếm Wplace, nhấn Tìm kiếm, sau đó chọn kết quả để nhận tọa độ và liên kết wplace.live bằng công cụ Wplace."
+      },
+      {
+        "q": "Công cụ Wplace hỗ trợ những mức thu phóng nào?",
+        "a": "Công cụ Wplace hỗ trợ mức thu phóng từ 1–19. Điều chỉnh mức thu phóng khi tìm kiếm thành phố và liên kết sẽ tự động cập nhật."
+      },
+      {
+        "q": "Bạn có lưu trữ các truy vấn của tôi trong công cụ Wplace không?",
+        "a": "Không. Yêu cầu được gửi trực tiếp đến Nominatim; công cụ tìm kiếm Wplace không lưu trữ tìm kiếm của bạn trên máy chủ."
+      }
+    ]
+  },
+  "what": {
+    "title": "Công Cụ Tìm Kiếm Wplace là gì",
+    "description": "Một công cụ Wplace đơn giản giúp tìm tọa độ vĩ độ/kinh độ cho bất kỳ thành phố hoặc địa điểm nào và tạo liên kết bản đồ wplace.live có thể chia sẻ. Công cụ tìm kiếm Wplace được thiết kế như một công cụ hỗ trợ khi tính năng tìm kiếm tích hợp không khả dụng. Sử dụng công cụ tìm kiếm thành phố Wplace để tìm địa điểm hoặc công cụ tìm kiếm pixel Wplace để lấy tọa độ chính xác."
+  },
+  "how": {
+    "title": "Cách hoạt động của công cụ tìm kiếm Wplace",
+    "steps": [
+      "Nhập tên thành phố, địa danh hoặc địa chỉ vào ô tìm kiếm của công cụ Wplace",
+      "Chọn kết quả chính xác từ danh sách tìm kiếm thành phố của Wplace",
+      "Điều chỉnh mức thu phóng (1–19) nếu cần trong công cụ Wplace",
+      "Sao chép liên kết wplace.live được tạo hoặc mở trực tiếp bằng công cụ tìm kiếm Wplace"
+    ]
+  },
+  "why": {
+    "title": "Tại sao nên dùng công cụ tìm kiếm Wplace này?",
+    "bullets": [
+      "Giao diện chính thức của wplace.live không có chức năng tìm kiếm địa điểm tích hợp – công cụ Wplace lấp đầy khoảng trống này",
+      "Tự tay kéo bản đồ thế giới để tìm một thành phố vừa chậm vừa không chính xác – tìm kiếm thành phố bằng công cụ Wplace nhanh hơn",
+      "Công cụ tìm kiếm Wplace cung cấp cho bạn mã geocode nhanh + liên kết trực tiếp tới wplace.live để nhảy ngay đến vị trí chính xác",
+      "Sử dụng tìm kiếm pixel Wplace để tìm và định vị tọa độ chính xác"
+    ]
+  }
+}

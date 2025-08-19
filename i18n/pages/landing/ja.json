@@ -1,0 +1,1061 @@
+{
+  "template": "wplace-live-guide",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Wplace live ガイド",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live ガイド"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Wplaceツール",
+          "url": "#",
+          "children": [
+            {
+              "title": "Wplace用画像をピクセル化",
+              "url": "/image-to-pixel-wplace"
+            },
+            {
+              "title": "Wplace内検索",
+              "url": "/search-in-wplace"
+            },
+            {
+              "title": "Wplace用ピクセル描画",
+              "url": "/pixel-drawing-wplace"
+            },
+            {
+              "title": "Wplaceダウン検知",
+              "url": "/wplace-down-detector"
+            }
+          ]
+        },
+        {
+          "title": "Wplaceスクリプト",
+          "children": [
+            {
+              "title": "カラーパレット",
+              "url": "/wplace-colors-palette"
+            },
+            {
+              "title": "ブルーマーブル",
+              "url": "/blue-marble"
+            }
+          ]
+        },
+        {
+          "title": "アート共有",
+          "url": "#"
+        },
+        {
+          "title": "リーダーボード",
+          "url": "/wplace-leaderboard"
+        },
+        {
+          "title": "ブログ",
+          "url": "/posts"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Wplace.liveの完全ガイド - ツール＆リソース＆スクリプト",
+    "highlight_text": "完全ガイド",
+    "description": "Wplace.liveをマスターするための包括的なガイドです。必須ツール、ブラウザ拡張機能、自動化スクリプトを紹介します。専門家によるチュートリアル、コミュニティリソースなど、素晴らしいピクセルアートを作成するために必要なすべてが揃っており、この共同ピクセルアートプラットフォームの可能性を最大限に引き出します。",
+    "announcement": {
+      "label": "無料",
+      "title": "🎨 画像をピクセル化ツール",
+      "url": "/image-to-pixel-wplace"
+    },
+    "buttons": [
+      {
+        "title": "Wplace.liveを訪れる",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "variant": "default",
+        "type": "main"
+      },
+      {
+        "title": "画像をピクセルに変換",
+        "url": "/image-to-pixel-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.liveの最高のツール"
+      },
+      {
+        "title": "Wplace内を検索",
+        "url": "/search-in-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.liveの最高のツール"
+      },
+      {
+        "title": "Wplace用のピクセルを描画",
+        "url": "/pixel-drawing-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplaceの最高のツール"
+      },
+      {
+        "title": "Wplaceダウン検知器",
+        "url": "/wplace-down-detector",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.liveの最高のツール"
+      },
+      {
+        "title": "カラーパレット",
+        "url": "/wplace-colors-palette",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.liveのオーバーレイプラグインとスクリプト"
+      },
+      {
+        "title": "ブルーマーブル",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.liveのオーバーレイプラグインとスクリプト"
+      },
+      {
+        "title": "Wplaceニュース",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.liveのニュースと議論"
+      },
+      {
+        "title": "Wplaceリーダーボード",
+        "url": "/wplace-leaderboard",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.liveのニュース・議論・情報"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Wplace.liveとは",
+    "label": "はじめに",
+    "description": "Wplace.liveは、30秒ごとに1つのピクセルを世界地図に配置できる共同ピクセルアートウェブサイトです。この革新的なプラットフォームは、Redditのr/Placeの後継として、インタラクティブな世界地図に重ねられた4兆ピクセルの巨大なキャンバスを特徴としています。",
+    "image": {
+      "src": "https://www.youtube.com/watch?v=xOXtd-WzRxA"
+    },
+    "items": [
+      {
+        "title": "リアルタイムの共同作業",
+        "description": "GoogleマップとMSペイントの機能を組み合わせた永続的なキャンバスで、世界中の何百万人ものユーザーと一緒にペイントしましょう。",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "戦略的なゲームプレイ",
+        "description": "30ピクセルから始め、30秒ごとに1つ回復します。他の人と協力して大規模なアートワークを作成し、自分の作品を守りましょう。",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "グローバルキャンバス",
+        "description": "フィレンツェのハンニバルの引用からラスベガスのFalloutへのオマージュまで、世界中のアートワークを探索しましょう。",
+        "icon": "MdExplore"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Wplace.liveの遊び方",
+    "label": "遊び方",
+    "description": "共同キャンバスでのピクセルアートの旅を始めるための簡単な手順に従ってください。",
+    "items": [
+      {
+        "title": "キャンバスにアクセス",
+        "description": "ブラウザでwplace.liveにアクセスしてください。ダウンロードは不要です。4兆ピクセルの巨大な世界地図キャンバスを探索し、世界中のユーザーによる素晴らしいアートワークを見てみましょう。",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "ルールを理解する",
+        "description": "30ピクセルから始め、30秒ごとに1つ配置します。プレイすればするほどピクセルのプールは増えますが、クールダウンは一定です。慎重に戦略を立てましょう！",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "協力＆作成",
+        "description": "Discordコミュニティに参加し、他のアーティストと協力して、大規模なプロジェクトに参加しましょう。テンプレートや自動化ツールを使用して、素晴らしい共同アートを作成できます。",
+        "icon": "MdGroups"
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Wplace.liveのヒントと戦略",
+    "description": "Wplace.liveをマスターし、これらのプロのヒントでピクセルアートゲームを向上させましょう。",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "高速描画テクニック",
+        "description": "スペースキーを押しながらカーソルをマップ上で動かすと、ピクセルをより速く描画できます。このテクニックは、大規模なプロジェクトや作品を守るために不可欠です。"
+      },
+      {
+        "title": "テンプレートオーバーレイを使用する",
+        "description": "Blue Marbleのようなブラウザ拡張機能をインストールして、キャンバスにテンプレートを重ねます。これにより、正確で複雑なデザインを作成したり、チームプロジェクトを調整したりするのに役立ちます。"
+      },
+      {
+        "title": "戦略的な位置決め",
+        "description": "場所を賢く選びましょう。人気のあるエリアはすぐに上書きされます。永久的なアートの場合は遠隔地を検討するか、保護のためにコミュニティと協力しましょう。"
+      },
+      {
+        "title": "コミュニティとの連携",
+        "description": "DiscordサーバーやRedditコミュニティに参加して、大規模な共同プロジェクトに参加しましょう。タイミングとチームワークが、ピクセル戦争を成功させる鍵です！"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Wplace liveガイドで作成された素晴らしいピクセルアート",
+    "description": "信じられないほどの共同アートワークとコミュニティプロジェクトを発見してください。",
+    "items": [
+      {
+        "title": "ピクセルアートの傑作",
+        "description": "共同コミュニティアート",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "デジタルランドスケープ",
+        "description": "大規模な環境アート",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "キャラクターギャラリー",
+        "description": "コミュニティによるキャラクター作品",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "抽象的なパターン",
+        "description": "幾何学模様と抽象アート",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "ロゴの再現",
+        "description": "ブランドとロゴのピクセルアート",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "ゲームへのオマージュ",
+        "description": "ビデオゲームキャラクターアート",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "旗のモザイク",
+        "description": "国際的な旗の展示",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "ミーム文化",
+        "description": "インターネットミームのピクセルアート",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "コミュニティイベント",
+        "description": "特別イベントのお祝い",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      }
+    ]
+  },
+  "rules": {
+    "name": "rules",
+    "label": "コミュニティガイドライン",
+    "title": "Wplace.liveのルール",
+    "description": "すべてのアーティストにとってポジティブで創造的な環境を維持するために、これらのコミュニティガイドラインに従ってください。",
+    "items": [
+      {
+        "title": "ランダムにアートワークを上塗りしない",
+        "description": "他のアートワークをランダムな色やパターンで上塗りして台無しにしないでください。他のアーティストの作品を尊重しましょう。",
+        "icon": "RiBrushFill",
+        "label": "dont"
+      },
+      {
+        "title": "不適切なコンテンツの禁止",
+        "description": "18歳以上向けまたはヘイトグループに関連するペイントは許可されていません。キャンバスは家族向けで包括的なものに保ちましょう。",
+        "icon": "RiProhibitedLine",
+        "label": "dont"
+      },
+      {
+        "title": "不適切なウェブサイトへの参照の禁止",
+        "description": "ピクセルアート作品で不適切なウェブサイトや有害なコンテンツを参照しないでください。",
+        "icon": "RiLinkUnlink",
+        "label": "dont"
+      },
+      {
+        "title": "1人につき1アカウント",
+        "description": "複数のアカウントでペイントしないでください。各人は自分のアカウントのみを使用する必要があります。",
+        "icon": "RiUserFill",
+        "label": "dont"
+      },
+      {
+        "title": "自動化されたボットの禁止",
+        "description": "ボットの使用は許可されていません。すべてのピクセル配置は、本物のユーザーによって手動で行われる必要があります。",
+        "icon": "RiRobot2Line",
+        "label": "dont"
+      },
+      {
+        "title": "個人情報の保護",
+        "description": "他のユーザーの個人情報を開示することは許可されていません。プライバシーと匿名性を尊重しましょう。",
+        "icon": "RiShieldUserLine",
+        "label": "dont"
+      },
+      {
+        "title": "既存のアートワークを補完する",
+        "description": "他のアートワークを上塗りして補完したり、新しい共同描画を作成したりすることは許可されており、推奨されます。",
+        "icon": "RiPaletteFill",
+        "label": "do"
+      },
+      {
+        "title": "政治的コンテンツの破壊は許可されている",
+        "description": "政党の旗や政治家の肖像画を破壊することは、創造的な表現の一部として許可されています。",
+        "icon": "RiFlagFill",
+        "label": "do"
+      }
+    ]
+  },
+  "store": {
+    "name": "store",
+    "label": "バーチャルストア",
+    "title": "Wplace.liveストア: Droplets通貨＆ピクセルアートアイテム",
+    "description": "仮想通貨Dropletsを使ったWplace.liveのストアシステムをご紹介します。ペイントチャージ、プロフィール画像、国旗を購入し、世界地図キャンバスでのピクセルアート体験を向上させましょう。",
+    "buttons": [
+      {
+        "title": "Dropletsを獲得"
+      },
+      {
+        "title": "アイテムストア"
+      },
+      {
+        "title": "プロフィール"
+      },
+      {
+        "title": "国旗"
+      }
+    ],
+    "items": [
+      {
+        "title": "ピクセルをペイントする",
+        "description": "wplace.liveの世界地図キャンバスにペイントするピクセルごとに1 Dropletを獲得",
+        "icon": "RiBrushFill",
+        "label": "earning"
+      },
+      {
+        "title": "レベルアップ",
+        "description": "wplace.liveでレベルアップするたびに500 Dropletsのボーナスを獲得",
+        "icon": "RiTrophyFill",
+        "label": "earning"
+      },
+      {
+        "title": "Dropletsを購入",
+        "description": "6つの異なる価格帯（5〜100ドル）でDropletsを購入可能。1ドルあたり平均5000 Dropletsで、より高いパッケージにはボーナスの通貨が含まれます",
+        "icon": "RiShoppingCartFill",
+        "label": "earning"
+      },
+      {
+        "title": "+5 最大チャージ数",
+        "description": "長時間のピクセルアートセッションのために、最大ペイントチャージ容量を増やします",
+        "icon": "RiBatteryChargeFill",
+        "label": "store"
+      },
+      {
+        "title": "+30 ペイントチャージ",
+        "description": "ペイントの供給を補充し、wplace.liveでピクセルアートを作成し続けます",
+        "icon": "RiRefreshFill",
+        "label": "store"
+      },
+      {
+        "title": "プロフィール画像",
+        "description": "カスタムの16x16ピクセルアバターをwplace.liveにアップロードして表示します。",
+        "icon": "RiUser3Fill",
+        "label": "profile"
+      },
+      {
+        "title": "国旗",
+        "description": "ユーザー名の横に自分の国の旗を表示し、購入した国旗と一致する地域でピクセルアートを作成する際に、ペイントチャージの10%を回復します",
+        "icon": "RiFlagFill",
+        "label": "flag"
+      }
+    ],
+    "currency": {
+      "title": "Droplets通貨",
+      "subtitle": "Wplace.liveの仮想通貨",
+      "description": "DropletsはWplace.liveの主要な仮想通貨で、アイテムを購入し、世界地図キャンバスでのピクセルペイント体験を向上させるために使用されます。"
+    },
+    "pricing": {
+      "droplets_suffix": " Droplets",
+      "earning_prefix": "+",
+      "cost_prefix": ""
+    },
+    "messages": {
+      "no_items": "このカテゴリーにはまだアイテムがありません。",
+      "cta_message": "Dropletsを稼ぎ始め、ピクセルアート体験を向上させましょう！"
+    }
+  },
+  "community": {
+    "name": "community",
+    "label": "コミュニティ",
+    "title": "Wplace.liveコミュニティに参加しよう",
+    "description": "世界中の何千人ものピクセルアーティストとつながりましょう。作品を共有したり、助けを求めたり、バグを報告したり、複数のプラットフォームでコミュニティイベントに参加したりできます。",
+    "items": [
+      {
+        "title": "Discordサーバー",
+        "description": "リアルタイムチャット、ヘルプ、コミュニティイベントのために、活発なDiscordコミュニティに参加しましょう",
+        "icon": "RiDiscordFill",
+        "url": "https://discord.gg/nKyDX9JhMT",
+        "target": "_blank",
+        "label": "discord"
+      },
+      {
+        "title": "Redditコミュニティ",
+        "description": "ディスカッションを閲覧したり、アートワークを共有したり、サブレディットで最新ニュースを入手したりできます",
+        "icon": "RiRedditFill",
+        "url": "https://www.reddit.com/r/WplaceLive/",
+        "target": "_blank",
+        "label": "reddit"
+      },
+      {
+        "title": "バグ報告",
+        "description": "バグを報告したり、機能をリクエストしたりして、みんなのためにWplace.liveを改善するのを手伝ってください",
+        "icon": "RiBugFill",
+        "url": "https://www.reddit.com/r/WplaceLive/comments/1lhzmmq/bug_reports_and_feature_requests/",
+        "target": "_blank",
+        "label": "feedback"
+      },
+      {
+        "title": "Instagram",
+        "description": "ビジュアルアップデート、注目のアートワーク、舞台裏のコンテンツのためにフォローしてください",
+        "icon": "RiInstagramFill",
+        "url": "https://www.instagram.com/wplace.live/",
+        "target": "_blank",
+        "label": "instagram"
+      }
+    ],
+    "platforms": {
+      "discord": "ライブチャット",
+      "reddit": "ディスカッション",
+      "feedback": "バグ報告",
+      "instagram": "ビジュアルアップデート",
+      "join_title": "成長中のコミュニティに参加しよう",
+      "join_description": "何千人ものピクセルアーティストとつながり、作品を共有し、助けを求め、コミュニティイベントに参加しましょう。初心者でもベテランでも、誰もが歓迎されます！",
+      "join_discord": "Discordに参加",
+      "browse_reddit": "Redditを閲覧",
+      "cta_message": "最も創造的なピクセルアートコミュニティの一員になりましょう！"
+    }
+  },
+  "colors": {
+    "name": "colors",
+    "label": "Wpalce.liveカラーパレット",
+    "title": "Wplace.liveカラーパレット: すべての利用可能な色",
+    "description": "Wplace.liveで利用可能な色の完全なコレクションを探索してください。無料の色から選ぶか、Droplets通貨でプレミアムオプションのロックを解除してください。",
+    "items": [
+      {
+        "title": "ブラック",
+        "description": "#000000",
+        "label": "free"
+      },
+      {
+        "title": "ダークグレー",
+        "description": "#3c3c3c",
+        "label": "free"
+      },
+      {
+        "title": "グレー",
+        "description": "#787878",
+        "label": "free"
+      },
+      {
+        "title": "ライトグレー",
+        "description": "#d2d2d2",
+        "label": "free"
+      },
+      {
+        "title": "ホワイト",
+        "description": "#ffffff",
+        "label": "free"
+      },
+      {
+        "title": "ディープレッド",
+        "description": "#600018",
+        "label": "free"
+      },
+      {
+        "title": "レッド",
+        "description": "#ed1c24",
+        "label": "free"
+      },
+      {
+        "title": "オレンジ",
+        "description": "#ff7f27",
+        "label": "free"
+      },
+      {
+        "title": "ゴールド",
+        "description": "#f6aa09",
+        "label": "free"
+      },
+      {
+        "title": "イエロー",
+        "description": "#f9dd3b",
+        "label": "free"
+      },
+      {
+        "title": "ライトイエロー",
+        "description": "#fffabc",
+        "label": "free"
+      },
+      {
+        "title": "ダークグリーン",
+        "description": "#0eb968",
+        "label": "free"
+      },
+      {
+        "title": "グリーン",
+        "description": "#13e67b",
+        "label": "free"
+      },
+      {
+        "title": "ライトグリーン",
+        "description": "#87ff5e",
+        "label": "free"
+      },
+      {
+        "title": "ダークティール",
+        "description": "#0c816e",
+        "label": "free"
+      },
+      {
+        "title": "ティール",
+        "description": "#10ae82",
+        "label": "free"
+      },
+      {
+        "title": "ライトティール",
+        "description": "#13e1be",
+        "label": "free"
+      },
+      {
+        "title": "シアン",
+        "description": "#60f7f2",
+        "label": "free"
+      },
+      {
+        "title": "ダークブルー",
+        "description": "#28509e",
+        "label": "free"
+      },
+      {
+        "title": "ブルー",
+        "description": "#4093e4",
+        "label": "free"
+      },
+      {
+        "title": "インディゴ",
+        "description": "#6b50f6",
+        "label": "free"
+      },
+      {
+        "title": "ライトインディゴ",
+        "description": "#99b1fb",
+        "label": "free"
+      },
+      {
+        "title": "ダークパープル",
+        "description": "#780c99",
+        "label": "free"
+      },
+      {
+        "title": "パープル",
+        "description": "#aa38b9",
+        "label": "free"
+      },
+      {
+        "title": "ライトパープル",
+        "description": "#e09ff9",
+        "label": "free"
+      },
+      {
+        "title": "ダークピンク",
+        "description": "#cb007a",
+        "label": "free"
+      },
+      {
+        "title": "ピンク",
+        "description": "#ec1f80",
+        "label": "free"
+      },
+      {
+        "title": "ライトピンク",
+        "description": "#f38da9",
+        "label": "free"
+      },
+      {
+        "title": "ダークブラウン",
+        "description": "#684634",
+        "label": "free"
+      },
+      {
+        "title": "ブラウン",
+        "description": "#95682a",
+        "label": "free"
+      },
+      {
+        "title": "ベージュ",
+        "description": "#f8b277",
+        "label": "free"
+      },
+      {
+        "title": "透明",
+        "description": "transparent",
+        "label": "free"
+      },
+      {
+        "title": "ミディアムグレー",
+        "description": "#aaaaaa",
+        "label": "paid"
+      },
+      {
+        "title": "ダークレッド",
+        "description": "#a50e1e",
+        "label": "paid"
+      },
+      {
+        "title": "ライトレッド",
+        "description": "#fa8072",
+        "label": "paid"
+      },
+      {
+        "title": "ダークオレンジ",
+        "description": "#e45c1a",
+        "label": "paid"
+      },
+      {
+        "title": "ダークゴールデンロッド",
+        "description": "#9c8431",
+        "label": "paid"
+      },
+      {
+        "title": "ゴールデンロッド",
+        "description": "#c5ad31",
+        "label": "paid"
+      },
+      {
+        "title": "ライトゴールデンロッド",
+        "description": "#e8d45f",
+        "label": "paid"
+      },
+      {
+        "title": "ダークオリーブ",
+        "description": "#4a6b3a",
+        "label": "paid"
+      },
+      {
+        "title": "オリーブ",
+        "description": "#5a944a",
+        "label": "paid"
+      },
+      {
+        "title": "ライトオリーブ",
+        "description": "#84c573",
+        "label": "paid"
+      },
+      {
+        "title": "ダークシアン",
+        "description": "#0f799f",
+        "label": "paid"
+      },
+      {
+        "title": "ライトシアン",
+        "description": "#bbfaf2",
+        "label": "paid"
+      },
+      {
+        "title": "ライトブルー",
+        "description": "#7dc7ff",
+        "label": "paid"
+      },
+      {
+        "title": "ダークインディゴ",
+        "description": "#4d31b8",
+        "label": "paid"
+      },
+      {
+        "title": "ダークスレートブルー",
+        "description": "#4a4284",
+        "label": "paid"
+      },
+      {
+        "title": "スレートブルー",
+        "description": "#7a71c4",
+        "label": "paid"
+      },
+      {
+        "title": "ライトスレートブルー",
+        "description": "#b5aef1",
+        "label": "paid"
+      },
+      {
+        "title": "ダークピーチ",
+        "description": "#9b5249",
+        "label": "paid"
+      },
+      {
+        "title": "ピーチ",
+        "description": "#d18078",
+        "label": "paid"
+      },
+      {
+        "title": "ライトピーチ",
+        "description": "#fab6a4",
+        "label": "paid"
+      },
+      {
+        "title": "ライトブラウン",
+        "description": "#dba463",
+        "label": "paid"
+      },
+      {
+        "title": "ダークタン",
+        "description": "#7b6352",
+        "label": "paid"
+      },
+      {
+        "title": "タン",
+        "description": "#9c846b",
+        "label": "paid"
+      },
+      {
+        "title": "ライトタン",
+        "description": "#d6b594",
+        "label": "paid"
+      },
+      {
+        "title": "ダークベージュ",
+        "description": "#d18051",
+        "label": "paid"
+      },
+      {
+        "title": "ライトベージュ",
+        "description": "#ffc5a5",
+        "label": "paid"
+      },
+      {
+        "title": "ダークストーン",
+        "description": "#6d643f",
+        "label": "paid"
+      },
+      {
+        "title": "ストーン",
+        "description": "#948c6b",
+        "label": "paid"
+      },
+      {
+        "title": "ライトストーン",
+        "description": "#cdc59e",
+        "label": "paid"
+      },
+      {
+        "title": "ダークスレート",
+        "description": "#333941",
+        "label": "paid"
+      },
+      {
+        "title": "スレート",
+        "description": "#6d758d",
+        "label": "paid"
+      },
+      {
+        "title": "ライトスレート",
+        "description": "#b3b9d1",
+        "label": "paid"
+      }
+    ],
+    "colors": {
+      "free_tab": "無料の色",
+      "paid_tab": "プレミアムカラー",
+      "free_count": "無料の色",
+      "paid_count": "プレミアムカラー",
+      "free_title": "無料のWplace.liveカラー",
+      "free_description": "すべてのユーザーが無料で利用可能",
+      "paid_title": "プレミアムWplace.liveカラー",
+      "paid_description": "Droplets通貨でロックを解除して、創造性を高めましょう",
+      "info_title": "完全なカラーコレクション",
+      "info_description": "Wplace.liveで利用可能な色の全スペクトルを探索してください。基本的な無料の色からプレミアムオプションまで、あなたのピクセルアートの傑作にぴったりの色を見つけてください。",
+      "start_painting": "ペイントを始める",
+      "no_colors": "このカテゴリーには色がありません。",
+      "cta_message": "色をクリックして、その16進コードをコピーしてください！"
+    }
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "お客様の声",
+    "title": "プレイヤーがWplace.liveについて語ること",
+    "description": "私たちのツールでWplace.live体験を向上させたコミュニティメンバーの声を聞いてください。",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Alex Rivera",
+        "label": "デジタルアーティスト＆コミュニティリーダー",
+        "description": "Wplace liveガイドは、共同ピクセルアートへの私のアプローチを変えました。自動化ツールのおかげで、大規模なプロジェクトで何時間も節約でき、コミュニティ機能は素晴らしいグループアートワークを整理するのに役立ちました！",
+        "image": {
+          "src": "/imgs/users/pixel-artist-1.png"
+        }
+      },
+      {
+        "title": "Maya Chen",
+        "label": "ゲーム開発者＆ピクセルアート愛好家",
+        "description": "画像コンバーターは信じられないほど素晴らしいです！コンセプトをWplace.liveのピクセルアートに素早く変換できます。カラーパレットツールは、すべてのプロジェクトで一貫性を保つのに役立ちます。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-2.png"
+        }
+      },
+      {
+        "title": "Jordan Smith",
+        "label": "コミュニティオーガナイザー",
+        "description": "Wplace liveガイドのおかげで、大規模な共同プロジェクトの管理がずっと簡単になりました。計画ツールと自動化スクリプトは、何百人もの貢献者をシームレスに調整するのに役立ちます。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-3.png"
+        }
+      },
+      {
+        "title": "Luna Park",
+        "label": "美術学生＆初心者",
+        "description": "ピクセルアートの初心者として、チュートリアルとガイドは非常に貴重でした。わずか数週間で、全くの初心者から主要なコミュニティプロジェクトに貢献できるようになりました！",
+        "image": {
+          "src": "/imgs/users/pixel-artist-4.png"
+        }
+      },
+      {
+        "title": "Sam Wilson",
+        "label": "プロのアーティスト",
+        "description": "キャンバスナビゲーションと座標ツールは、精密な作業のゲームチェンジャーです。このような巨大なキャンバスで可能だとは思わなかった精度で、詳細なアートワークを作成できます。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-5.png"
+        }
+      },
+      {
+        "title": "Zoe Martinez",
+        "label": "クリエイティブディレクター",
+        "description": "コミュニティプロジェクト機能は、私たちのチームをこれまでにないほど団結させました。計画ツールと調整ツールを使用して、最高の共同作品のいくつかを制作しました。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "よくある質問",
+    "title": "Wplace.liveに関するよくある質問",
+    "description": "共同ピクセルアートプラットフォームについて知っておくべきことすべて。",
+    "items": [
+      {
+        "title": "Wplace.liveとは？",
+        "description": "Wplace.liveは、ユーザーが共有されたデジタルキャンバスにピクセルを配置して、一緒にアートワークを作成できる共同ピクセルアートプラットフォームです。世界地図に重ねられた巨大なキャンバスを特徴としており、何百万人ものユーザーがリアルタイムで協力しています。"
+      },
+      {
+        "title": "どうすれば参加できますか？",
+        "description": "ウェブブラウザでwplace.liveにアクセスし、キャンバスにピクセルを配置し始めるだけです。登録や特別なソフトウェアは必要ありません。まず、地図上の場所を選択して特定のレベルまでズームインし、利用可能な色を選択して、描画したい場所をクリックします。"
+      },
+      {
+        "title": "Wplace.liveは無料で利用できますか？",
+        "description": "Wplace.liveのほとんどの機能は無料で利用できますが、一部のピクセルカラーはロックを解除するために支払いが必要です。支払うことでより多くの色にアクセスし、プレミアム機能で強化された体験を楽しむことができます。"
+      },
+      {
+        "title": "Wplace.liveでより速くペイントするには？",
+        "description": "スペースキーを押しながらカーソルをマップ上で動かすと、より速くペイントできます。このテクニックは、大規模なプロジェクトや、より広いエリアを迅速にカバーする必要がある場合に不可欠です。"
+      },
+      {
+        "title": "描いたものを元に戻したり消したりできますか？",
+        "description": "はい、消しゴムツールを使用してピクセルを削除できます。消しゴムを選択した後、削除したいピクセルをクリックします。より速く消すには、スペースキーを押しながらカーソルをマップ上で動かすこともできます。"
+      },
+      {
+        "title": "Wplace.liveのリーダーボードとは？",
+        "description": "Wplace.liveは、プレイヤー、同盟、国、地域を描画したピクセルの数に基づいてランク付けするリーダーボードを備えています。ランキングは、日次、週次、月次、および全期間など、さまざまな期間で表示できます。"
+      },
+      {
+        "title": "「ピクセルを見るにはズームイン」ボタンは何を意味しますか？",
+        "description": "Wplace.liveはOpenStreetMapのズームレベル1〜19を使用しています。「ピクセルを見るにはズームイン」ボタンは、ズームレベル10にジャンプします。レベル10未満ではピクセルアートは表示されませんが、レベル10以上では、キャンバスに重ねられたピクセルアートを見ることができます。"
+      },
+      {
+        "title": "サーバーエラーメッセージが表示されるのはなぜですか？",
+        "description": "「インターネットアクセスがありません」や「サーバーがオフラインです」などのエラーメッセージは、通常、Wplace.liveがトラフィックの多い負荷や一時的なメンテナンスを経験している場合に表示されます。まずインターネット接続を確認し、数分待ってからページを更新してください。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "今すぐWplace.liveを探索しよう",
+    "description": "私たちの完全ガイドで、Wplace.liveの共同作業の世界に飛び込みましょう。",
+    "buttons": [
+      {
+        "title": "Wplace.liveを訪れる",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Wplace live ガイド",
+      "description": "Wplace.live - 共同ピクセルアートプラットフォームの包括的なガイド。ツール、チュートリアル、スクリプト、コミュニティリソースにアクセスできます。",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live ガイド"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Wplace live Guide 全著作権所有。",
+    "nav": {
+      "items": [
+        {
+          "title": "はじめに",
+          "children": [
+            {
+              "title": "Wplace.liveとは",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.liveの遊び方",
+              "url": "/#benefit",
+              "target": "_self"
+            },
+            {
+              "title": "高度なヒントと戦略",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.liveのルール",
+              "url": "/#rules",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.liveストア",
+              "url": "/#store",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.liveカラーパレット",
+              "url": "/#colors",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.liveコミュニティに参加",
+              "url": "/#community",
+              "target": "_self"
+            },
+            {
+              "title": "プレイヤーの声",
+              "url": "/#testimonial",
+              "target": "_self"
+            },
+            {
+              "title": "よくある質問",
+              "url": "/#faq",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live統計",
+              "url": "/#stats",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "ツール＆リソース",
+          "children": [
+            {
+              "title": "画像をピクセル化 Wplace",
+              "url": "/image-to-pixel-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Wplaceカラーパレット",
+              "url": "/wplace-colors-palette",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace内検索",
+              "url": "/search-in-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "ダウン検出",
+              "url": "/wplace-down-detector",
+              "target": "_self"
+            },
+            {
+              "title": "Blue Marble",
+              "url": "/blue-marble",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Wplace.live についてもっと読む",
+          "children": [
+            {
+              "title": "Wplace.live がダウンしているかどうか",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live がダウンしているかどうか",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live がダウンしているかどうか",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "プライバシーポリシー",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "利用規約",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

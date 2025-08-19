@@ -1,0 +1,89 @@
+{
+  "blog": {
+    "description": "Neuigkeite, Ressource und Update über Wplace.live Tools und Aaleitige",
+    "read_more_text": "Meh über Wplace erfahre",
+    "title": "Wplace Blog"
+  },
+  "down-detect": {
+    "latency": { "milliseconds": "{value}ms", "seconds": "{value}s" },
+    "services": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "maps": "Charte",
+      "tiles": "Tiles"
+    },
+    "status": {
+      "error": "Wplace Statusprüefig isch fehlgschlage, bitte wart 5 Minute und versuechs nomol",
+      "failed_to_fetch": "Statusabfrag isch fehlgschlage",
+      "last_updated": "Letzt Update: {time}",
+      "loading": "Lade..."
+    },
+    "title": "Wplace.live Störigs-Melder"
+  },
+  "metadata": {
+    "description": "Komplette Aaleitig zu wplace.live mit hilfriiche Tools, Browser-Erwiiterige, Automatisierigsskript und detaillierte Iifüerig. Verbesser dini Pixelkunst-Erfahrig mit üsere umfassende Ressource.",
+    "keywords": "wplace.live Leitfade, wplace Tools, Pixelkunst Skript, Browser-Erwiiterige, Automatisierigs-Tools, wplace Iifüerig, Pixelkunst Ressource",
+    "title": "Wplace.live Leitfade - Tools, Skript & kompletti Iifüerig"
+  },
+  "my_credits": {
+    "left_tip": "Verblibends Guthabe: {left_credits}",
+    "no_credits": "Kei Guthabe-Aufzeichnige",
+    "recharge": "Uflade",
+    "table": {
+      "credits": "Guthabe",
+      "status": "Status",
+      "trans_no": "Transaktionsnummer",
+      "trans_type": "Transaktionsart",
+      "updated_at": "Aktualisiert am"
+    },
+    "title": "Mis Guthabe"
+  },
+  "my_orders": {
+    "activate_order": "Bestellig aktiviere",
+    "actived": "Aktiviert",
+    "description": "Bestellige, wo mit Wplace.live Guide bezahlt worde sind.",
+    "join_discord": "Wplace Discord biitrete",
+    "no_orders": "Kei Bestellige gfunde",
+    "read_docs": "Wplace Leitfade läse",
+    "table": {
+      "amount": "Betrag",
+      "email": "E-Mail",
+      "github_username": "GitHub Benutzername",
+      "order_no": "Bestellnummer",
+      "paid_at": "Bezahlt am",
+      "product_name": "Produktname",
+      "status": "Status"
+    },
+    "tip": "",
+    "title": "Mini Bestellige"
+  },
+  "sign_modal": {
+    "cancel_title": "Abbreche",
+    "close_title": "Zuemache",
+    "continue": "Wiiter",
+    "email_placeholder": "Gib dini E-Mail-Adresse ih",
+    "email_sign_in": "Mit E-Mail aamelde",
+    "email_title": "E-Mail",
+    "forgot_password": "Passwort vergässe?",
+    "github_sign_in": "Mit GitHub aamelde",
+    "google_sign_in": "Mit Google aamelde",
+    "no_account": "Hesch nonig en Account?",
+    "or": "Oder",
+    "password_placeholder": "Gib dis Passwort ih",
+    "password_title": "Passwort",
+    "sign_in_description": "Meld dich mit dim Konto aa",
+    "sign_in_title": "Aamelde",
+    "sign_up_description": "Leg en Account aa",
+    "sign_up_title": "Registriere"
+  },
+  "user": {
+    "admin_system": "Admin-System",
+    "api_keys": "API-Schlüssel",
+    "credits": "Guthabe",
+    "my_images": "Mini Bilder",
+    "my_orders": "Mini Bestellige",
+    "sign_in": "Aamelde",
+    "sign_out": "Abmelde",
+    "user_center": "Benutzerzentrum"
+  }
+}

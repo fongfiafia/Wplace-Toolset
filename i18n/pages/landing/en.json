@@ -1,0 +1,1070 @@
+{
+  "template": "wplace-live-guide",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Wplace live Guide",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Guide"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Wplace Tools",
+          "children": [
+            {
+              "title": "Image to Pixel for Wplace",
+              "url": "/image-to-pixel-wplace"
+            },
+            {
+              "title": "Search In Wplace",
+              "url": "/search-in-wplace"
+            },
+            {
+              "title": "Drawing Pixel for Wplace",
+              "url": "/pixel-drawing-wplace"
+            },
+            {
+              "title": "Wplace Down Detect",
+              "url": "/wplace-down-detector"
+            }
+          ]
+        },
+        {
+          "title": "Wplace Scripts",
+          "children": [
+            {
+              "title": "Colors Palette",
+              "url": "/wplace-colors-palette"
+            },
+            {
+              "title": "Blue Marble",
+              "url": "/blue-marble"
+            }
+          ]
+        },
+        {
+          "title": "Share Art",
+          "url": "#"
+        },
+        {
+          "title": "Leaderboard",
+          "url": "/wplace-leaderboard"
+        },
+        {
+          "title": "Blog",
+          "url": "/posts"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Your Complete Guide About Wplace.live Tools & Down Detect & News & Scripts",
+    "highlight_text": "Complete Guide",
+    "description": "Master wplace.live with our comprehensive guide featuring essential tools, browser extensions, and automation scripts. Unlock the full potential of this collaborative pixel art platform with expert tutorials, community resources, and everything you need to create stunning pixel artwork.",
+    "announcement": {
+      "label": "Free",
+      "title": "🎨 Image to Wplace Pixel Tools",
+      "url": "/image-to-pixel-wplace"
+    },
+    "buttons": [
+      {
+        "title": "Visit Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "variant": "default",
+        "type": "main"
+      },
+      {
+        "title": "Image to Wplace Pixel",
+        "url": "/image-to-pixel-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace Best Tools"
+      },
+      {
+        "title": "Search In Wplace",
+        "url": "/search-in-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace Best Tools"
+      },
+      {
+        "title": "Drawing Pixel for Wplace",
+        "url": "/pixel-drawing-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace Best Tools"
+      },
+      {
+        "title": "Wplace Down Detector",
+        "url": "/wplace-down-detector",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live Best Tools"
+      },
+      {
+        "title": "Colors Palette",
+        "url": "/wplace-colors-palette",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live Overlay Plugins & Sripts"
+      },
+      {
+        "title": "Blue Marble",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live Overlay Plugins & Sripts"
+      },
+      {
+        "title": "Wplace News",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live News & Discussion"
+      },
+      {
+        "title": "Wplace Leaderboard",
+        "url": "/wplace-leaderboard",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live News & Discussion & Info"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "What is Wplace - The Ultimate Wplace Pixel Platform",
+    "label": "Wplace Introduction",
+    "description": "Wplace is a collaborative wplace pixel art website that lets you place one wplace pixel of paint every 30 seconds on a world map. This innovative wplace platform serves as a spiritual successor to Reddit's r/Place, featuring a massive 4 trillion wplace pixel canvas overlaid on an interactive world map for wplace pixel art creation.",
+    "image": {
+      "src": "https://www.youtube.com/watch?v=xOXtd-WzRxA"
+    },
+    "items": [
+      {
+        "title": "Real-time Wplace Collaboration",
+        "description": "Paint wplace pixel art alongside millions of users worldwide on a persistent wplace canvas that combines Google Maps with MS Paint functionality for wplace pixel creation.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Strategic Wplace Pixel Gameplay",
+        "description": "Start with 30 wplace pixels, regain one wplace pixel every 30 seconds. Collaborate with others to create large-scale wplace pixel artworks and protect your wplace creations.",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Global Wplace Canvas",
+        "description": "Explore wplace pixel artwork from around the world - from Hannibal quotes in Florence to Fallout tributes in Las Vegas on the wplace canvas.",
+        "icon": "MdExplore"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "How to Play Wplace - Master Wplace Pixel Art",
+    "label": "How to Play Wplace",
+    "description": "Follow these simple steps to start your wplace pixel art journey on the collaborative wplace canvas.",
+    "items": [
+      {
+        "title": "Access the Wplace Canvas",
+        "description": "Visit wplace in your browser - no download required. Explore the massive 4 trillion wplace pixel world map canvas and see amazing wplace pixel artwork from users worldwide.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Understand the Wplace Rules",
+        "description": "Start with 30 wplace pixels, place one wplace pixel every 30 seconds. Your wplace pixel pool expands as you play more, but the cooldown remains constant. Plan your wplace strategy carefully!",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Collaborate & Create Wplace Art",
+        "description": "Join Discord communities, coordinate with other wplace artists, and participate in large-scale wplace projects. Use image to wplace templates and automation tools to create amazing collaborative wplace pixel art.",
+        "icon": "MdGroups"
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Wplace Tips & Strategies - Master Wplace Pixel Art",
+    "description": "Master wplace with these pro wplace tips and boost your wplace pixel art game:",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Wplace Speed Drawing Technique",
+        "description": "Hold the spacebar while moving your cursor across the wplace map to draw wplace pixels faster. This wplace technique is essential for larger wplace projects and defending your wplace artwork."
+      },
+      {
+        "title": "Use Image to Wplace Template Overlays",
+        "description": "Install browser extensions like Blue Marble to overlay image to wplace templates on the wplace canvas. This helps create precise, complex wplace designs and coordinate wplace team projects."
+      },
+      {
+        "title": "Strategic Wplace Positioning",
+        "description": "Choose wplace locations wisely - popular wplace areas get overwritten quickly. Consider remote wplace locations for permanent wplace art or coordinate with wplace communities for protection."
+      },
+      {
+        "title": "Wplace Community Coordination",
+        "description": "Join Discord servers and Reddit communities to participate in large-scale collaborative wplace projects. Timing and teamwork are key to successful wplace pixel wars!"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Amazing Wplace Pixel Art Created with Wplace Guide",
+    "description": "Discover incredible collaborative wplace artwork and wplace community projects using image to wplace tools.",
+    "items": [
+      {
+        "title": "Pixel Art Masterpiece",
+        "description": "Collaborative Community Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Digital Landscape",
+        "description": "Large-scale Environmental Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Character Gallery",
+        "description": "Community Character Creations",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Abstract Patterns",
+        "description": "Geometric and Abstract Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Logo Recreation",
+        "description": "Brand and Logo Pixel Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Gaming Tributes",
+        "description": "Video Game Character Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Flag Mosaic",
+        "description": "International Flag Displays",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Meme Culture",
+        "description": "Internet Meme Pixel Art",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Community Events",
+        "description": "Special Event Celebrations",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      }
+    ]
+  },
+  "rules": {
+    "name": "rules",
+    "label": "Wplace Community Guidelines",
+    "title": "Wplace Rules - Essential Wplace Guidelines",
+    "description": "Follow these wplace community guidelines to help maintain a positive and creative wplace environment for all wplace artists.",
+    "items": [
+      {
+        "title": "Don't paint over artworks randomly",
+        "description": "Do not paint over other artworks using random colors or patterns just to mess things up. Respect other artists' work.",
+        "icon": "RiBrushFill",
+        "label": "dont"
+      },
+      {
+        "title": "No inappropriate content",
+        "description": "No +18 or hate group related paintings are allowed. Keep the canvas family-friendly and inclusive.",
+        "icon": "RiProhibitedLine",
+        "label": "dont"
+      },
+      {
+        "title": "No inappropriate website references",
+        "description": "Do not reference inappropriate websites or harmful content in your pixel art creations.",
+        "icon": "RiLinkUnlink",
+        "label": "dont"
+      },
+      {
+        "title": "One account per person",
+        "description": "Do not paint with more than one account. Each person should use only their own account.",
+        "icon": "RiUserFill",
+        "label": "dont"
+      },
+      {
+        "title": "No automated bots",
+        "description": "Use of bots is not allowed. All pixel placement should be done manually by real users.",
+        "icon": "RiRobot2Line",
+        "label": "dont"
+      },
+      {
+        "title": "Protect personal information",
+        "description": "Disclosing other users' personal information is not allowed. Respect privacy and anonymity.",
+        "icon": "RiShieldUserLine",
+        "label": "dont"
+      },
+      {
+        "title": "Complement existing artworks",
+        "description": "Painting over other artworks to complement them or create a new collaborative drawing is allowed and encouraged.",
+        "icon": "RiPaletteFill",
+        "label": "do"
+      },
+      {
+        "title": "Political content griefing allowed",
+        "description": "Griefing political party flags or portraits of politicians is allowed as part of creative expression.",
+        "icon": "RiFlagFill",
+        "label": "do"
+      }
+    ]
+  },
+  "store": {
+    "name": "store",
+    "label": "Wplace Virtual Store",
+    "title": "Wplace Store: Droplets Currency & Wplace Pixel Art Items",
+    "description": "Discover the wplace store system with Droplets virtual currency. Purchase wplace paint charges, wplace profile pictures, country flags, and enhance your wplace pixel art experience on the world map wplace canvas.",
+    "buttons": [
+      {
+        "title": "Earn Droplets"
+      },
+      {
+        "title": "Items Store"
+      },
+      {
+        "title": "Profile"
+      },
+      {
+        "title": "Country Flags"
+      }
+    ],
+    "items": [
+      {
+        "title": "Paint Pixels",
+        "description": "Earn 1 Droplet for every pixel you paint on the wplace.live world map canvas",
+        "icon": "RiBrushFill",
+        "label": "earning"
+      },
+      {
+        "title": "Level Up",
+        "description": "Receive 500 Droplets bonus each time you level up in wplace.live",
+        "icon": "RiTrophyFill",
+        "label": "earning"
+      },
+      {
+        "title": "Purchase Droplets",
+        "description": "Buy Droplets with 6 different pricing tiers ($5-$100), average 5000 Droplets per $1, Higher packages include bonus currency",
+        "icon": "RiShoppingCartFill",
+        "label": "earning"
+      },
+      {
+        "title": "+5 Max. Charges",
+        "description": "Increase your maximum paint charges capacity for extended pixel art sessions",
+        "icon": "RiBatteryChargeFill",
+        "label": "store"
+      },
+      {
+        "title": "+30 Paint Charges",
+        "description": "Recharge your paint supplies to continue creating pixel art on wplace.live",
+        "icon": "RiRefreshFill",
+        "label": "store"
+      },
+      {
+        "title": "Profile Picture",
+        "description": "Upload and display your custom 16x16 pixel avatar on wplace.live.",
+        "icon": "RiUser3Fill",
+        "label": "profile"
+      },
+      {
+        "title": "Country Flag",
+        "description": "Display your country's flag next to your username and recover 10% of paint charges when creating pixel art in regions matching your purchased country flag",
+        "icon": "RiFlagFill",
+        "label": "flag"
+      }
+    ],
+    "currency": {
+      "title": "Droplets Currency",
+      "subtitle": "Virtual currency for Wplace.live",
+      "description": "Droplets are the main virtual currency in Wplace.live, used to purchase items and enhance your pixel painting experience on the world map canvas."
+    },
+    "pricing": {
+      "droplets_suffix": "Droplets",
+      "earning_prefix": "+",
+      "cost_prefix": ""
+    },
+    "messages": {
+      "no_items": "No items available in this category yet.",
+      "cta_message": "Start earning Droplets and enhance your pixel art experience!"
+    }
+  },
+  "community": {
+    "name": "community",
+    "label": "Wplace Community",
+    "title": "Join the Wplace Community - Connect with Wplace Artists",
+    "description": "Connect with thousands of wplace pixel artists worldwide. Share your wplace creations, get wplace help, report wplace bugs, and participate in wplace community events across multiple platforms.",
+    "items": [
+      {
+        "title": "Discord Server",
+        "description": "Join our active Discord community for real-time chat, help, and community events",
+        "icon": "RiDiscordFill",
+        "url": "https://discord.gg/nKyDX9JhMT",
+        "target": "_blank",
+        "label": "discord"
+      },
+      {
+        "title": "Reddit Community",
+        "description": "Browse discussions, share artwork, and stay updated with the latest news on our subreddit",
+        "icon": "RiRedditFill",
+        "url": "https://www.reddit.com/r/WplaceLive/",
+        "target": "_blank",
+        "label": "reddit"
+      },
+      {
+        "title": "Bug Reports",
+        "description": "Report bugs and request features to help improve Wplace.live for everyone",
+        "icon": "RiBugFill",
+        "url": "https://www.reddit.com/r/WplaceLive/comments/1lhzmmq/bug_reports_and_feature_requests/",
+        "target": "_blank",
+        "label": "feedback"
+      },
+      {
+        "title": "Instagram",
+        "description": "Follow us for visual updates, featured artwork, and behind-the-scenes content",
+        "icon": "RiInstagramFill",
+        "url": "https://www.instagram.com/wplace.live/",
+        "target": "_blank",
+        "label": "instagram"
+      }
+    ],
+    "platforms": {
+      "discord": "Live Chat",
+      "reddit": "Discussions",
+      "feedback": "Bug Reports",
+      "instagram": "Visual Updates",
+      "join_title": "Join Our Growing Community",
+      "join_description": "Connect with thousands of pixel artists, share your creations, get help, and participate in community events. Whether you're a beginner or expert, everyone is welcome!",
+      "join_discord": "Join Discord",
+      "browse_reddit": "Browse Reddit",
+      "cta_message": "Be part of the most creative pixel art community!"
+    }
+  },
+  "colors": {
+    "name": "colors",
+    "label": "Wplace Color Palette",
+    "title": "Wplace Color Palette: All Available Wplace Colors",
+    "description": "Explore the complete collection of wplace colors available on wplace. Choose from free wplace colors or unlock premium wplace options with Droplets currency for your wplace pixel art.",
+    "items": [
+      {
+        "title": "Black",
+        "description": "#000000",
+        "label": "free"
+      },
+      {
+        "title": "Dark Gray",
+        "description": "#3c3c3c",
+        "label": "free"
+      },
+      {
+        "title": "Gray",
+        "description": "#787878",
+        "label": "free"
+      },
+      {
+        "title": "Light Gray",
+        "description": "#d2d2d2",
+        "label": "free"
+      },
+      {
+        "title": "White",
+        "description": "#ffffff",
+        "label": "free"
+      },
+      {
+        "title": "Deep Red",
+        "description": "#600018",
+        "label": "free"
+      },
+      {
+        "title": "Red",
+        "description": "#ed1c24",
+        "label": "free"
+      },
+      {
+        "title": "Orange",
+        "description": "#ff7f27",
+        "label": "free"
+      },
+      {
+        "title": "Gold",
+        "description": "#f6aa09",
+        "label": "free"
+      },
+      {
+        "title": "Yellow",
+        "description": "#f9dd3b",
+        "label": "free"
+      },
+      {
+        "title": "Light Yellow",
+        "description": "#fffabc",
+        "label": "free"
+      },
+      {
+        "title": "Dark Green",
+        "description": "#0eb968",
+        "label": "free"
+      },
+      {
+        "title": "Green",
+        "description": "#13e67b",
+        "label": "free"
+      },
+      {
+        "title": "Light Green",
+        "description": "#87ff5e",
+        "label": "free"
+      },
+      {
+        "title": "Dark Teal",
+        "description": "#0c816e",
+        "label": "free"
+      },
+      {
+        "title": "Teal",
+        "description": "#10ae82",
+        "label": "free"
+      },
+      {
+        "title": "Light Teal",
+        "description": "#13e1be",
+        "label": "free"
+      },
+      {
+        "title": "Cyan",
+        "description": "#60f7f2",
+        "label": "free"
+      },
+      {
+        "title": "Dark Blue",
+        "description": "#28509e",
+        "label": "free"
+      },
+      {
+        "title": "Blue",
+        "description": "#4093e4",
+        "label": "free"
+      },
+      {
+        "title": "Indigo",
+        "description": "#6b50f6",
+        "label": "free"
+      },
+      {
+        "title": "Light Indigo",
+        "description": "#99b1fb",
+        "label": "free"
+      },
+      {
+        "title": "Dark Purple",
+        "description": "#780c99",
+        "label": "free"
+      },
+      {
+        "title": "Purple",
+        "description": "#aa38b9",
+        "label": "free"
+      },
+      {
+        "title": "Light Purple",
+        "description": "#e09ff9",
+        "label": "free"
+      },
+      {
+        "title": "Dark Pink",
+        "description": "#cb007a",
+        "label": "free"
+      },
+      {
+        "title": "Pink",
+        "description": "#ec1f80",
+        "label": "free"
+      },
+      {
+        "title": "Light Pink",
+        "description": "#f38da9",
+        "label": "free"
+      },
+      {
+        "title": "Dark Brown",
+        "description": "#684634",
+        "label": "free"
+      },
+      {
+        "title": "Brown",
+        "description": "#95682a",
+        "label": "free"
+      },
+      {
+        "title": "Beige",
+        "description": "#f8b277",
+        "label": "free"
+      },
+      {
+        "title": "Transparent",
+        "description": "transparent",
+        "label": "free"
+      },
+      {
+        "title": "Medium Gray",
+        "description": "#aaaaaa",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Red",
+        "description": "#a50e1e",
+        "label": "paid"
+      },
+      {
+        "title": "Light Red",
+        "description": "#fa8072",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Orange",
+        "description": "#e45c1a",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Goldenrod",
+        "description": "#9c8431",
+        "label": "paid"
+      },
+      {
+        "title": "Goldenrod",
+        "description": "#c5ad31",
+        "label": "paid"
+      },
+      {
+        "title": "Light Goldenrod",
+        "description": "#e8d45f",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Olive",
+        "description": "#4a6b3a",
+        "label": "paid"
+      },
+      {
+        "title": "Olive",
+        "description": "#5a944a",
+        "label": "paid"
+      },
+      {
+        "title": "Light Olive",
+        "description": "#84c573",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Cyan",
+        "description": "#0f799f",
+        "label": "paid"
+      },
+      {
+        "title": "Light Cyan",
+        "description": "#bbfaf2",
+        "label": "paid"
+      },
+      {
+        "title": "Light Blue",
+        "description": "#7dc7ff",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Indigo",
+        "description": "#4d31b8",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Slate Blue",
+        "description": "#4a4284",
+        "label": "paid"
+      },
+      {
+        "title": "Slate Blue",
+        "description": "#7a71c4",
+        "label": "paid"
+      },
+      {
+        "title": "Light Slate Blue",
+        "description": "#b5aef1",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Peach",
+        "description": "#9b5249",
+        "label": "paid"
+      },
+      {
+        "title": "Peach",
+        "description": "#d18078",
+        "label": "paid"
+      },
+      {
+        "title": "Light Peach",
+        "description": "#fab6a4",
+        "label": "paid"
+      },
+      {
+        "title": "Light Brown",
+        "description": "#dba463",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Tan",
+        "description": "#7b6352",
+        "label": "paid"
+      },
+      {
+        "title": "Tan",
+        "description": "#9c846b",
+        "label": "paid"
+      },
+      {
+        "title": "Light Tan",
+        "description": "#d6b594",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Beige",
+        "description": "#d18051",
+        "label": "paid"
+      },
+      {
+        "title": "Light Beige",
+        "description": "#ffc5a5",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Stone",
+        "description": "#6d643f",
+        "label": "paid"
+      },
+      {
+        "title": "Stone",
+        "description": "#948c6b",
+        "label": "paid"
+      },
+      {
+        "title": "Light Stone",
+        "description": "#cdc59e",
+        "label": "paid"
+      },
+      {
+        "title": "Dark Slate",
+        "description": "#333941",
+        "label": "paid"
+      },
+      {
+        "title": "Slate",
+        "description": "#6d758d",
+        "label": "paid"
+      },
+      {
+        "title": "Light Slate",
+        "description": "#b3b9d1",
+        "label": "paid"
+      }
+    ],
+    "colors": {
+      "free_tab": "Free Colors",
+      "paid_tab": "Premium Colors",
+      "free_count": "free colors",
+      "paid_count": "premium colors",
+      "free_title": "Free Wplace.live Colors",
+      "free_description": "Available to all users without payment",
+      "paid_title": "Premium Wplace.live Colors",
+      "paid_description": "Unlock with Droplets currency for enhanced creativity",
+      "info_title": "Complete Color Collection",
+      "info_description": "Explore the full spectrum of colors available on Wplace.live. From basic free colors to premium options, find the perfect shade for your pixel art masterpiece.",
+      "start_painting": "Start Painting",
+      "no_colors": "No colors available in this category.",
+      "cta_message": "Click any color to copy its hex code!"
+    }
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Wplace Testimonial",
+    "title": "What Players Say About Wplace - Wplace Reviews",
+    "description": "Hear from wplace community members who've enhanced their wplace experience with our wplace tools and image to wplace converters.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Alex Rivera",
+        "label": "Digital Artist & Community Leader",
+        "description": "Wplace Guide transformed how I approach collaborative wplace pixel art. The image to wplace automation tools saved me hours on large wplace projects, and the wplace community features helped me organize amazing wplace group artworks!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-1.png"
+        }
+      },
+      {
+        "title": "Maya Chen",
+        "label": "Game Developer & Pixel Art Enthusiast",
+        "description": "The image to wplace converter is incredible! I can quickly turn my concepts into wplace pixel art for wplace. The wplace color palette tools help maintain consistency across all my wplace projects.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-2.png"
+        }
+      },
+      {
+        "title": "Jordan Smith",
+        "label": "Community Organizer",
+        "description": "Managing large collaborative projects became so much easier with Wplace live Guide. The planning tools and automation scripts help coordinate hundreds of contributors seamlessly.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-3.png"
+        }
+      },
+      {
+        "title": "Luna Park",
+        "label": "Art Student & Newcomer",
+        "description": "As someone new to pixel art, the tutorials and guides were invaluable. I went from complete beginner to contributing to major community projects in just weeks!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-4.png"
+        }
+      },
+      {
+        "title": "Sam Wilson",
+        "label": "Professional Artist",
+        "description": "The canvas navigation and coordinate tools are game-changers for precision work. I can create detailed artworks with accuracy I never thought possible on such a massive canvas.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-5.png"
+        }
+      },
+      {
+        "title": "Zoe Martinez",
+        "label": "Creative Director",
+        "description": "The community project features brought our team together like never before. We've created some of our best collaborative works using the planning and coordination tools.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "Wplace FAQ",
+    "title": "Frequently Asked Questions About Wplace - Wplace Help",
+    "description": "Everything you need to know about the collaborative wplace pixel art platform and image to wplace tools.",
+    "items": [
+      {
+        "title": "What is Wplace?",
+        "description": "Wplace is a collaborative wplace pixel art platform where users can place wplace pixels on a shared digital wplace canvas to create wplace artwork together. It features a massive wplace canvas overlaid on a world map where millions of wplace users collaborate in real-time."
+      },
+      {
+        "title": "How do I participate in Wplace?",
+        "description": "Simply visit wplace in your web browser and start placing wplace pixels on the wplace canvas. No registration or special software required. First, select a location on the wplace map and zoom in to a certain level, then choose an available wplace color and click where you want to draw wplace pixels."
+      },
+      {
+        "title": "Is it free to use Wplace?",
+        "description": "Most wplace features are free to use, but some wplace pixel colors require payment to unlock. You can pay to access more wplace colors and enjoy an enhanced wplace experience with premium features."
+      },
+      {
+        "title": "How to paint faster on Wplace?",
+        "description": "Hold SPACE and move your cursor over the wplace map to paint wplace pixels faster. This wplace technique is essential for larger wplace projects and when you need to cover more wplace area quickly."
+      },
+      {
+        "title": "Can I undo or erase what I've drawn?",
+        "description": "Yes, you can use the eraser tool to remove pixels. After selecting the eraser, click on the pixel you want to delete. For faster erasing, you can also hold SPACE and move your cursor over the map."
+      },
+      {
+        "title": "What is the Wplace.live leaderboard?",
+        "description": "Wplace.live features a leaderboard that ranks players, alliances, countries, and regions based on the number of pixels they have drawn. Rankings can be viewed for different time periods, such as daily, weekly, monthly, and all-time."
+      },
+      {
+        "title": "What does the 'Zoom in to see the pixels' button mean?",
+        "description": "Wplace.live uses OpenStreetMap zoom levels from 1-19. The 'Zoom in to see the pixels' button jumps to zoom level 10. Below level 10, pixel art won't be visible, but above level 10, you can see the pixel artwork overlaid on the canvas."
+      },
+      {
+        "title": "Why do I see server error messages?",
+        "description": "Error messages like 'No internet access' or 'servers are offline' typically appear when Wplace.live is experiencing high traffic load or temporary maintenance. Check your internet connection first, then wait a few minutes and refresh the page."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Explore Wplace Right Now - Start Your Wplace Journey",
+    "description": "Dive into the collaborative world of wplace with our complete wplace guide and image to wplace tools.",
+    "buttons": [
+      {
+        "title": "Visit Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Wplace Guide",
+      "description": "Your comprehensive wplace guide to wplace - the collaborative wplace pixel art platform. Access wplace tools, wplace tutorials, image to wplace scripts, and wplace community resources.",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Guide"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Wplace Guide All rights reserved.",
+    "nav": {
+      "items": [
+        {
+          "title": "Getting Started",
+          "children": [
+            {
+              "title": "What is Wplace",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "How to Play Wplace",
+              "url": "/#benefit",
+              "target": "_self"
+            },
+            {
+              "title": "Advanced Wplace Tips & Strategies",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Rules",
+              "url": "/#rules",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Store",
+              "url": "/#store",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Color Palette",
+              "url": "/#colors",
+              "target": "_self"
+            },
+            {
+              "title": "Join Wplace Community",
+              "url": "/#community",
+              "target": "_self"
+            },
+            {
+              "title": "Player Testimonials",
+              "url": "/#testimonial",
+              "target": "_self"
+            },
+            {
+              "title": "Frequently Asked Questions",
+              "url": "/#faq",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Statistics",
+              "url": "/#stats",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Leaderboard",
+              "url": "/wplace-leaderboard"
+            }
+          ]
+        },
+        {
+          "title": "Tools & Resources",
+          "children": [
+            {
+              "title": "Image to Wplace Pixel",
+              "url": "/image-to-pixel-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Colors Palette",
+              "url": "/wplace-colors-palette",
+              "target": "_self"
+            },
+            {
+              "title": "Search In Wplace",
+              "url": "/search-in-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Drawing Pixel for Wplace",
+              "url": "/pixel-drawing-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Down Detect",
+              "url": "/wplace-down-detector",
+              "target": "_self"
+            },
+            {
+              "title": "Blue Marble",
+              "url": "/blue-marble",
+              "target": "_self"
+            }
+            
+          ]
+        },
+        {
+          "title": "Read Wplace More",
+          "children": [
+            {
+              "title": "Is Wplace down?",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            },
+            {
+              "title": "How to Import Images into Wplace - Image to Wplace Guide",
+              "url": "/posts/how-to-import-pixel-arts-or-images-into-wplace-live",
+              "target": "_self"
+            },
+            {
+              "title": "How to Search Cities in Wplace",
+              "url": "/posts/how-to-search-cities-in-wplace-live",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "badge": "Wplace工具 - 图片像素化",
+  "title": "Wplace工具 - 极速Wplace图片像素化转换器",
+  "description": "上传图片即刻通过Wplace工具转换为像素艺术。快速本地化处理，自动匹配官方Wplace色板。支持调节像素尺寸、选择免费/付费颜色、实时预览悬停色彩信息，并以原始分辨率下载PNG文件。",
+  "buttons": {
+    "browse_tools": "浏览Wplace工具",
+    "join_community": "加入Wplace社区"
+  },
+  "converter": {
+    "title": "Wplace工具 - 图片像素转换器",
+    "description": "使用官方Wplace色板映射，将图片转化为像素艺术。",
+    "upload_label": "上传待转换图片",
+    "controls": {
+      "scale": "缩放比例",
+      "zoom": "视图缩放",
+      "pixel_size": "像素尺寸",
+      "saturation": "饱和度",
+      "remove_semi": "移除半透明像素"
+    },
+    "palettes": {
+      "title": "Wplace工具色板",
+      "free_title": "免费颜色",
+      "free_select_all": "全选免费色",
+      "free_unselect_all": "取消全选",
+      "paid_title": "付费颜色（每个2000💧）",
+      "paid_select_all": "全选付费色",
+      "paid_unselect_all": "取消全选"
+    },
+    "actions": {
+      "download": "下载PNG",
+      "copy": "复制到剪贴板",
+      "go_wplace": "前往Wplace",
+      "reset": "重置设置"
+    },
+    "metrics": {
+      "render_time": "渲染耗时"
+    },
+    "hover_tip": "悬停查看颜色及坐标信息"
+  },
+  "cta": {
+    "title": "准备好用Wplace工具创作了吗？",
+    "description": "数秒完成图片像素化转换，导出官方色PNG文件，立即在世界地图上开始创作。",
+    "button": "访问Wplace.live"
+  },
+  "seo": {
+    "why": {
+      "title": "为什么选择Wplace图片像素化工具？",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "闪电级本地化转换",
+          "description": "基于客户端的Wplace工具渲染技术 - 无需上传或服务器中转，中等尺寸图片处理仅需毫秒级时间。"
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "官方色板精准映射",
+          "description": "每个像素都对应Wplace免费/付费颜色，通过Wplace工具实现100%平台兼容性。"
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "精细化控制选项",
+          "description": "通过Wplace工具调节像素尺寸、饱和度、缩放比例，在任何设备上都能获得完美像素化效果。"
+        },
+        {
+          "icon": "RiEyeLine",
+          "title": "实时预览+悬停检测",
+          "description": "导出前可通过Wplace工具查看画布上的精确颜色和坐标信息。"
+        },
+        {
+          "icon": "RiDownloadLine",
+          "title": "原始分辨率导出",
+          "description": "下载透明背景的PNG文件，保持图片原始尺寸，获得清晰的Wplace绘制效果。"
+        }
+      ]
+    },
+    "how": {
+      "title": "Wplace图片像素化工具使用指南",
+      "steps": [
+        "上传待转换图片（推荐使用透明背景PNG格式）",
+        "通过Wplace工具选择免费/付费颜色（可随时切换选择状态）",
+        "调节像素尺寸、缩放比例和饱和度直至满意效果",
+        "在预览区悬停查看颜色坐标信息",
+        "下载PNG文件，立即前往Wplace.live开始创作"
+      ]
+    },
+    "faq": {
+      "title": "Wplace 工具 - 图片转像素常见问题",
+      "items": [
+        {
+          "q": "Wplace 工具导出的 PNG 是否只包含 Wplace 颜色？",
+          "a": "是的。Wplace 工具会量化到你选择的官方调色板（免费/付费），确保颜色精确匹配。"
+        },
+        {
+          "q": "为什么我在 Wplace 图片转像素工具中看到空白/透明区域？",
+          "a": "如果你取消选择所有颜色或启用了“移除半透明像素”，部分区域可能会按设计保持透明。"
+        },
+        {
+          "q": "Wplace 工具支持哪些图片类型？",
+          "a": "常见的 PNG/JPEG/GIF/BMP 格式都可以使用 Wplace 工具。建议使用带透明通道的 PNG 以获得最佳效果。"
+        }
+      ]
+    }
+  }
+}

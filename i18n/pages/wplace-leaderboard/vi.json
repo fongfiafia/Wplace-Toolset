@@ -1,0 +1,89 @@
+{
+  "title": "Bảng xếp hạng Wplace",
+  "description": "Theo dõi những người hoạt động xuất sắc nhất trên các khu vực, quốc gia, người chơi và liên minh trong Wplace. Xem xếp hạng cho ngày hôm nay, tuần, tháng và toàn thời gian.",
+  "seo": {
+    "meta_title": "Bảng xếp hạng Wplace - Xếp hạng các khu vực, quốc gia, người chơi và liên minh hàng đầu",
+    "meta_description": "Khám phá các khu vực, quốc gia, người chơi và liên minh hoạt động xuất sắc nhất trên Wplace.live. Với xếp hạng hàng ngày, hàng tuần, hàng tháng và toàn thời gian.",
+    "keywords": "bảng xếp hạng wplace, xếp hạng wplace, người chơi hàng đầu wplace, xếp hạng khu vực wplace, xếp hạng quốc gia wplace, liên minh wplace"
+  },
+  "sections": {
+    "regions": {
+      "title": "Xếp hạng khu vực của bảng xếp hạng Wplace",
+      "periods": {
+        "today": "Bảng xếp hạng khu vực Wplace hôm nay",
+        "week": "Bảng xếp hạng khu vực Wplace hàng tuần",
+        "month": "Bảng xếp hạng khu vực Wplace hàng tháng",
+        "all_time": "Bảng xếp hạng khu vực Wplace toàn thời gian"
+      }
+    },
+    "countries": {
+      "title": "Xếp hạng quốc gia của bảng xếp hạng Wplace",
+      "periods": {
+        "today": "Bảng xếp hạng quốc gia Wplace hôm nay",
+        "week": "Bảng xếp hạng quốc gia Wplace hàng tuần",
+        "month": "Bảng xếp hạng quốc gia Wplace hàng tháng",
+        "all_time": "Bảng xếp hạng quốc gia Wplace toàn thời gian"
+      }
+    },
+    "players": {
+      "title": "Xếp hạng người chơi của bảng xếp hạng Wplace",
+      "periods": {
+        "today": "Bảng xếp hạng người chơi Wplace hôm nay",
+        "week": "Bảng xếp hạng người chơi Wplace hàng tuần",
+        "month": "Bảng xếp hạng người chơi Wplace hàng tháng",
+        "all_time": "Bảng xếp hạng người chơi Wplace toàn thời gian"
+      }
+    },
+    "alliances": {
+      "title": "Xếp hạng liên minh của bảng xếp hạng Wplace",
+      "periods": {
+        "today": "Bảng xếp hạng liên minh Wplace hôm nay",
+        "week": "Bảng xếp hạng liên minh Wplace hàng tuần",
+        "month": "Bảng xếp hạng liên minh Wplace hàng tháng",
+        "all_time": "Bảng xếp hạng liên minh Wplace toàn thời gian"
+      }
+    }
+  },
+  "loading_text": "Đang tải dữ liệu bảng xếp hạng...",
+  "no_data_text": "Dịch vụ Wplace.live bị gián đoạn",
+  "seo_section": {
+    "about": {
+      "badge": "Về bảng xếp hạng Wplace",
+      "title": "Bảng xếp hạng Wplace là gì?",
+      "description": "Khám phá mọi thứ về hệ thống bảng xếp hạng Wplace, xếp hạng và cách leo hạng trên bảng xếp hạng Wplace.",
+      "items": [
+        {
+          "title": "Hệ thống xếp hạng bảng xếp hạng Wplace là gì?",
+          "description": "Bảng xếp hạng Wplace là hệ thống xếp hạng chính thức cho Wplace.live, theo dõi hoạt động vẽ pixel trên các khu vực, quốc gia, người chơi và liên minh. Bảng xếp hạng Wplace cung cấp thông tin thời gian thực về những người dẫn đầu cộng đồng Wplace."
+        },
+        {
+          "title": "Nguồn dữ liệu của bảng xếp hạng Wplace là gì?",
+          "description": "Dữ liệu bảng xếp hạng Wplace đến trực tiếp từ các máy chủ của Wplace.live, đảm bảo xếp hạng chính xác và cập nhật. Bảng xếp hạng Wplace được cập nhật thường xuyên để phản ánh hoạt động vẽ pixel mới nhất trên Wplace."
+        }
+      ]
+    },
+    "faq": {
+      "badge": "Câu hỏi thường gặp về bảng xếp hạng Wplace",
+      "title": "Các câu hỏi thường gặp về bảng xếp hạng Wplace",
+      "description": "Nhận câu trả lời cho các câu hỏi phổ biến về xếp hạng, tính năng của bảng xếp hạng Wplace và cách sử dụng hệ thống bảng xếp hạng Wplace.",
+      "items": [
+        {
+          "question": "Wplace là gì và bảng xếp hạng Wplace hoạt động như thế nào?",
+          "answer": "Wplace là một nền tảng nghệ thuật pixel cộng tác nơi người dùng vẽ pixel trên một bảng vẽ chung. Bảng xếp hạng Wplace xếp hạng các người tham gia theo hoạt động vẽ pixel của họ, cập nhật thời gian thực để hiển thị các chiến thắng viên Wplace hôm nay, hàng tuần, hàng tháng và toàn thời gian."
+        },
+        {
+          "question": "Những gì được theo dõi trong xếp hạng bảng xếp hạng Wplace?",
+          "answer": "Bảng xếp hạng Wplace theo dõi số pixel được vẽ bởi các khu vực, quốc gia, người chơi cá nhân và liên minh. Mỗi hạng mục trong bảng xếp hạng Wplace hiển thị 10 người hoạt động xuất sắc nhất cùng với số pixel chính xác và xếp hạng hiện tại của họ trên Wplace."
+        },
+        {
+          "question": "Sự khác biệt giữa các khoảng thời gian trong bảng xếp hạng Wplace là gì?",
+          "answer": "Bảng xếp hạng Wplace cung cấp bốn khoảng thời gian: Hôm nay hiển thị hoạt động Wplace trong ngày hiện tại, Tuần hiển thị hoạt động Wplace trong 7 ngày, Tháng theo dõi những người dẫn đầu Wplace hàng tháng và Toàn thời gian hiển thị những người đóng góp lớn nhất cho Wplace bao giờ có."
+        },
+        {
+          "question": "Tính năng cập nhật trong bảng xếp hạng Wplace là gì?",
+          "answer": "Tính năng cập nhật của bảng xếp hạng Wplace cho phép bạn cập nhật xếp hạng với dữ liệu mới nhất từ Wplace. Nhấp vào nút cập nhật trên bất kỳ phần nào của bảng xếp hạng Wplace để nhận được cập nhật thời gian thực về hoạt động và xếp hạng Wplace hiện tại."
+        }
+      ]
+    }
+  }
+}

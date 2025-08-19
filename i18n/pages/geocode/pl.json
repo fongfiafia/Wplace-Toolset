@@ -1,0 +1,57 @@
+{
+  "title": "Wplace Tool Search - Znajdź pojedyncze piksele lub miasta w Wplace",
+  "subtitle": "Wprowadź miasto lub miejsce za pomocą narzędzia Wplace, wybierz wynik, a następnie uzyskaj możliwy do udostępnienia link do mapy wplace.live dzięki wyszukiwarce Wplace.",
+  "input_placeholder": "Miasto lub miejsce (np. Tokio, Wieża Eiffla) - wyszukiwarka Wplace",
+  "search_button": "Wyszukaj w Wplace",
+  "select_hint": "Wybierz wynik, aby wygenerować link wplace.live za pomocą narzędzia Wplace",
+  "zoom_label": "Powiększenie",
+  "result_label": "Wyniki wyszukiwania Wplace",
+  "copy_link": "Kopiuj link Wplace",
+  "open_link": "Otwórz w Wplace",
+  "copied": "Skopiowano!",
+  "data_source": "Źródło danych: OpenStreetMap Nominatim. Prosimy o przestrzeganie zasad użytkowania i zachowanie atrybucji.",
+  "seo": {
+    "meta_title": "Wplace Tool – Znajdź pojedyncze piksele lub miasta w Wplace",
+    "meta_description": "Znajdź współrzędne pojedynczych pikseli lub miast w Wplace i wygeneruj możliwy do udostępnienia link do mapy wplace.live.",
+    "keywords": "narzędzie wplace, wyszukiwarka wplace, wyszukiwarka miast wplace, wyszukiwarka pikseli wplace, geokodowanie wplace, link do mapy wplace, współrzędne geograficzne, nominatim, wyszukiwanie wplace"
+  },
+  "faq": {
+    "title": "FAQ dotyczące wyszukiwarki Wplace",
+    "items": [
+      {
+        "q": "Jak znaleźć współrzędne za pomocą narzędzia Wplace?",
+        "a": "Wprowadź miasto lub miejsce w wyszukiwarce Wplace, kliknij Wyszukaj, a następnie wybierz wynik, aby uzyskać jego współrzędne i link wplace.live."
+      },
+      {
+        "q": "Jakie poziomy powiększenia obsługuje wyszukiwarka Wplace?",
+        "a": "Narzędzie Wplace obsługuje poziomy powiększenia 1–19. Dostosuj powiększenie w wyszukiwarce miast Wplace, a link zostanie automatycznie zaktualizowany."
+      },
+      {
+        "q": "Czy moje zapytania są przechowywane w narzędziu Wplace?",
+        "a": "Nie. Żądania są wysyłane bezpośrednio do Nominatim; wyszukiwarka Wplace nie przechowuje Twoich wyszukiwań na serwerze."
+      }
+    ]
+  },
+  "what": {
+    "title": "Czym jest wyszukiwarka Wplace Tool",
+    "description": "Proste narzędzie Wplace, które znajduje współrzędne geograficzne dla dowolnego miasta lub miejsca i generuje możliwy do udostępnienia link do mapy wplace.live. Wyszukiwarka Wplace została zaprojektowana jako uzupełnienie Wplace, gdzie natywna wyszukiwarka nie jest dostępna. Użyj wyszukiwarki miast Wplace, aby znaleźć lokalizacje, lub wyszukiwarki pikseli Wplace, aby uzyskać precyzyjne współrzędne."
+  },
+  "how": {
+    "title": "Jak działa wyszukiwarka Wplace Tool",
+    "steps": [
+      "Wprowadź miasto, zabytek lub adres w polu wyszukiwania Wplace",
+      "Wybierz prawidłowy wynik z listy wyszukiwania miast Wplace",
+      "Dostosuj poziom powiększenia (1–19) według potrzeb w narzędziu Wplace",
+      "Skopiuj wygenerowany link wplace.live lub otwórz go bezpośrednio za pomocą wyszukiwarki Wplace"
+    ]
+  },
+  "why": {
+    "title": "Dlaczego używać wyszukiwarki narzędzia Wplace?",
+    "bullets": [
+      "Oficjalny interfejs wplace.live nie oferuje wbudowanej wyszukiwarki miejsc – narzędzie Wplace wypełnia tę lukę",
+      "Ręczne przesuwanie mapy świata w celu znalezienia miasta jest wolne i niedokładne – wyszukiwarka miast w narzędziu Wplace jest szybsza",
+      "Wyszukiwarka Wplace daje szybki geokod + bezpośredni link do wplace.live, aby natychmiast przenieść się we właściwe miejsce",
+      "Użyj wyszukiwarki pikseli Wplace, aby precyzyjnie znaleźć współrzędne i mapowanie"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Wplace Down Detector",
+  "subtitle": "Real-time Wplace down detector monitoring dashboard for Wplace.live services",
+  "seo": {
+    "meta_title": "Wplace Down Detector - Real-time Wplace Service Status Monitor | Is Wplace.live Down?",
+    "meta_description": "Check if Wplace.live is down right now with our Wplace down detector. Monitor Wplace frontend, backend, maps, and tiles performance. Get instant Wplace status updates on system health and response times.",
+    "keywords": "wplace down detector, wplace status, wplace service monitor, wplace health check, wplace system status, wplace performance monitor, wplace uptime, wplace.live down detector"
+  },
+  "how_it_works": {
+    "title": "How Wplace Down Detector Works",
+    "paragraphs": [
+      "Wplace down detector continuously monitors Wplace.live services using automated health checks every 10 minutes.",
+      "Wplace down detector measures response times and verifies Wplace service availability across multiple components to ensure reliable Wplace.live operation.",
+      "When Wplace issues are detected, the Wplace down detector status indicators will change color and display relevant Wplace error information."
+    ]
+  },
+  "what_we_monitor": {
+    "title": "What Wplace Down Detector Monitors",
+    "services": [
+      {
+        "name": "Wplace Frontend",
+        "description": "Wplace.live main web interface accessibility and performance monitoring"
+      },
+      {
+        "name": "Wplace Backend",
+        "description": "Wplace.live API services and data processing capabilities monitoring"
+      },
+      {
+        "name": "Wplace Maps",
+        "description": "Wplace.live map rendering and geographic data services monitoring"
+      },
+      {
+        "name": "Wplace Tiles",
+        "description": "Wplace.live map tile delivery and caching system monitoring"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Wplace Down Detector FAQ",
+    "items": [
+      {
+        "q": "What do the Wplace down detector status indicators mean?",
+        "a": "Green indicates normal Wplace.live operation with good response times. Red indicates Wplace service disruption or unusually high Wplace latency."
+      },
+      {
+        "q": "How often is the Wplace status updated?",
+        "a": "Wplace down detector status checks run automatically every 10 minutes. The last Wplace update time is shown at the bottom of the monitor."
+      },
+      {
+        "q": "What should I do if Wplace service is down?",
+        "a": "First, check your internet connection. If the Wplace problem persists, you can report the Wplace issue through Wplace support channels."
+      },
+      {
+        "q": "Are the Wplace response times accurate?",
+        "a": "Wplace response times are measured from Wplace monitoring servers and may vary slightly from what you experience based on your location."
+      }
+    ]
+  },
+  "footer": {
+    "automated_by": "Automated Wplace down detector monitoring by Wplace.live",
+    "updates_frequency": "Wplace status updates every 10 minutes",
+    "support_text": "Having Wplace issues?",
+    "support_link_text": "Contact Wplace support"
+  }
+}

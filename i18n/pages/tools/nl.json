@@ -1,0 +1,102 @@
+{
+  "badge": "Wplace Tools - Afbeelding naar Pixel",
+  "title": "Wplace Tools – Snelle Wplace Afbeelding naar Pixel Art Converter voor Wplace",
+  "description": "Upload en converteer direct je afbeelding naar pixel art met Wplace tools. Razendsnelle, on-device verwerking van afbeelding naar pixel mapt kleuren naar het officiële Wplace kleurenpalet. Wplace afbeelding naar pixel converter met instelbare pixelgrootte, kies gratis/premium kleuren, live voorbeeld met hover kleurinfo en download PNG in de originele resolutie van de afbeelding.",
+  "buttons": {
+    "browse_tools": "Bekijk Wplace Tools",
+    "join_community": "Word lid van de Wplace Community"
+  },
+  "converter": {
+    "title": "Wplace Tools - Afbeelding naar Pixel Converter",
+    "description": "Transformeer je afbeelding naar pixel art met Wplace tools met officiële Wplace afbeelding naar pixel kleurmapping.",
+    "upload_label": "Upload Afbeelding naar Pixel",
+    "controls": {
+      "scale": "Schaal",
+      "zoom": "Zoom",
+      "pixel_size": "Pixel Grootte",
+      "saturation": "Verzadiging",
+      "remove_semi": "Verwijder semi-transparante pixels"
+    },
+    "palettes": {
+      "title": "Wplace Tools Kleurenpaletten",
+      "free_title": "Gratis Kleuren",
+      "free_select_all": "Selecteer Alle Gratis Kleuren",
+      "free_unselect_all": "Deselecteer Alle Gratis Kleuren",
+      "paid_title": "Betaalde Kleuren (2000💧 per stuk)",
+      "paid_select_all": "Selecteer Alle Betaalde Kleuren",
+      "paid_unselect_all": "Deselecteer Alle Betaalde Kleuren"
+    },
+    "actions": {
+      "download": "Download PNG",
+      "copy": "Kopieer naar Klembord",
+      "go_wplace": "Ga naar Wplace",
+      "reset": "Reset"
+    },
+    "metrics": {
+      "render_time": "Render tijd"
+    },
+    "hover_tip": "Hover om kleur en coördinaten te previewen"
+  },
+  "cta": {
+    "title": "Klaar om te Schilderen op Wplace met Wplace Tools?",
+    "description": "Converteer afbeelding naar pixel in seconden met Wplace tools, exporteer pixel-perfecte PNG met officiële kleuren en begin met schilderen op de wereldkaart.",
+    "button": "Bezoek Wplace.live"
+  },
+  "seo": {
+    "why": {
+      "title": "Waarom Wplace Tools - Wplace Afbeelding naar Pixel Tool Gebruiken?",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "Bliksemsnelle, on-device afbeelding naar pixel conversie",
+          "description": "Client-side rendering met Wplace tools - geen uploads of server round-trips - meestal milliseconden voor middelgrote afbeeldingen."
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "Officiële Wplace Kleurenpalet Mapping",
+          "description": "Elke pixel wordt gemapt naar de officiële Wplace gratis en betaalde kleuren voor 100% Wplace compatibiliteit met Wplace tools."
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "Gedetailleerde Wplace Tools Bediening",
+          "description": "Pas pixelgrootte, verzadiging, schaal en preview zoom aan met Wplace tools voor perfecte afbeelding naar pixel resultaten op elk apparaat."
+        },
+        {
+          "icon": "RiEyeLine",
+          "title": "Live Voorbeeld + Hover Info",
+          "description": "Inspecteer exacte kleur en coördinaten op het canvas voor het exporteren met Wplace tools."
+        },
+        {
+          "icon": "RiDownloadLine",
+          "title": "Exporteer in Originele Resolutie",
+          "description": "Download transparante PNG in de native grootte van de afbeelding voor scherp Wplace schilderwerk met Wplace tools."
+        }
+      ]
+    },
+   "how": {
+  "title": "Hoe Wplace Tools te gebruiken - Wplace Afbeelding naar Pixel Tool",
+  "steps": [
+    "Upload je afbeelding naar de pixelconverter (PNG aanbevolen voor transparantie)",
+    "Kies gratis/betaalde kleuren met de Wplace-tools (schakel Selecteren/Deselecteren in indien nodig)",
+    "Pas pixelgrootte, schaal en verzadiging aan met de Wplace-tools tot het er goed uitziet",
+    "Zweef over de preview om kleur + coördinaten te controleren in de afbeelding-naar-pixelconverter",
+    "Download PNG en begin met schilderen op Wplace.live met de Wplace-tools"
+  ]
+},
+"faq": {
+  "title": "Wplace Tools - Afbeelding naar Pixel FAQ",
+  "items": [
+    {
+      "q": "Bevat de geëxporteerde PNG van Wplace Tools alleen Wplace-kleuren?",
+      "a": "Ja. Wplace-tools kwantiseren naar het officiële palet dat je hebt geselecteerd (gratis/betaald) voor exacte kleurmatches."
+    },
+    {
+      "q": "Waarom zie ik lege/transparante gebieden in de Wplace afbeelding-naar-pixelconverter?",
+      "a": "Als je alle kleuren deselecteert in Wplace Tools of 'verwijder half-transparante pixels' inschakelt, blijven sommige gebieden bewust transparant."
+    },
+    {
+      "q": "Welke afbeeldingsformaten worden ondersteund door Wplace Tools?",
+      "a": "Gangbare formaten zoals PNG/JPEG/GIF/BMP werken met Wplace Tools. PNG met transparantie wordt aanbevolen voor de beste resultaten."
+    }
+  ]
+}}}

@@ -1,0 +1,104 @@
+{
+  "badge": "Wplace Tools - Imagen a Píxel",
+  "title": "Wplace Tools – Conversor Rápido de Imagen a Pixel Art para Wplace",
+  "description": "Sube y convierte instantáneamente tu imagen a pixel art con Wplace Tools. Procesamiento rápido de imagen a píxel en el dispositivo, mapeando colores a la paleta oficial de Wplace. Conversor de imagen a píxel con tamaño de píxel ajustable, selección de colores gratuitos/de pago, vista previa en vivo con información de color al pasar el cursor y descarga en PNG con la resolución original de la imagen.",
+  "buttons": {
+    "browse_tools": "Explorar Wplace Tools",
+    "join_community": "Unirse a la Comunidad Wplace"
+  },
+  "converter": {
+    "title": "Wplace Tools - Conversor de Imagen a Píxel",
+    "description": "Transforma tu imagen en pixel art con Wplace Tools usando el mapeo de colores oficial de Wplace.",
+    "upload_label": "Subir Imagen a Píxel",
+    "controls": {
+      "scale": "Escala",
+      "zoom": "Zoom",
+      "pixel_size": "Tamaño de Píxel",
+      "saturation": "Saturación",
+      "remove_semi": "Eliminar píxeles semitransparentes"
+    },
+    "palettes": {
+      "title": "Paletas de Colores de Wplace Tools",
+      "free_title": "Colores Gratuitos",
+      "free_select_all": "Seleccionar Todos los Colores Gratuitos",
+      "free_unselect_all": "Deseleccionar Todos los Colores Gratuitos",
+      "paid_title": "Colores de Pago (2000💧 cada uno)",
+      "paid_select_all": "Seleccionar Todos los Colores de Pago",
+      "paid_unselect_all": "Deseleccionar Todos los Colores de Pago"
+    },
+    "actions": {
+      "download": "Descargar PNG",
+      "copy": "Copiar al Portapapeles",
+      "go_wplace": "Ir a Wplace",
+      "reset": "Reiniciar"
+    },
+    "metrics": {
+      "render_time": "Tiempo de renderizado"
+    },
+    "hover_tip": "Pasa el cursor para previsualizar el color y las coordenadas"
+  },
+  "cta": {
+    "title": "¿Listo para Pintar en Wplace con Wplace Tools?",
+    "description": "Convierte imagen a píxel en segundos con Wplace Tools, exporta PNG con colores oficiales y comienza a pintar en el mapa mundial.",
+    "button": "Visitar Wplace.live"
+  },
+  "seo": {
+    "why": {
+      "title": "¿Por qué usar Wplace Tools - Herramienta de Imagen a Píxel?",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "Conversión ultrarrápida de imagen a píxel en el dispositivo",
+          "description": "Renderizado en el cliente con Wplace Tools - sin subidas ni viajes al servidor - normalmente milisegundos para imágenes medianas."
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "Mapeo a la Paleta Oficial de Wplace",
+          "description": "Cada píxel se mapea a los colores gratuitos y de pago oficiales de Wplace para un 100% de compatibilidad."
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "Controles Detallados de Wplace Tools",
+          "description": "Ajusta tamaño de píxel, saturación, escala y zoom para obtener resultados perfectos en cualquier dispositivo."
+        },
+        {
+          "icon": "RiEyeLine",
+          "title": "Vista Previa en Vivo + Información al Pasar el Cursor",
+          "description": "Inspecciona el color exacto y las coordenadas antes de exportar."
+        },
+        {
+          "icon": "RiDownloadLine",
+          "title": "Exporta en Resolución Original",
+          "description": "Descarga PNG transparente con el tamaño nativo de la imagen para pintar con precisión en Wplace."
+        }
+      ]
+    },
+    "how": {
+      "title": "Cómo usar Wplace Tools - Herramienta de imagen a píxel",
+      "steps": [
+        "Sube tu imagen al conversor de píxeles (se recomienda PNG para transparencia)",
+        "Elige colores gratuitos/pagos con las herramientas de Wplace (activa/desactiva selección según sea necesario)",
+        "Ajusta tamaño de píxel, escala y saturación con las herramientas de Wplace hasta que se vea bien",
+        "Pasa el cursor sobre la vista previa para comprobar color + coordenadas en el conversor de imagen a píxel",
+        "Descarga PNG y comienza a pintar en Wplace.live con las herramientas de Wplace"
+      ]
+    },
+    "faq": {
+      "title": "Wplace Tools - Preguntas frecuentes sobre imagen a píxel",
+      "items": [
+        {
+          "q": "¿El PNG exportado desde Wplace Tools solo contendrá colores de Wplace?",
+          "a": "Sí. Las herramientas de Wplace cuantizan a la paleta oficial que seleccionaste (gratis/paga), asegurando coincidencias exactas de color en la conversión de imagen a píxel."
+        },
+        {
+          "q": "¿Por qué veo áreas vacías/transparentes en el conversor de imagen a píxel de Wplace?",
+          "a": "Si deseleccionas todos los colores en Wplace Tools o habilitas 'eliminar píxeles semitransparentes', algunas regiones pueden permanecer transparentes intencionalmente."
+        },
+        {
+          "q": "¿Qué tipos de imagen son compatibles con Wplace Tools?",
+          "a": "Formatos comunes como PNG/JPEG/GIF/BMP funcionan con Wplace Tools. PNG con transparencia es recomendado para mejores resultados."
+        }
+      ]
+    }
+  }
+}

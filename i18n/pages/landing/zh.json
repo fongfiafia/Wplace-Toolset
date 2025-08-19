@@ -1,0 +1,1062 @@
+{
+  "template": "wplace-live-guide",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Wplace live 指南",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live 指南"
+      },
+      "url": "/"
+    },
+    "nav": {
+  "items": [
+    {
+      "title": "Wplace 工具",
+      "url": "#",
+      "children": [
+        {
+          "title": "图片转像素 (Wplace)",
+          "url": "/image-to-pixel-wplace"
+        },
+        {
+          "title": "在 Wplace 中搜索",
+          "url": "/search-in-wplace"
+        },
+        {
+          "title": "像素绘画 (Wplace)",
+          "url": "/pixel-drawing-wplace"
+        },
+        {
+          "title": "Wplace 故障检测",
+          "url": "/wplace-down-detector"
+        }
+      ]
+    },
+    {
+      "title": "Wplace 脚本",
+      "children": [
+        {
+          "title": "颜色调色板",
+          "url": "/wplace-colors-palette"
+        },
+        {
+          "title": "蓝色星球",
+          "url": "/blue-marble"
+        }
+      ]
+    },
+    {
+      "title": "分享艺术",
+      "url": "#"
+    },
+    {
+      "title": "排行榜",
+      "url": "/wplace-leaderboard"
+    },
+    {
+      "title": "博客",
+      "url": "/posts"
+    }
+  ]
+}
+,
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "关于 Wplace.live 的完整指南 - 工具、资源和脚本",
+    "highlight_text": "完整指南",
+    "description": "通过我们的综合指南，掌握 Wplace.live，其中包含必要的工具、浏览器扩展和自动化脚本。借助专家教程、社区资源以及创建令人惊叹的像素艺术所需的一切，释放这个协作式像素艺术平台的全部潜力。",
+    "announcement": {
+      "label": "免费",
+      "title": "🎨 图像转像素工具",
+      "url": "/image-to-pixel-wplace"
+    },
+    "buttons": [
+      {
+        "title": "访问 Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "variant": "default",
+        "type": "main"
+      },
+      {
+        "title": "图像转像素",
+        "url": "/image-to-pixel-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live 最佳工具"
+      },
+      {
+        "title": "在 Wplace 中搜索",
+        "url": "/search-in-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live 最佳工具"
+      },
+      {
+        "title": "为 Wplace 绘制像素图",
+        "url": "/pixel-drawing-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace 最佳工具"
+      },
+      {
+        "title": "Wplace 故障探测器",
+        "url": "/wplace-down-detector",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live 最佳工具"
+      },
+      {
+        "title": "调色板",
+        "url": "/wplace-colors-palette",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live 覆盖插件与脚本"
+      },
+      {
+        "title": "Blue Marble插件",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live 覆盖插件与脚本"
+      },
+      {
+        "title": "Wplace 新闻",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live 新闻与讨论"
+      },
+      {
+        "title": "Wplace 排行榜",
+        "url": "/wplace-leaderboard",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live 新闻、讨论与信息"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "什么是 Wplace.live",
+    "label": "简介",
+    "description": "Wplace.live 是一个协作式像素艺术网站，可让您每 30 秒在世界地图上放置一个像素。这个创新的平台是 Reddit r/Place 的精神继承者，其特色是在交互式世界地图上叠加了一个巨大的 4 万亿像素画布。",
+    "image": {
+      "src": "https://www.youtube.com/watch?v=xOXtd-WzRxA"
+    },
+    "items": [
+      {
+        "title": "实时协作",
+        "description": "与全球数百万用户一起，在一个结合了 Google 地图和 MS 画图功能的永久画布上作画。",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "战略性玩法",
+        "description": "从 30 个像素开始，每 30 秒恢复一个。与他人协作创建大型艺术作品并保护您的创作。",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "全球画布",
+        "description": "探索来自世界各地的艺术品——从佛罗伦萨的汉尼拔语录到拉斯维加斯的《辐射》致敬。",
+        "icon": "MdExplore"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "如何玩 Wplace.live",
+    "label": "玩法介绍",
+    "description": "遵循这些简单的步骤，即可在协作画布上开始您的像素艺术之旅。",
+    "items": [
+      {
+        "title": "访问画布",
+        "description": "在浏览器中访问 wplace.live - 无需下载。探索巨大的 4 万亿像素世界地图画布，并欣赏来自世界各地用户的精彩艺术作品。",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "了解规则",
+        "description": "从 30 个像素开始，每 30 秒放置一个。随着您玩得越多，您的像素池会扩大，但冷却时间保持不变。仔细规划您的策略！",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "协作与创作",
+        "description": "加入 Discord 社区，与其他艺术家协调，并参与大型项目。使用模板和自动化工具来创建令人惊叹的协作艺术。",
+        "icon": "MdGroups"
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Wplace.live 提示和策略",
+    "description": "通过这些专业提示掌握 Wplace.live 并提升您的像素艺术游戏：",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "快速绘图技巧",
+        "description": "按住空格键，同时在地图上移动光标，可以更快地绘制像素。此技术对于大型项目和保卫您的艺术作品至关重要。"
+      },
+      {
+        "title": "使用模板叠加",
+        "description": "安装像 Blue Marble 这样的浏览器扩展，将模板叠加在画布上。这有助于创建精确、复杂的设计并协调团队项目。"
+      },
+      {
+        "title": "战略性定位",
+        "description": "明智地选择位置 - 热门区域很快就会被覆盖。对于永久性艺术，可以考虑偏远地区，或与社区协调以获得保护。"
+      },
+      {
+        "title": "社区协调",
+        "description": "加入 Discord 服务器和 Reddit 社区，参与大型协作项目。时机和团队合作是像素大战成功的关键！"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "使用 Wplace live 指南创作的惊人像素艺术",
+    "description": "探索令人难以置信的协作艺术品和社区项目。",
+    "items": [
+      {
+        "title": "像素艺术杰作",
+        "description": "协作社区艺术",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "数字景观",
+        "description": "大型环境艺术",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "角色画廊",
+        "description": "社区角色创作",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "抽象图案",
+        "description": "几何和抽象艺术",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "标志重现",
+        "description": "品牌和标志像素艺术",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "游戏致敬",
+        "description": "电子游戏角色艺术",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "旗帜马赛克",
+        "description": "国际旗帜展示",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "模因文化",
+        "description": "网络模因像素艺术",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "社区活动",
+        "description": "特别活动庆祝",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      }
+    ]
+  },
+  "rules": {
+    "name": "rules",
+    "label": "社区准则",
+    "title": "Wplace.live 规则",
+    "description": "遵循这些社区准则，以帮助为所有艺术家维护一个积极和富有创造力的环境。",
+    "items": [
+      {
+        "title": "不要随意涂抹其他艺术作品",
+        "description": "不要使用随机颜色或图案随意涂抹其他艺术作品。尊重其他艺术家的作品。",
+        "icon": "RiBrushFill",
+        "label": "dont"
+      },
+      {
+        "title": "无不当内容",
+        "description": "禁止发布成人或与仇恨团体相关的画作。保持画布对家庭友好和包容。",
+        "icon": "RiProhibitedLine",
+        "label": "dont"
+      },
+      {
+        "title": "无不当网站引用",
+        "description": "不要在您的像素艺术创作中引用不当网站或有害内容。",
+        "icon": "RiLinkUnlink",
+        "label": "dont"
+      },
+      {
+        "title": "每人一个账户",
+        "description": "不要使用多个账户进行绘画。每个人只能使用自己的账户。",
+        "icon": "RiUserFill",
+        "label": "dont"
+      },
+      {
+        "title": "无自动化机器人",
+        "description": "不允许使用机器人。所有像素的放置都应由真实用户手动完成。",
+        "icon": "RiRobot2Line",
+        "label": "dont"
+      },
+      {
+        "title": "保护个人信息",
+        "description": "不允许泄露其他用户的个人信息。尊重隐私和匿名。",
+        "icon": "RiShieldUserLine",
+        "label": "dont"
+      },
+      {
+        "title": "完善现有艺术品",
+        "description": "在现有艺术品上作画以完善它们或创建新的协作画作是允许和鼓励的。",
+        "icon": "RiPaletteFill",
+        "label": "do"
+      },
+      {
+        "title": "允许破坏政治内容",
+        "description": "破坏政党旗帜或政治家肖像被视为创意表达的一部分，是允许的。",
+        "icon": "RiFlagFill",
+        "label": "do"
+      }
+    ]
+  },
+  "store": {
+    "name": "store",
+    "label": "虚拟商店",
+    "title": "Wplace.live 商店：水滴币和像素艺术物品",
+    "description": "通过水滴虚拟货币探索 wplace.live 商店系统。购买画笔电量、个人资料图片、国家/地区旗帜，并增强您在世界地图画布上的像素艺术体验。",
+    "buttons": [
+      {
+        "title": "赚取水滴"
+      },
+      {
+        "title": "物品商店"
+      },
+      {
+        "title": "个人资料"
+      },
+      {
+        "title": "国家/地区旗帜"
+      }
+    ],
+    "items": [
+      {
+        "title": "绘画像素",
+        "description": "在 wplace.live 世界地图画布上绘制的每个像素可赚取 1 个水滴",
+        "icon": "RiBrushFill",
+        "label": "earning"
+      },
+      {
+        "title": "升级",
+        "description": "每次在 wplace.live 中升级时，可获得 500 个水滴奖励",
+        "icon": "RiTrophyFill",
+        "label": "earning"
+      },
+      {
+        "title": "购买水滴",
+        "description": "以 6 种不同的价格等级（5-100 美元）购买水滴，平均每 1 美元可获得 5000 个水滴，更高级别的套餐包含额外货币",
+        "icon": "RiShoppingCartFill",
+        "label": "earning"
+      },
+      {
+        "title": "+5 最大电量",
+        "description": "增加您的最大画笔电量容量，以延长像素艺术创作时间",
+        "icon": "RiBatteryChargeFill",
+        "label": "store"
+      },
+      {
+        "title": "+30 画笔电量",
+        "description": "为您的画笔补给，以继续在 wplace.live 上创作像素艺术",
+        "icon": "RiRefreshFill",
+        "label": "store"
+      },
+      {
+        "title": "个人资料图片",
+        "description": "在 wplace.live 上上传并显示您的自定义 16x16 像素头像。",
+        "icon": "RiUser3Fill",
+        "label": "profile"
+      },
+      {
+        "title": "国家/地区旗帜",
+        "description": "在您的用户名旁边显示您国家/地区的旗帜，并在与您购买的国家/地区旗帜相匹配的区域创建像素艺术时恢复 10% 的画笔电量",
+        "icon": "RiFlagFill",
+        "label": "flag"
+      }
+    ],
+    "currency": {
+      "title": "水滴货币",
+      "subtitle": "Wplace.live 的虚拟货币",
+      "description": "水滴是 Wplace.live 的主要虚拟货币，用于购买物品并增强您在世界地图画布上的像素绘画体验。"
+    },
+    "pricing": {
+      "droplets_suffix": "水滴",
+      "earning_prefix": "+",
+      "cost_prefix": ""
+    },
+    "messages": {
+      "no_items": "此类别中尚无可用物品。",
+      "cta_message": "开始赚取水滴并增强您的像素艺术体验！"
+    }
+  },
+  "community": {
+    "name": "community",
+    "label": "社区",
+    "title": "加入 Wplace.live 社区",
+    "description": "与世界各地的数千名像素艺术家建立联系。在多个平台上分享您的创作，获得帮助，报告错误，并参与社区活动。",
+    "items": [
+      {
+        "title": "Discord 服务器",
+        "description": "加入我们活跃的 Discord 社区，进行实时聊天、寻求帮助和参与社区活动",
+        "icon": "RiDiscordFill",
+        "url": "https://discord.gg/nKyDX9JhMT",
+        "target": "_blank",
+        "label": "discord"
+      },
+      {
+        "title": "Reddit 社区",
+        "description": "浏览讨论，分享艺术作品，并在我们的 subreddit 上了解最新消息",
+        "icon": "RiRedditFill",
+        "url": "https://www.reddit.com/r/WplaceLive/",
+        "target": "_blank",
+        "label": "reddit"
+      },
+      {
+        "title": "错误报告",
+        "description": "报告错误并请求功能，以帮助为每个人改进 Wplace.live",
+        "icon": "RiBugFill",
+        "url": "https://www.reddit.com/r/WplaceLive/comments/1lhzmmq/bug_reports_and_feature_requests/",
+        "target": "_blank",
+        "label": "feedback"
+      },
+      {
+        "title": "Instagram",
+        "description": "关注我们以获取视觉更新、精选艺术品和幕后内容",
+        "icon": "RiInstagramFill",
+        "url": "https://www.instagram.com/wplace.live/",
+        "target": "_blank",
+        "label": "instagram"
+      }
+    ],
+    "platforms": {
+      "discord": "实时聊天",
+      "reddit": "讨论",
+      "feedback": "错误报告",
+      "instagram": "视觉更新",
+      "join_title": "加入我们不断壮大的社区",
+      "join_description": "与数千名像素艺术家建立联系，分享您的创作，获得帮助并参与社区活动。无论您是初学者还是专家，都欢迎加入！",
+      "join_discord": "加入 Discord",
+      "browse_reddit": "浏览 Reddit",
+      "cta_message": "成为最具创意的像素艺术社区的一员！"
+    }
+  },
+  "colors": {
+    "name": "colors",
+    "label": "Wpalce.live 调色板",
+    "title": "Wplace.live 调色板：所有可用颜色",
+    "description": "探索 Wplace.live 上可用的完整颜色集合。从免费颜色中选择，或使用水滴货币解锁高级选项。",
+    "items": [
+      {
+        "title": "黑色",
+        "description": "#000000",
+        "label": "free"
+      },
+      {
+        "title": "深灰色",
+        "description": "#3c3c3c",
+        "label": "free"
+      },
+      {
+        "title": "灰色",
+        "description": "#787878",
+        "label": "free"
+      },
+      {
+        "title": "浅灰色",
+        "description": "#d2d2d2",
+        "label": "free"
+      },
+      {
+        "title": "白色",
+        "description": "#ffffff",
+        "label": "free"
+      },
+      {
+        "title": "深红色",
+        "description": "#600018",
+        "label": "free"
+      },
+      {
+        "title": "红色",
+        "description": "#ed1c24",
+        "label": "free"
+      },
+      {
+        "title": "橙色",
+        "description": "#ff7f27",
+        "label": "free"
+      },
+      {
+        "title": "金色",
+        "description": "#f6aa09",
+        "label": "free"
+      },
+      {
+        "title": "黄色",
+        "description": "#f9dd3b",
+        "label": "free"
+      },
+      {
+        "title": "浅黄色",
+        "description": "#fffabc",
+        "label": "free"
+      },
+      {
+        "title": "深绿色",
+        "description": "#0eb968",
+        "label": "free"
+      },
+      {
+        "title": "绿色",
+        "description": "#13e67b",
+        "label": "free"
+      },
+      {
+        "title": "浅绿色",
+        "description": "#87ff5e",
+        "label": "free"
+      },
+      {
+        "title": "深青色",
+        "description": "#0c816e",
+        "label": "free"
+      },
+      {
+        "title": "青色",
+        "description": "#10ae82",
+        "label": "free"
+      },
+      {
+        "title": "浅青色",
+        "description": "#13e1be",
+        "label": "free"
+      },
+      {
+        "title": "蓝绿色",
+        "description": "#60f7f2",
+        "label": "free"
+      },
+      {
+        "title": "深蓝色",
+        "description": "#28509e",
+        "label": "free"
+      },
+      {
+        "title": "蓝色",
+        "description": "#4093e4",
+        "label": "free"
+      },
+      {
+        "title": "靛蓝色",
+        "description": "#6b50f6",
+        "label": "free"
+      },
+      {
+        "title": "浅靛蓝色",
+        "description": "#99b1fb",
+        "label": "free"
+      },
+      {
+        "title": "深紫色",
+        "description": "#780c99",
+        "label": "free"
+      },
+      {
+        "title": "紫色",
+        "description": "#aa38b9",
+        "label": "free"
+      },
+      {
+        "title": "浅紫色",
+        "description": "#e09ff9",
+        "label": "free"
+      },
+      {
+        "title": "深粉色",
+        "description": "#cb007a",
+        "label": "free"
+      },
+      {
+        "title": "粉色",
+        "description": "#ec1f80",
+        "label": "free"
+      },
+      {
+        "title": "浅粉色",
+        "description": "#f38da9",
+        "label": "free"
+      },
+      {
+        "title": "深棕色",
+        "description": "#684634",
+        "label": "free"
+      },
+      {
+        "title": "棕色",
+        "description": "#95682a",
+        "label": "free"
+      },
+      {
+        "title": "米色",
+        "description": "#f8b277",
+        "label": "free"
+      },
+      {
+        "title": "透明",
+        "description": "transparent",
+        "label": "free"
+      },
+      {
+        "title": "中灰色",
+        "description": "#aaaaaa",
+        "label": "paid"
+      },
+      {
+        "title": "深红色",
+        "description": "#a50e1e",
+        "label": "paid"
+      },
+      {
+        "title": "浅红色",
+        "description": "#fa8072",
+        "label": "paid"
+      },
+      {
+        "title": "深橙色",
+        "description": "#e45c1a",
+        "label": "paid"
+      },
+      {
+        "title": "深土黄色",
+        "description": "#9c8431",
+        "label": "paid"
+      },
+      {
+        "title": "土黄色",
+        "description": "#c5ad31",
+        "label": "paid"
+      },
+      {
+        "title": "浅土黄色",
+        "description": "#e8d45f",
+        "label": "paid"
+      },
+      {
+        "title": "深橄榄色",
+        "description": "#4a6b3a",
+        "label": "paid"
+      },
+      {
+        "title": "橄榄色",
+        "description": "#5a944a",
+        "label": "paid"
+      },
+      {
+        "title": "浅橄榄色",
+        "description": "#84c573",
+        "label": "paid"
+      },
+      {
+        "title": "深蓝绿色",
+        "description": "#0f799f",
+        "label": "paid"
+      },
+      {
+        "title": "浅蓝绿色",
+        "description": "#bbfaf2",
+        "label": "paid"
+      },
+      {
+        "title": "浅蓝色",
+        "description": "#7dc7ff",
+        "label": "paid"
+      },
+      {
+        "title": "深靛蓝色",
+        "description": "#4d31b8",
+        "label": "paid"
+      },
+      {
+        "title": "深石板蓝",
+        "description": "#4a4284",
+        "label": "paid"
+      },
+      {
+        "title": "石板蓝",
+        "description": "#7a71c4",
+        "label": "paid"
+      },
+      {
+        "title": "浅石板蓝",
+        "description": "#b5aef1",
+        "label": "paid"
+      },
+      {
+        "title": "深桃色",
+        "description": "#9b5249",
+        "label": "paid"
+      },
+      {
+        "title": "桃色",
+        "description": "#d18078",
+        "label": "paid"
+      },
+      {
+        "title": "浅桃色",
+        "description": "#fab6a4",
+        "label": "paid"
+      },
+      {
+        "title": "浅棕色",
+        "description": "#dba463",
+        "label": "paid"
+      },
+      {
+        "title": "深棕褐色",
+        "description": "#7b6352",
+        "label": "paid"
+      },
+      {
+        "title": "棕褐色",
+        "description": "#9c846b",
+        "label": "paid"
+      },
+      {
+        "title": "浅棕褐色",
+        "description": "#d6b594",
+        "label": "paid"
+      },
+      {
+        "title": "深米色",
+        "description": "#d18051",
+        "label": "paid"
+      },
+      {
+        "title": "浅米色",
+        "description": "#ffc5a5",
+        "label": "paid"
+      },
+      {
+        "title": "深石色",
+        "description": "#6d643f",
+        "label": "paid"
+      },
+      {
+        "title": "石色",
+        "description": "#948c6b",
+        "label": "paid"
+      },
+      {
+        "title": "浅石色",
+        "description": "#cdc59e",
+        "label": "paid"
+      },
+      {
+        "title": "深板岩色",
+        "description": "#333941",
+        "label": "paid"
+      },
+      {
+        "title": "板岩色",
+        "description": "#6d758d",
+        "label": "paid"
+      },
+      {
+        "title": "浅板岩色",
+        "description": "#b3b9d1",
+        "label": "paid"
+      }
+    ],
+    "colors": {
+      "free_tab": "免费颜色",
+      "paid_tab": "高级颜色",
+      "free_count": "免费颜色",
+      "paid_count": "高级颜色",
+      "free_title": "Wplace.live 免费颜色",
+      "free_description": "所有用户无需付费即可使用",
+      "paid_title": "Wplace.live 高级颜色",
+      "paid_description": "使用水滴货币解锁，以增强创造力",
+      "info_title": "完整的颜色集合",
+      "info_description": "探索 Wplace.live 上可用的所有颜色。从基本的免费颜色到高级选项，为您的像素艺术杰作找到完美的色调。",
+      "start_painting": "开始绘画",
+      "no_colors": "此类别中没有可用颜色。",
+      "cta_message": "点击任意颜色即可复制其十六进制代码！"
+    }
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "玩家评价",
+    "title": "玩家对 Wplace.live 的评价",
+    "description": "听听社区成员如何通过我们的工具提升他们的 Wplace.live 体验。",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Alex Rivera",
+        "label": "数字艺术家和社区领袖",
+        "description": "Wplace live 指南改变了我进行协作式像素艺术的方式。自动化工具为我节省了大型项目上的数小时，而社区功能帮助我组织了令人惊叹的团队艺术作品！",
+        "image": {
+          "src": "/imgs/users/pixel-artist-1.png"
+        }
+      },
+      {
+        "title": "Maya Chen",
+        "label": "游戏开发者和像素艺术爱好者",
+        "description": "图像转换器太棒了！我可以快速将我的概念转化为 Wplace.live 的像素艺术。调色板工具帮助我保持所有项目的一致性。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-2.png"
+        }
+      },
+      {
+        "title": "Jordan Smith",
+        "label": "社区组织者",
+        "description": "有了 Wplace live 指南，管理大型协作项目变得如此简单。规划工具和自动化脚本帮助无缝协调数百名贡献者。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-3.png"
+        }
+      },
+      {
+        "title": "Luna Park",
+        "label": "艺术学生和新手",
+        "description": "作为一个像素艺术新手，教程和指南对我来说非常有价值。我从一个完全的初学者，在短短几周内就成为了主要社区项目的贡献者！",
+        "image": {
+          "src": "/imgs/users/pixel-artist-4.png"
+        }
+      },
+      {
+        "title": "Sam Wilson",
+        "label": "专业艺术家",
+        "description": "画布导航和坐标工具是精确工作的游戏规则改变者。我可以在如此巨大的画布上，以我从未想过的精度创建详细的艺术作品。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-5.png"
+        }
+      },
+      {
+        "title": "Zoe Martinez",
+        "label": "创意总监",
+        "description": "社区项目功能前所未有地将我们的团队聚集在一起。我们使用规划和协调工具创作了我们一些最好的协作作品。",
+        "image": {
+          "src": "/imgs/users/pixel-artist-6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "常见问题",
+    "title": "关于 Wplace.live 的常见问题",
+    "description": "关于协作式像素艺术平台，您需要知道的一切。",
+    "items": [
+      {
+        "title": "什么是 Wplace.live？",
+        "description": "Wplace.live 是一个协作式像素艺术平台，用户可以在共享的数字画布上放置像素以共同创作艺术品。它拥有一个巨大的画布，叠加在世界地图上，数百万用户可以在其中实时协作。"
+      },
+      {
+        "title": "如何参与？",
+        "description": "只需在您的网页浏览器中访问 wplace.live 并开始在画布上放置像素即可。无需注册或特殊软件。首先，在地图上选择一个位置并放大到一定级别，然后选择一个可用的颜色并单击您想要绘制的位置。"
+      },
+      {
+        "title": "使用 Wplace.live 免费吗？",
+        "description": "Wplace.live 的大多数功能都是免费的，但有些像素颜色需要付费才能解锁。您可以付费获取更多颜色，并通过高级功能享受增强的体验。"
+      },
+      {
+        "title": "如何在 Wplace.live 上画得更快？",
+        "description": "按住空格键并在地图上移动光标，即可更快地绘画。此技术对于大型项目以及需要快速覆盖更多区域时至关重要。"
+      },
+      {
+        "title": "我可以撤销或擦除我画的东西吗？",
+        "description": "是的，您可以使用橡皮擦工具移除像素。选择橡皮擦后，单击要删除的像素。为了更快地擦除，您还可以按住空格键并在地图上移动光标。"
+      },
+      {
+        "title": "Wplace.live 排行榜是什么？",
+        "description": "Wplace.live 设有一个排行榜，根据玩家、联盟、国家和地区绘制的像素数量对其进行排名。排名可以按不同时间段查看，例如每日、每周、每月和总排名。"
+      },
+      {
+        "title": "'放大以查看像素'按钮是什么意思？",
+        "description": "Wplace.live 使用 OpenStreetMap 的 1-19 级缩放级别。'放大以查看像素'按钮会跳转到缩放级别 10。在级别 10 以下，像素艺术不可见，但在级别 10 以上，您可以看到叠加在画布上的像素艺术作品。"
+      },
+      {
+        "title": "为什么我看到服务器错误消息？",
+        "description": "'无互联网连接'或'服务器离线'等错误消息通常在 Wplace.live 遇到高流量负载或临时维护时出现。首先检查您的互联网连接，然后等待几分钟并刷新页面。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "立即探索 Wplace.live",
+    "description": "通过我们的完整指南，深入了解 Wplace.live 的协作世界。",
+    "buttons": [
+      {
+        "title": "访问 Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Wplace live 指南",
+      "description": "您关于 Wplace.live（协作式像素艺术平台）的综合指南。访问工具、教程、脚本和社区资源。",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live 指南"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Wplace live 指南 保留所有权利。",
+    "nav": {
+      "items": [
+        {
+          "title": "入门",
+          "children": [
+            {
+              "title": "什么是 Wplace.live",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "如何玩 Wplace.live",
+              "url": "/#benefit",
+              "target": "_self"
+            },
+            {
+              "title": "高级提示和策略",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live 规则",
+              "url": "/#rules",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live 商店",
+              "url": "/#store",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live 调色板",
+              "url": "/#colors",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "工具和资源",
+          "children": [
+            {
+              "title": "图像转像素 Wplace",
+              "url": "/image-to-pixel-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace 调色板",
+              "url": "/wplace-colors-palette",
+              "target": "_self"
+            },
+            {
+              "title": "在 Wplace 中搜索",
+              "url": "/search-in-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "掉线检测",
+              "url": "/wplace-down-detector",
+              "target": "_self"
+            },
+            {
+              "title": "蓝宝石",
+              "url": "/blue-marble",
+              "target": "_self"
+            },
+            {
+              "title": "加入 Wplace.live 社区",
+              "url": "/#community",
+              "target": "_self"
+            },
+            {
+              "title": "玩家评价",
+              "url": "/#testimonial",
+              "target": "_self"
+            },
+            {
+              "title": "常见问题",
+              "url": "/#faq",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live 统计数据",
+              "url": "/#stats",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "阅读更多关于 Wplace.live",
+          "children": [
+            {
+              "title": "Wplace.live 宕机了吗？",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            },
+            {
+              "title": "如何将像素艺术或图像导入 Wplace live",
+              "url": "/posts/how-to-import-pixel-arts-or-images-into-wplace-live",
+              "target": "_self"
+            },
+            {
+              "title": "如何在 Wplace live 中搜索城市",
+              "url": "/posts/how-to-search-cities-in-wplace-live",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隐私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服务条款",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

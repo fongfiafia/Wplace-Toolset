@@ -1,0 +1,67 @@
+{
+  "actions": {
+    "clear": "Effacer",
+    "download": "Télécharger",
+    "title": "Actions",
+    "upload": "Téléverser"
+  },
+  "canvas": {
+    "gridSizeLabel": "Taille de la grille",
+    "gridSizeOptions": { "16": "16x16", "32": "32x32", "64": "64x64" },
+    "pixelSizeLabel": "Taille des pixels",
+    "pixelSizeValue": "{{pixelSize}} px",
+    "showGrid": "Afficher la grille",
+    "title": "Toile"
+  },
+  "colors": {
+    "freeColorsTitle": "Couleurs gratuites",
+    "premiumColorTooltip": "{{colorName}} (Premium)",
+    "premiumColorsTitle": "Couleurs premium",
+    "title": "Couleurs"
+  },
+  "faq": {
+    "items": [
+      {
+        "answer": "Le dessin pixel Wplace fait référence aux éléments d'art pixel formatés et optimisés pour les intégrations et les projets Wplace.",
+        "question": "Qu'est-ce que le dessin pixel Wplace ?"
+      },
+      {
+        "answer": "Utilisez le bouton Télécharger pour exporter un fichier PNG. Assurez-vous de correspondre à la taille de grille requise par votre projet Wplace.",
+        "question": "Comment exporter de l'art pixel pour Wplace ?"
+      },
+      {
+        "answer": "Oui — les palettes premium incluent des couleurs plus riches adaptées pour des dessins pixel Wplace avancés.",
+        "question": "Puis-je utiliser des palettes premium ?"
+      }
+    ],
+    "title": "FAQ — Dessin pixel pour Wplace"
+  },
+  "gallery": {
+    "images": [
+      {
+        "alt": "Une épée en art pixel créée pour Wplace",
+        "url": "/images/gallery-1.png"
+      },
+      {
+        "alt": "Un personnage en art pixel créé pour Wplace",
+        "url": "/images/gallery-2.png"
+      },
+      {
+        "alt": "Un paysage en art pixel créé pour Wplace",
+        "url": "/images/gallery-3.png"
+      }
+    ],
+    "subtitle": "Une galerie sélectionnée d'exemples de dessins pixel pour Wplace. Téléversez vos propres éléments de dessin pixel Wplace pour les présenter ici.",
+    "title": "Galerie d'art pixel Wplace"
+  },
+  "header": {
+    "subtitle": "Créez des dessins pixel, de l'art pixel et des dessins pixel pour Wplace avec l'éditeur de dessin pixel Wplace. Wplace vous permet de concevoir rapidement des éléments de dessin pixel de manière simple.",
+    "title": "Dessin pixel pour Wplace — Éditeur de dessin pixel Wplace"
+  },
+  "seo": {
+    "keywords": "Wplace, dessin pixel, dessin pixel pour Wplace, art pixel, art pixel Wplace",
+    "meta_description": "Créez des dessins pixel et de l'art pixel pour Wplace avec notre éditeur. Exporter des fichiers PNG, gérer les palettes et construire des éléments pour Wplace.",
+    "meta_title": "Dessin pixel Wplace — Dessin pixel pour Wplace"
+  },
+  "tools": { "eraser": "Gomme", "pencil": "Crayon", "title": "Outils" }
+}

@@ -1,0 +1,57 @@
+{
+  "copied": "Kopiert!",
+  "copy_link": "Wplace-Link kopieren",
+  "data_source": "Datenquelle: OpenStreetMap Nominatim. Bitte beachten Sie die Nutzungsrichtlinien und geben Sie die Quelle an.",
+  "faq": {
+    "items": [
+      {
+        "a": "Gib eine Stadt oder einen Ort in die Wplace-Tool-Suche ein, klicke auf Suchen, wähle dann ein Ergebnis aus, um dessen Koordinaten und einen wplace.live-Link zu erhalten.",
+        "q": "Wie finde ich Koordinaten mit dem Wplace-Tool?"
+      },
+      {
+        "a": "Das Wplace-Tool unterstützt Zoomstufen 1–19. Passe den Zoom in der Städtesuche an und der Link wird automatisch aktualisiert.",
+        "q": "Welche Zoomstufen unterstützt die Wplace-Tool-Suche?"
+      },
+      {
+        "a": "Nein. Anfragen gehen direkt an Nominatim; die Wplace-Tool-Suche speichert Ihre Suchanfragen nicht auf einem Server.",
+        "q": "Werden meine Suchanfragen im Wplace-Tool gespeichert?"
+      }
+    ],
+    "title": "Wplace-Tool Suche FAQ"
+  },
+  "how": {
+    "steps": [
+      "Gib eine Stadt, Sehenswürdigkeit oder Adresse in das Suchfeld des Wplace-Tools ein",
+      "Wähle das richtige Ergebnis aus der Städtesuche-Liste aus",
+      "Passe bei Bedarf die Zoomstufe (1–19) im Wplace-Tool an",
+      "Kopiere den generierten wplace.live-Link oder öffne ihn direkt mit der Wplace-Tool-Suche"
+    ],
+    "title": "Wie die Wplace-Tool-Suche funktioniert"
+  },
+  "input_placeholder": "Stadt oder Ort (z.B. Berlin, Eiffelturm) - Wplace-Tool-Suche",
+  "open_link": "Auf Wplace öffnen",
+  "result_label": "Wplace-Tool Suchergebnisse",
+  "search_button": "Wplace-Tool Suche",
+  "select_hint": "Wähle ein Ergebnis aus, um den wplace.live-Link mit dem Wplace-Tool zu generieren",
+  "seo": {
+    "keywords": "wplace tool, wplace tool suche, wplace tool städtesuche, wplace tool pixelsuche, wplace geokodierung, wplace kartenlink, breitengrad längengrad, nominatim, wplace suche",
+    "meta_description": "Finde Breiten-/Längengrade für einzelne Pixel oder Städte in Wplace und generiere einen teilbaren wplace.live-Kartenlink.",
+    "meta_title": "Wplace Tool – Finde einzelne Pixel oder Städte in Wplace"
+  },
+  "subtitle": "Gib eine Stadt oder einen Ort mit dem Wplace-Tool ein, wähle ein Ergebnis aus und erhalte einen teilbaren wplace.live-Kartenlink über die Wplace-Tool-Suche.",
+  "title": "Wplace Tool Suche - Finde einzelne Pixel oder Städte in Wplace",
+  "what": {
+    "description": "Ein einfaches Wplace-Tool, das Breiten-/Längengrade für jede Stadt oder jeden Ort findet und einen teilbaren wplace.live-Kartenlink generiert. Die Wplace-Tool-Suche dient als Ergänzung zu Wplace, wo keine native Suche verfügbar ist. Nutze die Städtesuche für Orte oder die Pixelsuche für präzise Koordinaten.",
+    "title": "Was ist die Wplace-Tool-Suche"
+  },
+  "why": {
+    "bullets": [
+      "Die offizielle wplace.live-Oberfläche bietet keine integrierte Ortssuche - das Wplace-Tool schließt diese Lücke",
+      "Manuelles Navigieren auf der Weltkarte ist langsam und unpräzise - die Wplace-Tool-Städtesuche ist schneller",
+      "Die Wplace-Tool-Suche liefert schnelle Geokodierung + direkten wplace.live-Link für sofortigen Zugriff",
+      "Nutze die Pixelsuche für präzise Koordinatenfindung und Kartierung"
+    ],
+    "title": "Warum diese Wplace-Tool-Suche nutzen?"
+  },
+  "zoom_label": "Zoom"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Detector de Queda do Wplace",
+  "subtitle": "Painel de monitoramento em tempo real dos serviços do Wplace.live",
+  "seo": {
+    "meta_title": "Detector de Queda do Wplace - Monitor de Status em Tempo Real | O Wplace.live está fora do ar?",
+    "meta_description": "Verifique se o Wplace.live está fora do ar agora mesmo com nosso detector. Monitore o frontend, backend, mapas e tiles do Wplace. Receba atualizações instantâneas sobre a saúde do sistema e tempos de resposta.",
+    "keywords": "detector de queda wplace, status wplace, monitor de serviço wplace, verificação de saúde wplace, status do sistema wplace, monitor de desempenho wplace, tempo de atividade wplace, detector de queda wplace.live"
+  },
+  "how_it_works": {
+    "title": "Como Funciona o Detector de Queda do Wplace",
+    "paragraphs": [
+      "O detector de queda do Wplace monitora continuamente os serviços do Wplace.live com verificações de saúde automatizadas a cada 10 minutos.",
+      "O detector mede tempos de resposta e verifica a disponibilidade dos serviços em vários componentes para garantir o funcionamento confiável do Wplace.live.",
+      "Quando problemas são detectados, os indicadores de status mudam de cor e exibem informações relevantes sobre erros."
+    ]
+  },
+  "what_we_monitor": {
+    "title": "O que o Detector de Queda do Wplace Monitora",
+    "services": [
+      {
+        "name": "Frontend do Wplace",
+        "description": "Monitoramento de acessibilidade e desempenho da interface web principal"
+      },
+      {
+        "name": "Backend do Wplace",
+        "description": "Monitoramento dos serviços de API e capacidade de processamento de dados"
+      },
+      {
+        "name": "Mapas do Wplace",
+        "description": "Monitoramento de renderização de mapas e serviços de dados geográficos"
+      },
+      {
+        "name": "Tiles do Wplace",
+        "description": "Monitoramento do sistema de entrega e cache de tiles de mapas"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Perguntas Frequentes sobre o Detector de Queda",
+    "items": [
+      {
+        "q": "O que significam os indicadores de status?",
+        "a": "Verde indica operação normal com bons tempos de resposta. Vermelho indica interrupção ou latência anormal."
+      },
+      {
+        "q": "Com que frequência o status é atualizado?",
+        "a": "As verificações são automáticas a cada 10 minutos. A última atualização é exibida no rodapé."
+      },
+      {
+        "q": "O que fazer se o serviço estiver fora do ar?",
+        "a": "Primeiro verifique sua conexão. Se o problema persistir, reporte através dos canais de suporte."
+      },
+      {
+        "q": "Os tempos de resposta são precisos?",
+        "a": "São medidos a partir de servidores de monitoramento e podem variar levemente conforme sua localização."
+      }
+    ]
+  },
+  "footer": {
+    "automated_by": "Monitoramento automatizado pelo Wplace.live",
+    "updates_frequency": "Atualizações a cada 10 minutos",
+    "support_text": "Problemas com o Wplace?",
+    "support_link_text": "Contate o suporte"
+  }
+}

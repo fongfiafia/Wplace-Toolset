@@ -1,0 +1,67 @@
+{
+  "title": "Wplace Kesinti Dedektörü",
+  "subtitle": "Wplace.live hizmetleri için gerçek zamanlı kesinti izleme panosu",
+  "seo": {
+    "meta_title": "Wplace Kesinti Dedektörü - Gerçek Zamanlı Wplace Servis Durumu | Wplace.live Çöktü mü?",
+    "meta_description": "Wplace.live'in şu anda çalışıp çalışmadığını Wplace kesinti dedektörümüzle kontrol edin. Wplace önyüzü, arka ucu, haritaları ve tile performansını izleyin. Sistem sağlığı ve yanıt süreleri hakkında anlık Wplace durum güncellemeleri alın.",
+    "keywords": "wplace kesinti dedektörü, wplace durumu, wplace servis monitörü, wplace sağlık kontrolü, wplace sistem durumu, wplace performans monitörü, wplace çalışma süresi, wplace.live kesinti dedektörü"
+  },
+  "how_it_works": {
+    "title": "Wplace Kesinti Dedektörü Nasıl Çalışır?",
+    "paragraphs": [
+      "Wplace kesinti dedektörü, Wplace.live hizmetlerini her 10 dakikada bir otomatik sağlık kontrolleriyle sürekli izler.",
+      "Wplace kesinti dedektörü, yanıt sürelerini ölçer ve Wplace.live'in güvenilir çalışmasını sağlamak için birden fazla bileşen üzerinden Wplace servis erişilebilirliğini doğrular.",
+      "Wplace sorunları tespit edildiğinde, Wplace kesinti dedektörü durum göstergeleri renk değiştirir ve ilgili Wplace hata bilgilerini gösterir."
+    ]
+  },
+  "what_we_monitor": {
+    "title": "Wplace Kesinti Dedektörü Neleri İzler?",
+    "services": [
+      {
+        "name": "Wplace Önyüzü",
+        "description": "Wplace.live ana web arayüzü erişilebilirliği ve performans izleme"
+      },
+      {
+        "name": "Wplace Arka Ucu",
+        "description": "Wplace.live API servisleri ve veri işleme kapasitesi izleme"
+      },
+      {
+        "name": "Wplace Haritaları",
+        "description": "Wplace.live harita oluşturma ve coğrafi veri servisleri izleme"
+      },
+      {
+        "name": "Wplace Tile'ları",
+        "description": "Wplace.live harita tile dağıtımı ve önbellek sistemi izleme"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Wplace Kesinti Dedektörü SSS",
+    "items": [
+      {
+        "q": "Wplace kesinti dedektörü durum göstergeleri ne anlama geliyor?",
+        "a": "Yeşil, Wplace.live'in normal çalıştığını ve iyi yanıt süreleri olduğunu gösterir. Kırmızı, Wplace servis kesintisini veya alışılmadık derecede yüksek gecikmeyi gösterir."
+      },
+      {
+        "q": "Wplace durumu ne sıklıkla güncellenir?",
+        "a": "Wplace kesinti dedektörü durum kontrolleri otomatik olarak her 10 dakikada bir çalışır. Son Wplace güncelleme zamanı monitörün alt kısmında gösterilir."
+      },
+      {
+        "q": "Wplace servisi çöktüğünde ne yapmalıyım?",
+        "a": "Öncelikle internet bağlantınızı kontrol edin. Wplace sorunu devam ederse, Wplace destek kanalları üzerinden sorunu bildirebilirsiniz."
+      },
+ 
+      {
+        "q": "Wplace yanıt süreleri doğru mu?",
+        "a": "Wplace yanıt süreleri Wplace izleme sunucularından ölçülür ve konumunuza bağlı olarak yaşadığınız deneyimden biraz farklılık gösterebilir."
+      }
+    ]
+  },
+  "footer": {
+    "automated_by": "Wplace.live tarafından otomatik Wplace kesinti dedektörü izleme",
+    "updates_frequency": "Wplace durumu her 10 dakikada bir güncellenir",
+    "support_text": "Wplace sorunları mı yaşıyorsunuz?",
+    "support_link_text": "Wplace desteğe başvurun"
+  }
+}
+

@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "title": "Wplace.live Гід - Інструменти, Скрипти та Повний Огляд",
+    "description": "Повний гід по wplace.live з корисними інструментами, розширеннями для браузера, скриптами для автоматизації та детальним оглядом. Покращуйте свій досвід у створенні піксель-арту завдяки нашим ресурсам.",
+    "keywords": "гід wplace.live, інструменти wplace, скрипти для піксель-арту, розширення для браузера, інструменти автоматизації, огляд wplace, ресурси для піксель-арту"
+  },
+  "user": {
+    "sign_in": "Увійти",
+    "sign_out": "Вийти",
+    "credits": "Кредити",
+    "api_keys": "API Ключі",
+    "my_orders": "Мої Замовлення",
+    "my_images": "Мої Зображення",
+    "user_center": "Особистий Кабінет",
+    "admin_system": "Адмін Система"
+  },
+  "sign_modal": {
+    "sign_in_title": "Увійти",
+    "sign_in_description": "Увійдіть у свій акаунт",
+    "sign_up_title": "Реєстрація",
+    "sign_up_description": "Створіть акаунт",
+    "email_title": "Електронна пошта",
+    "email_placeholder": "Введіть вашу електронну пошту",
+    "password_title": "Пароль",
+    "password_placeholder": "Введіть ваш пароль",
+    "forgot_password": "Забули пароль?",
+    "or": "Або",
+    "continue": "Продовжити",
+    "no_account": "Немає акаунта?",
+    "email_sign_in": "Увійти через Email",
+    "google_sign_in": "Увійти через Google",
+    "github_sign_in": "Увійти через GitHub",
+    "close_title": "Закрити",
+    "cancel_title": "Скасувати"
+  },
+  "my_orders": {
+    "title": "Мої Замовлення",
+    "description": "замовлення, оплачені через Wplace.live Guide.",
+    "no_orders": "Замовлень не знайдено",
+    "tip": "",
+    "activate_order": "Активувати Замовлення",
+    "actived": "Активовано",
+    "join_discord": "Приєднатися до Wplace Discord",
+    "read_docs": "Читати Гід Wplace",
+    "table": {
+      "order_no": "Номер Замовлення",
+      "email": "Email",
+      "product_name": "Назва Товару",
+      "amount": "Сума",
+      "paid_at": "Дата Оплати",
+      "github_username": "GitHub Ім'я",
+      "status": "Статус"
+    }
+  },
+  "my_credits": {
+    "title": "Мої Кредити",
+    "left_tip": "залишок кредитів: {left_credits}",
+    "no_credits": "Немає записів про кредити",
+    "recharge": "Поповнити",
+    "table": {
+      "trans_no": "Номер Транзакції",
+      "trans_type": "Тип Транзакції",
+      "credits": "Кредити",
+      "updated_at": "Оновлено",
+      "status": "Статус"
+    }
+  },
+  "blog": {
+    "title": "Блог Wplace",
+    "description": "Новини, ресурси та оновлення про інструменти та гіди Wplace.live",
+    "read_more_text": "Дізнатися більше про Wplace"
+  },
+  "down-detect": {
+    "title": "Моніторинг Wplace.live",
+    "services": {
+      "frontend": "Фронтенд",
+      "backend": "Бекенд",
+      "maps": "Мапи",
+      "tiles": "Плитки"
+    },
+    "status": {
+  "loading": "Завантаження...",
+  "error": "Не вдалося перевірити статус Wplace, спробуйте ще раз через 5 хвилин",
+  "last_updated": "Останнє оновлення: {time}",
+  "failed_to_fetch": "Не вдалося отримати статус"
+},
+"latency": {
+  "milliseconds": "{value}мс",
+  "seconds": "{value}с"
+}
+  }
+}

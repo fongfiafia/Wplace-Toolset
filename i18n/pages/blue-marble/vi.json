@@ -1,0 +1,169 @@
+{
+  "faq": {
+    "items": [
+      {
+        "a": "Có. Mã nguồn có sẵn để xem xét; nó không chứa mã độc hại.",
+        "q": "Blue Marble có an toàn không?"
+      },
+      {
+        "a": "Không. Nó hỗ trợ các lớp phủ và tọa độ đồng thời tuân thủ các điều khoản của wplace.live.",
+        "q": "Blue Marble có tự động đặt pixel không?"
+      },
+      {
+        "a": "Tắt userscript trong TamperMonkey và tải lại wplace.live.",
+        "q": "Làm cách nào để ẩn lớp phủ?"
+      }
+    ],
+    "title": "Các câu hỏi thường gặp"
+  },
+  "hero": {
+    "description": "Hướng dẫn từng bước để cài đặt và sử dụng userscript Blue Marble cho các lớp phủ mẫu, tọa độ và việc đặt pixel trên wplace.live.",
+    "title": "Cách sử dụng Blue Marble - Hướng dẫn Plugin Wplace"
+  },
+  "installation": {
+    "browsers": [
+      {
+        "name": "Chrome",
+        "steps": [
+          {
+            "alt": "Nút cài đặt",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall1.png",
+            "text": "Cài đặt TamperMonkey cho Chrome"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall2.png",
+            "text": "Mở quản lý tiện ích mở rộng"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall3.png",
+            "text": "Bật chế độ Nhà phát triển"
+          },
+          {
+            "text": "Tải xuống BlueMarble.user.js từ các bản phát hành trên GitHub"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall4.png",
+            "text": "Mở Bảng điều khiển TamperMonkey"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall5.png",
+            "text": "Kéo BlueMarble.user.js vào bảng điều khiển"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall6.png",
+            "text": "Nhấn Cài đặt"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall7.png",
+            "text": "Bật script"
+          },
+          { "text": "Tải lại wplace.live" }
+        ]
+      },
+      {
+        "name": "Edge",
+        "steps": [
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerEdgeInstall1.png",
+            "text": "Cài đặt TamperMonkey từ Cửa hàng tiện ích mở rộng của Edge"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerEdgeInstall2.png",
+            "text": "Mở quản lý tiện ích mở rộng"
+          },
+          { "text": "Tải xuống BlueMarble.user.js" },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerEdgeInstall4.png",
+            "text": "Mở Bảng điều khiển TamperMonkey"
+          },
+          { "text": "Kéo để cài đặt" },
+          { "text": "Tải lại wplace.live" }
+        ]
+      },
+      {
+        "name": "Firefox",
+        "steps": [
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerFirefoxInstall1.png",
+            "text": "Cài đặt TamperMonkey từ AMO"
+          },
+          { "text": "Tải xuống BlueMarble.user.js" },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerFirefoxInstall2.png",
+            "text": "Mở Bảng điều khiển"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerFirefoxInstall3.png",
+            "text": "Kéo để cài đặt"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall6.png",
+            "text": "Nhấn Cài đặt"
+          },
+          {
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall7.png",
+            "text": "Bật và tải lại wplace.live"
+          }
+        ]
+      }
+    ],
+    "title": "Hướng dẫn cài đặt - Bước theo bước"
+  },
+  "learn": {
+    "items": [
+      "Cách cài đặt Blue Marble trên Chrome, Firefox và Edge",
+      "Cách sử dụng hiệu quả quản lý mẫu",
+      "Hệ thống tọa độ và các mẹo nâng cao",
+      "Xử lý và cài đặt các pixel trong suốt"
+    ],
+    "title": "Bạn sẽ học được gì"
+  },
+  "licenses": {
+    "description": "Hầu hết các userscript được cấp phép theo giấy phép MPL - 2.0; hình ảnh 'Blue Marble' của NASA được cấp phép theo giấy phép CC0 1.0.",
+    "title": "Bản quyền sử dụng"
+  },
+  "overview": {
+    "paragraphs": [
+      "Blue Marble là một plugin wplace (userscript) phổ biến giúp nâng cao trải nghiệm của bạn trên wplace.live bằng cách sử dụng các lớp phủ mẫu, công cụ trợ giúp tọa độ và hỗ trợ vẽ.",
+      "Hướng dẫn Blue Marble này bao gồm việc cài đặt và sử dụng trên các trình duyệt chính và cung cấp các phương pháp tốt nhất cho việc tạo pixel art chính xác."
+    ],
+    "title": "Blue Marble Plugin là gì?"
+  },
+  "seo": {
+    "keywords": "Blue Marble, plugin wplace, userscript wplace, hướng dẫn Blue Marble, các lớp phủ mẫu, hướng dẫn Wplace",
+    "meta_description": "Hướng dẫn toàn diện về Blue Marble cho wplace.live: cài đặt, các lớp phủ mẫu, tọa độ và các mẹo về việc đặt pixel.",
+    "meta_title": "Cách sử dụng Blue Marble – Hướng dẫn đầy đủ về Plugin Wplace"
+  },
+  "template_instructions": {
+    "steps": [
+      {
+        "alt": "Tìm tọa độ mẫu",
+        "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/TemplateCoordinates1.png",
+        "text": "Tìm pixel ở góc trên bên trái và điền vào Tl X/Y và Px X/Y"
+      },
+      { "text": "Tải lên một hình ảnh PNG hoặc WEBP" },
+      { "text": "Nhấn Bật để hiển thị mẫu" }
+    ],
+    "title": "Hướng dẫn sử dụng mẫu"
+  },
+  "template_settings": {
+    "coordinates": {
+      "description": "Wplace sử dụng tọa độ tương đối với ô vuông. Sử dụng hiển thị trên canvas (ô vuông và pixel) để căn chỉnh chính xác.",
+      "title": "Tọa độ"
+    },
+    "title": "Cài đặt mẫu",
+    "transparent_pixels": {
+      "description": "Nếu một pixel phải có màu 'Trong suốt', hãy đặt nó thành #deface trong mẫu; các pixel thực sự trong suốt sẽ bị bỏ qua.",
+      "title": "Các pixel trong suốt"
+    }
+  },
+  "versioning": {
+    "bullets": [
+      "X: Phiên bản lớn (có thay đổi đột phá hoặc cập nhật của wplace)",
+      "Y: Phiên bản nhỏ (sửa lỗi ổn định và các tính năng không phá vỡ)",
+      "Z: Bản vá lỗi (bản phát triển)"
+    ],
+    "description": "Blue Marble tuân theo Quy tắc đánh số phiên bản Học thuật (X.Y.Z).",
+    "title": "Cách phiên bản hoạt động"
+  }
+}

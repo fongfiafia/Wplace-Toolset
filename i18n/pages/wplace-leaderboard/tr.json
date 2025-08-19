@@ -1,0 +1,89 @@
+{
+  "description": "Wplace'deki bölgeler, ülkeler, oyuncular ve ittifaklar arasında en iyi performans gösterenleri takip edin. Bugün, bu hafta, bu ay ve tüm zamanlar için sıralamaları görüntüleyin.",
+  "loading_text": "Sıralama tablosu verileri yükleniyor...",
+  "no_data_text": "Wplace.live hizmeti kapalı",
+  "sections": {
+    "alliances": {
+      "periods": {
+        "all_time": "Tüm Zamanlar İttifak Wplace Sıralama Tablosu",
+        "month": "Aylık İttifak Wplace Sıralama Tablosu",
+        "today": "Bugünün İttifak Wplace Sıralama Tablosu",
+        "week": "Haftalık İttifak Wplace Sıralama Tablosu"
+      },
+      "title": "Wplace Sıralama Tablosu İttifak Sıralaması"
+    },
+    "countries": {
+      "periods": {
+        "all_time": "Tüm Zamanlar Ülke Wplace Sıralama Tablosu",
+        "month": "Aylık Ülke Wplace Sıralama Tablosu",
+        "today": "Bugünün Ülke Wplace Sıralama Tablosu",
+        "week": "Haftalık Ülke Wplace Sıralama Tablosu"
+      },
+      "title": "Wplace Sıralama Tablosu Ülke Sıralaması"
+    },
+    "players": {
+      "periods": {
+        "all_time": "Tüm Zamanlar Oyuncu Wplace Sıralama Tablosu",
+        "month": "Aylık Oyuncu Wplace Sıralama Tablosu",
+        "today": "Bugünün Oyuncu Wplace Sıralama Tablosu",
+        "week": "Haftalık Oyuncu Wplace Sıralama Tablosu"
+      },
+      "title": "Wplace Sıralama Tablosu Oyuncu Sıralaması"
+    },
+    "regions": {
+      "periods": {
+        "all_time": "Tüm Zamanlar Bölge Wplace Sıralama Tablosu",
+        "month": "Aylık Bölge Wplace Sıralama Tablosu",
+        "today": "Bugünün Bölge Wplace Sıralama Tablosu",
+        "week": "Haftalık Bölge Wplace Sıralama Tablosu"
+      },
+      "title": "Wplace Sıralama Tablosu Bölge Sıralaması"
+    }
+  },
+  "seo": {
+    "keywords": "wplace sıralama tablosu, wplace sıralamaları, wplace en iyi oyuncular, wplace bölge sıralaması, wplace ülke sıralaması, wplace ittifakları",
+    "meta_description": "Wplace.live'daki en iyi performans gösteren bölgeleri, ülkeleri, oyuncuları ve ittifakları keşfedin. Günlük, haftalık, aylık ve tüm zamanlar için sıralamalarla.",
+    "meta_title": "Wplace Sıralama Tablosu - En İyi Bölgeler, Ülkeler, Oyuncular ve İttifak Sıralamaları"
+  },
+  "seo_section": {
+    "about": {
+      "badge": "Wplace Sıralama Tablosu Hakkında",
+      "description": "Wplace sıralama tablosu sistemi, sıralamaları ve Wplace sıralama tablosu sıralarına nasıl tırmanılacağı hakkında her şeyi keşfedin.",
+      "items": [
+        {
+          "description": "Wplace sıralama tablosu, Wplace.live için resmi sıralama sistemidir ve bölgeler, ülkeler, oyuncular ve ittifaklar arasında piksel boyama performansını takip eder. Wplace sıralama tablosu, Wplace topluluğunda kimlerin önde olduğunu anlık olarak ortaya koyar.",
+          "title": "Wplace Sıralama Tablosu Sıralama Sistemi Nedir?"
+        },
+        {
+          "description": "Wplace sıralama tablosu verileri doğrudan Wplace.live sunucularından gelir, bu da doğru ve güncel sıralamaları sağlar. Wplace sıralama tablosu, Wplace'deki en son piksel boyama etkinliğini yansıtmak için düzenli olarak yenilenir.",
+          "title": "Wplace Sıralama Tablosu Veri Kaynağı Nedir?"
+        }
+      ],
+      "title": "Wplace Sıralama Tablosu Nedir?"
+    },
+    "faq": {
+      "badge": "Wplace Sıralama Tablosu SSS",
+      "description": "Wplace sıralama tablosu sıralamaları, özellikleri ve Wplace sıralama tablosu sisteminin nasıl kullanılacağı hakkında yaygın soruların cevaplarını alın.",
+      "items": [
+        {
+          "answer": "Wplace, kullanıcıların paylaşılan bir tuvalde pikselleri boyadıkları işbirlikçi bir piksel sanat platformudur. Wplace sıralama tablosu, katılımcıları piksel boyama etkinliklerine göre sıralar ve bugünün, haftalık, aylık ve tüm zamanlar Wplace şampiyonlarını göstermek için anlık olarak güncellenir.",
+          "question": "Wplace nedir ve Wplace sıralama tablosu nasıl çalışır?"
+        },
+        {
+          "answer": "Wplace sıralama tablosu, bölgeler, ülkeler, bireysel oyuncular ve ittifaklar tarafından boyanan pikselleri takip eder. Her bir Wplace sıralama tablosu kategorisi, tam piksel sayıları ve Wplace'deki mevcut sıralamalarıyla birlikte en iyi 10 performansçıyı gösterir.",
+          "question": "Wplace sıralama tablosu sıralamalarında ne takip edilir?"
+        },
+        {
+          "answer": "Wplace sıralama tablosu dört zaman dilimi sunar: Bugün, güncel Wplace etkinliğini gösterir, Hafta, 7 günlük Wplace performansını gösterir, Ay, aylık Wplace liderlerini takip eder ve Tüm Zamanlar, şimdiye kadarki en büyük Wplace katkıda bulunanları gösterir.",
+          "question": "Wplace sıralama tablosu dönemleri arasındaki fark nedir?"
+        },
+        {
+          "answer": "Wplace sıralama tablosu yenileme özelliği, Wplace'deki en son verilerle sıralamaları güncellemenize olanak tanır. Herhangi bir Wplace sıralama tablosu bölümünde yenile düğmesine tıklayarak, mevcut Wplace etkinliği ve sıralamalarının anlık güncellemelerini alın.",
+          "question": "Wplace sıralama tablosundaki yenileme özelliği nedir?"
+        }
+      ],
+      "title": "Wplace Sıralama Tablosu Hakkında Sık Sorulan Sorular"
+    }
+  },
+  "title": "Wplace Sıralama Tablosu"
+}

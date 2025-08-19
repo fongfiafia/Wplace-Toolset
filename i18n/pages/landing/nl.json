@@ -1,0 +1,1061 @@
+{
+  "template": "wplace-live-guide",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Wplace live Guide",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Guide"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Wplace Tools",
+          "url": "#",
+          "children": [
+            {
+              "title": "Afbeelding naar Pixels voor Wplace",
+              "url": "/image-to-pixel-wplace"
+            },
+            {
+              "title": "Zoeken in Wplace",
+              "url": "/search-in-wplace"
+            },
+            {
+              "title": "Pixeltekenen voor Wplace",
+              "url": "/pixel-drawing-wplace"
+            },
+            {
+              "title": "Wplace Uitvaldetector",
+              "url": "/wplace-down-detector"
+            }
+          ]
+        },
+        {
+          "title": "Wplace Scripts",
+          "children": [
+            {
+              "title": "Kleurenschema",
+              "url": "/wplace-colors-palette"
+            },
+            {
+              "title": "Blauwe Marel",
+              "url": "/blue-marble"
+            }
+          ]
+        },
+        {
+          "title": "Kunstwaarden delen",
+          "url": "#"
+        },
+        {
+          "title": "Ranglijst",
+          "url": "/wplace-leaderboard"
+        },
+        {
+          "title": "Blog",
+          "url": "/posts"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Uw Complete Gids over Wplace.live - Tools & Hulpmiddelen & Scripts",
+    "highlight_text": "Complete Gids",
+    "description": "Beheers wplace.live met onze uitgebreide gids met essentiële tools, browserextensies en automatiseringsscripts. Ontgrendel het volledige potentieel van dit samenwerkingsplatform voor pixelkunst met deskundige tutorials, communityhulpmiddelen en alles wat u nodig hebt om verbluffende pixelkunst te creëren.",
+    "announcement": {
+      "label": "Gratis",
+      "title": "🎨 Afbeelding naar Pixel Tools",
+      "url": "/image-to-pixel-wplace"
+    },
+    "buttons": [
+      {
+        "title": "Bezoek Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "variant": "default",
+        "type": "main"
+      },
+      {
+        "title": "Afbeelding naar Pixel",
+        "url": "/image-to-pixel-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live Beste Tools"
+      },
+      {
+        "title": "Zoek in Wplace",
+        "url": "/search-in-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live Beste Tools"
+      },
+            {
+        "title": "Tekenen met pixels voor Wplace",
+        "url": "/pixel-drawing-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace Beste Tools"
+      },
+      {
+        "title": "Wplace Storing Detector",
+        "url": "/wplace-down-detector",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live Beste Tools"
+      },
+      {
+        "title": "Kleurenpalet",
+        "url": "/wplace-colors-palette",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live Overlay Plugins & Scripts"
+      },
+      {
+        "title": "Blue Marble",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live Overlay Plugins & Scripts"
+      },
+      {
+        "title": "Wplace Nieuws",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live Nieuws & Discussie"
+      },
+      {
+        "title": "Wplace Ranglijst",
+        "url": "/wplace-leaderboard",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live Nieuws & Discussie & Info"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Wat is Wplace.live",
+    "label": "Introductie",
+    "description": "Wplace.live is een samenwerkingswebsite voor pixelkunst waarmee je elke 30 seconden één pixel verf kunt plaatsen op een wereldkaart. Dit innovatieve platform is een spirituele opvolger van Reddit's r/Place en beschikt over een enorm canvas van 4 biljoen pixels dat over een interactieve wereldkaart ligt.",
+    "image": {
+      "src": "https://www.youtube.com/watch?v=xOXtd-WzRxA"
+    },
+    "items": [
+      {
+        "title": "Realtime Samenwerking",
+        "description": "Schilder samen met miljoenen gebruikers wereldwijd op een permanent canvas dat Google Maps combineert met MS Paint-functionaliteit.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Strategische Gameplay",
+        "description": "Begin met 30 pixels, krijg er elke 30 seconden één terug. Werk samen met anderen om grootschalige kunstwerken te creëren en je creaties te beschermen.",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Wereldwijd Canvas",
+        "description": "Verken kunstwerken van over de hele wereld - van Hannibal-citaten in Florence tot Fallout-tributes in Las Vegas.",
+        "icon": "MdExplore"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Hoe speel je Wplace.live",
+    "label": "Hoe te Spelen",
+    "description": "Volg deze eenvoudige stappen om uw pixelkunstreis te beginnen op het samenwerkingscanvas.",
+    "items": [
+      {
+        "title": "Toegang tot het Canvas",
+        "description": "Bezoek wplace.live in uw browser - geen download vereist. Verken het enorme canvas van 4 biljoen pixels op de wereldkaart en bekijk de geweldige kunstwerken van gebruikers over de hele wereld.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Begrijp de Regels",
+        "description": "Begin met 30 pixels, plaats er elke 30 seconden één. Uw pixelpool breidt uit naarmate u meer speelt, maar de afkoeltijd blijft constant. Plan uw strategie zorgvuldig!",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Samenwerken & Creëren",
+        "description": "Word lid van Discord-gemeenschappen, coördineer met andere artiesten en neem deel aan grootschalige projecten. Gebruik sjablonen en automatiseringstools om geweldige samenwerkingskunst te creëren.",
+        "icon": "MdGroups"
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Wplace.live Tips & Strategieën",
+    "description": "Beheers Wplace.live met deze pro-tips en verbeter je pixelkunstspel:",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Sneltekentechniek",
+        "description": "Houd de spatiebalk ingedrukt terwijl u de cursor over de kaart beweegt om pixels sneller te tekenen. Deze techniek is essentieel voor grotere projecten en het verdedigen van uw kunstwerk."
+      },
+      {
+        "title": "Gebruik Sjablonen-overlays",
+        "description": "Installeer browserextensies zoals Blue Marble om sjablonen over het canvas te leggen. Dit helpt bij het maken van precieze, complexe ontwerpen en het coördineren van teamprojecten."
+      },
+      {
+        "title": "Strategische Positionering",
+        "description": "Kies locaties verstandig - populaire gebieden worden snel overschreven. Overweeg afgelegen locaties voor permanente kunst of coördineer met gemeenschappen voor bescherming."
+      },
+      {
+        "title": "Community Coördinatie",
+        "description": "Word lid van Discord-servers en Reddit-gemeenschappen om deel te nemen aan grootschalige samenwerkingsprojecten. Timing en teamwork zijn de sleutel tot succesvolle pixeloorlogen!"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Geweldige Pixelkunst Gemaakt met de Wplace live Guide",
+    "description": "Ontdek ongelooflijke samenwerkingskunstwerken en communityprojecten.",
+    "items": [
+      {
+        "title": "Pixelkunst Meesterwerk",
+        "description": "Samenwerkend Community-kunstwerk",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Digitaal Landschap",
+        "description": "Grootschalige Omgevingskunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Personagegalerij",
+        "description": "Community Personagecreaties",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Abstracte Patronen",
+        "description": "Geometrische en Abstracte Kunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Logo Recreatie",
+        "description": "Merk- en Logo-pixelkunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Gaming Hommages",
+        "description": "Pixelkunst van Videogamepersonages",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Vlaggen Mozaïek",
+        "description": "Internationale Vlaggenweergaven",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Meme Cultuur",
+        "description": "Internet Meme Pixelkunst",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Community-evenementen",
+        "description": "Speciale Gebeurtenisvieringen",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      }
+    ]
+  },
+  "rules": {
+    "name": "rules",
+    "label": "Community Richtlijnen",
+    "title": "Wplace.live Regels",
+    "description": "Volg deze community-richtlijnen om een positieve en creatieve omgeving voor alle artiesten te helpen behouden.",
+    "items": [
+      {
+        "title": "Schilder niet willekeurig over kunstwerken",
+        "description": "Schilder niet over andere kunstwerken met willekeurige kleuren of patronen alleen maar om ze te verpesten. Respecteer het werk van andere artiesten.",
+        "icon": "RiBrushFill",
+        "label": "dont"
+      },
+      {
+        "title": "Geen ongepaste inhoud",
+        "description": "Geen +18 of aan haatgroepen gerelateerde schilderijen zijn toegestaan. Houd het canvas gezinsvriendelijk en inclusief.",
+        "icon": "RiProhibitedLine",
+        "label": "dont"
+      },
+      {
+        "title": "Geen ongepaste websitereferenties",
+        "description": "Verwijs niet naar ongepaste websites of schadelijke inhoud in uw pixelkunstcreaties.",
+        "icon": "RiLinkUnlink",
+        "label": "dont"
+      },
+      {
+        "title": "Eén account per persoon",
+        "description": "Schilder niet met meer dan één account. Elke persoon mag alleen zijn eigen account gebruiken.",
+        "icon": "RiUserFill",
+        "label": "dont"
+      },
+      {
+        "title": "Geen geautomatiseerde bots",
+        "description": "Het gebruik van bots is niet toegestaan. Alle pixelplaatsing moet handmatig door echte gebruikers worden gedaan.",
+        "icon": "RiRobot2Line",
+        "label": "dont"
+      },
+      {
+        "title": "Bescherm persoonlijke informatie",
+        "description": "Het onthullen van persoonlijke informatie van andere gebruikers is niet toegestaan. Respecteer privacy en anonimiteit.",
+        "icon": "RiShieldUserLine",
+        "label": "dont"
+      },
+      {
+        "title": "Aanvullen van bestaande kunstwerken",
+        "description": "Over bestaande kunstwerken heen schilderen om ze aan te vullen of een nieuwe samenwerkingsafbeelding te creëren, is toegestaan en wordt aangemoedigd.",
+        "icon": "RiPaletteFill",
+        "label": "do"
+      },
+      {
+        "title": "Griefing van politieke inhoud toegestaan",
+        "description": "Het grieven van politieke partijvlaggen of portretten van politici is toegestaan als onderdeel van creatieve expressie.",
+        "icon": "RiFlagFill",
+        "label": "do"
+      }
+    ]
+  },
+  "store": {
+    "name": "store",
+    "label": "Virtuele Winkel",
+    "title": "Wplace.live Winkel: Droplets Valuta & Pixelkunst Items",
+    "description": "Ontdek het wplace.live winkelsysteem met Droplets virtuele valuta. Koop verfladingen, profielfoto's, landenvlaggen en verbeter uw pixelkunsterervaring op het wereldkaartcanvas.",
+    "buttons": [
+      {
+        "title": "Verdien Droplets"
+      },
+      {
+        "title": "Items Winkel"
+      },
+      {
+        "title": "Profiel"
+      },
+      {
+        "title": "Landenvlaggen"
+      }
+    ],
+    "items": [
+      {
+        "title": "Pixels schilderen",
+        "description": "Verdien 1 Droplet voor elke pixel die je schildert op het wplace.live wereldkaartcanvas",
+        "icon": "RiBrushFill",
+        "label": "earning"
+      },
+      {
+        "title": "Level omhoog",
+        "description": "Ontvang een bonus van 500 Droplets elke keer dat je een level omhoog gaat in wplace.live",
+        "icon": "RiTrophyFill",
+        "label": "earning"
+      },
+      {
+        "title": "Droplets kopen",
+        "description": "Koop Droplets met 6 verschillende prijscategorieën ($5-$100), gemiddeld 5000 Droplets per $1, Hogere pakketten bevatten bonusvaluta",
+        "icon": "RiShoppingCartFill",
+        "label": "earning"
+      },
+      {
+        "title": "+5 Max. Ladingen",
+        "description": "Verhoog uw maximale capaciteit voor verfladingen voor langere pixelkunstsessies",
+        "icon": "RiBatteryChargeFill",
+        "label": "store"
+      },
+      {
+        "title": "+30 Verfladingen",
+        "description": "Herlaad uw verfbenodigdheden om door te gaan met het maken van pixelkunst op wplace.live",
+        "icon": "RiRefreshFill",
+        "label": "store"
+      },
+      {
+        "title": "Profielfoto",
+        "description": "Upload en toon uw aangepaste 16x16 pixelavatar op wplace.live.",
+        "icon": "RiUser3Fill",
+        "label": "profile"
+      },
+      {
+        "title": "Landenvlag",
+        "description": "Toon de vlag van uw land naast uw gebruikersnaam en herstel 10% van de verfladingen bij het maken van pixelkunst in regio's die overeenkomen met uw gekochte landenvlag",
+        "icon": "RiFlagFill",
+        "label": "flag"
+      }
+    ],
+    "currency": {
+      "title": "Droplets Valuta",
+      "subtitle": "Virtuele valuta voor Wplace.live",
+      "description": "Droplets zijn de belangrijkste virtuele valuta in Wplace.live, gebruikt om items te kopen en uw pixelkunsterervaring op het wereldkaartcanvas te verbeteren."
+    },
+    "pricing": {
+      "droplets_suffix": " Droplets",
+      "earning_prefix": "+",
+      "cost_prefix": ""
+    },
+    "messages": {
+      "no_items": "Nog geen items beschikbaar in deze categorie.",
+      "cta_message": "Begin met het verdienen van Droplets en verbeter je pixelkunsterervaring!"
+    }
+  },
+  "community": {
+    "name": "community",
+    "label": "Community",
+    "title": "Word lid van de Wplace.live Community",
+    "description": "Maak contact met duizenden pixelartiesten wereldwijd. Deel je creaties, krijg hulp, meld bugs en neem deel aan community-evenementen op meerdere platforms.",
+    "items": [
+      {
+        "title": "Discord Server",
+        "description": "Word lid van onze actieve Discord-community voor realtime chat, hulp en community-evenementen",
+        "icon": "RiDiscordFill",
+        "url": "https://discord.gg/nKyDX9JhMT",
+        "target": "_blank",
+        "label": "discord"
+      },
+      {
+        "title": "Reddit Community",
+        "description": "Blader door discussies, deel kunstwerken en blijf op de hoogte van het laatste nieuws op onze subreddit",
+        "icon": "RiRedditFill",
+        "url": "https://www.reddit.com/r/WplaceLive/",
+        "target": "_blank",
+        "label": "reddit"
+      },
+      {
+        "title": "Bugrapporten",
+        "description": "Meld bugs en vraag functies aan om Wplace.live voor iedereen te helpen verbeteren",
+        "icon": "RiBugFill",
+        "url": "https://www.reddit.com/r/WplaceLive/comments/1lhzmmq/bug_reports_and_feature_requests/",
+        "target": "_blank",
+        "label": "feedback"
+      },
+      {
+        "title": "Instagram",
+        "description": "Volg ons voor visuele updates, uitgelichte kunstwerken en content van achter de schermen",
+        "icon": "RiInstagramFill",
+        "url": "https://www.instagram.com/wplace.live/",
+        "target": "_blank",
+        "label": "instagram"
+      }
+    ],
+    "platforms": {
+      "discord": "Live Chat",
+      "reddit": "Discussies",
+      "feedback": "Bugrapporten",
+      "instagram": "Visuele Updates",
+      "join_title": "Word lid van onze groeiende community",
+      "join_description": "Maak contact met duizenden pixelartiesten, deel je creaties, krijg hulp en neem deel aan community-evenementen. Of je nu een beginner of een expert bent, iedereen is welkom!",
+      "join_discord": "Word lid van Discord",
+      "browse_reddit": "Blader door Reddit",
+      "cta_message": "Word deel van de meest creatieve pixelkunstcommunity!"
+    }
+  },
+  "colors": {
+    "name": "colors",
+    "label": "Wplace.live Kleurenpalet",
+    "title": "Wplace.live Kleurenpalet: Alle Beschikbare Kleuren",
+    "description": "Ontdek de complete collectie kleuren die beschikbaar zijn op Wplace.live. Kies uit gratis kleuren of ontgrendel premium opties met de Droplets-valuta.",
+    "items": [
+      {
+        "title": "Zwart",
+        "description": "#000000",
+        "label": "free"
+      },
+      {
+        "title": "Donkergrijs",
+        "description": "#3c3c3c",
+        "label": "free"
+      },
+      {
+        "title": "Grijs",
+        "description": "#787878",
+        "label": "free"
+      },
+      {
+        "title": "Lichtgrijs",
+        "description": "#d2d2d2",
+        "label": "free"
+      },
+      {
+        "title": "Wit",
+        "description": "#ffffff",
+        "label": "free"
+      },
+      {
+        "title": "Dieprood",
+        "description": "#600018",
+        "label": "free"
+      },
+      {
+        "title": "Rood",
+        "description": "#ed1c24",
+        "label": "free"
+      },
+      {
+        "title": "Oranje",
+        "description": "#ff7f27",
+        "label": "free"
+      },
+      {
+        "title": "Goud",
+        "description": "#f6aa09",
+        "label": "free"
+      },
+      {
+        "title": "Geel",
+        "description": "#f9dd3b",
+        "label": "free"
+      },
+      {
+        "title": "Lichtgeel",
+        "description": "#fffabc",
+        "label": "free"
+      },
+      {
+        "title": "Donkergroen",
+        "description": "#0eb968",
+        "label": "free"
+      },
+      {
+        "title": "Groen",
+        "description": "#13e67b",
+        "label": "free"
+      },
+      {
+        "title": "Lichtgroen",
+        "description": "#87ff5e",
+        "label": "free"
+      },
+      {
+        "title": "Donkerblauwgroen",
+        "description": "#0c816e",
+        "label": "free"
+      },
+      {
+        "title": "Blauwgroen",
+        "description": "#10ae82",
+        "label": "free"
+      },
+      {
+        "title": "Lichtblauwgroen",
+        "description": "#13e1be",
+        "label": "free"
+      },
+      {
+        "title": "Cyaan",
+        "description": "#60f7f2",
+        "label": "free"
+      },
+      {
+        "title": "Donkerblauw",
+        "description": "#28509e",
+        "label": "free"
+      },
+      {
+        "title": "Blauw",
+        "description": "#4093e4",
+        "label": "free"
+      },
+      {
+        "title": "Indigo",
+        "description": "#6b50f6",
+        "label": "free"
+      },
+      {
+        "title": "Licht-indigo",
+        "description": "#99b1fb",
+        "label": "free"
+      },
+      {
+        "title": "Donkerpaars",
+        "description": "#780c99",
+        "label": "free"
+      },
+      {
+        "title": "Paars",
+        "description": "#aa38b9",
+        "label": "free"
+      },
+      {
+        "title": "Lichtpaars",
+        "description": "#e09ff9",
+        "label": "free"
+      },
+      {
+        "title": "Donkerroze",
+        "description": "#cb007a",
+        "label": "free"
+      },
+      {
+        "title": "Roze",
+        "description": "#ec1f80",
+        "label": "free"
+      },
+      {
+        "title": "Lichtroze",
+        "description": "#f38da9",
+        "label": "free"
+      },
+      {
+        "title": "Donkerbruin",
+        "description": "#684634",
+        "label": "free"
+      },
+      {
+        "title": "Bruin",
+        "description": "#95682a",
+        "label": "free"
+      },
+      {
+        "title": "Beige",
+        "description": "#f8b277",
+        "label": "free"
+      },
+      {
+        "title": "Transparant",
+        "description": "transparant",
+        "label": "free"
+      },
+      {
+        "title": "Middelgrijs",
+        "description": "#aaaaaa",
+        "label": "paid"
+      },
+      {
+        "title": "Donkerrood",
+        "description": "#a50e1e",
+        "label": "paid"
+      },
+      {
+        "title": "Lichtrood",
+        "description": "#fa8072",
+        "label": "paid"
+      },
+      {
+        "title": "Donkeroranje",
+        "description": "#e45c1a",
+        "label": "paid"
+      },
+      {
+        "title": "Donker goudsbloem",
+        "description": "#9c8431",
+        "label": "paid"
+      },
+      {
+        "title": "Goudsbloem",
+        "description": "#c5ad31",
+        "label": "paid"
+      },
+      {
+        "title": "Licht goudsbloem",
+        "description": "#e8d45f",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Olijf",
+        "description": "#4a6b3a",
+        "label": "paid"
+      },
+      {
+        "title": "Olijf",
+        "description": "#5a944a",
+        "label": "paid"
+      },
+      {
+        "title": "Licht Olijf",
+        "description": "#84c573",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Cyaan",
+        "description": "#0f799f",
+        "label": "paid"
+      },
+      {
+        "title": "Licht Cyaan",
+        "description": "#bbfaf2",
+        "label": "paid"
+      },
+      {
+        "title": "Lichtblauw",
+        "description": "#7dc7ff",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Indigo",
+        "description": "#4d31b8",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Leisteenblauw",
+        "description": "#4a4284",
+        "label": "paid"
+      },
+      {
+        "title": "Leisteenblauw",
+        "description": "#7a71c4",
+        "label": "paid"
+      },
+      {
+        "title": "Licht Leisteenblauw",
+        "description": "#b5aef1",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Perzik",
+        "description": "#9b5249",
+        "label": "paid"
+      },
+      {
+        "title": "Perzik",
+        "description": "#d18078",
+        "label": "paid"
+      },
+      {
+        "title": "Licht Perzik",
+        "description": "#fab6a4",
+        "label": "paid"
+      },
+      {
+        "title": "Lichtbruin",
+        "description": "#dba463",
+        "label": "paid"
+      },
+      {
+        "title": "Donkerbruin",
+        "description": "#7b6352",
+        "label": "paid"
+      },
+      {
+        "title": "Bruin",
+        "description": "#9c846b",
+        "label": "paid"
+      },
+      {
+        "title": "Lichtbruin",
+        "description": "#d6b594",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Beige",
+        "description": "#d18051",
+        "label": "paid"
+      },
+      {
+        "title": "Licht Beige",
+        "description": "#ffc5a5",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Steen",
+        "description": "#6d643f",
+        "label": "paid"
+      },
+      {
+        "title": "Steen",
+        "description": "#948c6b",
+        "label": "paid"
+      },
+      {
+        "title": "Licht Steen",
+        "description": "#cdc59e",
+        "label": "paid"
+      },
+      {
+        "title": "Donker Leisteen",
+        "description": "#333941",
+        "label": "paid"
+      },
+      {
+        "title": "Leisteen",
+        "description": "#6d758d",
+        "label": "paid"
+      },
+      {
+        "title": "Licht Leisteen",
+        "description": "#b3b9d1",
+        "label": "paid"
+      }
+    ],
+    "colors": {
+      "free_tab": "Gratis Kleuren",
+      "paid_tab": "Premium Kleuren",
+      "free_count": "gratis kleuren",
+      "paid_count": "premium kleuren",
+      "free_title": "Gratis Wplace.live Kleuren",
+      "free_description": "Beschikbaar voor alle gebruikers zonder betaling",
+      "paid_title": "Premium Wplace.live Kleuren",
+      "paid_description": "Ontgrendel met Droplets-valuta voor verbeterde creativiteit",
+      "info_title": "Complete Kleurencollectie",
+      "info_description": "Verken het volledige spectrum van kleuren dat beschikbaar is op Wplace.live. Van basis gratis kleuren tot premium opties, vind de perfecte tint voor uw pixelkunst meesterwerk.",
+      "start_painting": "Begin met schilderen",
+      "no_colors": "Geen kleuren beschikbaar in deze categorie.",
+      "cta_message": "Klik op een kleur om de hexcode te kopiëren!"
+    }
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Getuigenis",
+    "title": "Wat spelers zeggen over Wplace.live",
+    "description": "Hoor van communityleden die hun Wplace.live-ervaring hebben verbeterd met onze tools.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Alex Rivera",
+        "label": "Digitale Artiest & Community Leider",
+        "description": "Wplace live Guide heeft de manier waarop ik samenwerkingspixelkunst benader veranderd. De automatiseringstools bespaarden me uren aan grote projecten en de communityfuncties hielpen me bij het organiseren van geweldige groepskunstwerken!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-1.png"
+        }
+      },
+      {
+        "title": "Maya Chen",
+        "label": "Gameontwikkelaar & Pixelkunst Enthousiasteling",
+        "description": "De afbeeldingenomzetter is ongelooflijk! Ik kan mijn concepten snel omzetten in pixelkunst voor Wplace.live. De kleurenpalettentools helpen de consistentie in al mijn projecten te behouden.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-2.png"
+        }
+      },
+      {
+        "title": "Jordan Smith",
+        "label": "Community Organisator",
+        "description": "Het beheren van grote samenwerkingsprojecten werd zoveel gemakkelijker met de Wplace live Guide. De planningstools en automatiseringsscripts helpen honderden bijdragers naadloos te coördineren.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-3.png"
+        }
+      },
+      {
+        "title": "Luna Park",
+        "label": "Kunststudent & Nieuwkomer",
+        "description": "Als iemand die nieuw is in pixelkunst, waren de tutorials en gidsen van onschatbare waarde. Ik ging van complete beginner naar bijdrager aan grote communityprojecten in slechts enkele weken!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-4.png"
+        }
+      },
+      {
+        "title": "Sam Wilson",
+        "label": "Professionele Artiest",
+        "description": "De canvasnavigatie en coördinatentools zijn game-changers voor precisiewerk. Ik kan gedetailleerde kunstwerken maken met een nauwkeurigheid die ik nooit voor mogelijk had gehouden op zo'n enorm canvas.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-5.png"
+        }
+      },
+      {
+        "title": "Zoe Martinez",
+        "label": "Creatief Directeur",
+        "description": "De communityprojectfuncties brachten ons team als nooit tevoren samen. We hebben enkele van onze beste samenwerkingswerken gecreëerd met behulp van de planning- en coördinatietools.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "Veelgestelde Vragen",
+    "title": "Veelgestelde Vragen over Wplace.live",
+    "description": "Alles wat u moet weten over het samenwerkingsplatform voor pixelkunst.",
+    "items": [
+      {
+        "title": "Wat is Wplace.live?",
+        "description": "Wplace.live is een samenwerkingsplatform voor pixelkunst waar gebruikers pixels kunnen plaatsen op een gedeeld digitaal canvas om samen kunstwerken te creëren. Het beschikt over een enorm canvas dat over een wereldkaart ligt, waar miljoenen gebruikers in realtime samenwerken."
+      },
+      {
+        "title": "Hoe doe ik mee?",
+        "description": "Bezoek eenvoudig wplace.live in uw webbrowser en begin met het plaatsen van pixels op het canvas. Geen registratie of speciale software vereist. Selecteer eerst een locatie op de kaart en zoom in tot een bepaald niveau, kies dan een beschikbare kleur en klik waar u wilt tekenen."
+      },
+      {
+        "title": "Is Wplace.live gratis te gebruiken?",
+        "description": "De meeste functies op Wplace.live zijn gratis te gebruiken, maar voor sommige pixelkleuren is betaling vereist om ze te ontgrendelen. U kunt betalen om toegang te krijgen tot meer kleuren en te genieten van een verbeterde ervaring met premiumfuncties."
+      },
+      {
+        "title": "Hoe schilder je sneller op Wplace.live?",
+        "description": "Houd SPATIE ingedrukt en beweeg de cursor over de kaart om sneller te schilderen. Deze techniek is essentieel voor grotere projecten en wanneer u snel meer oppervlakte moet bedekken."
+      },
+      {
+        "title": "Kan ik ongedaan maken of wissen wat ik heb getekend?",
+        "description": "Ja, u kunt de gum gebruiken om pixels te verwijderen. Nadat u de gum hebt geselecteerd, klikt u op de pixel die u wilt verwijderen. Voor sneller wissen kunt u ook SPATIE ingedrukt houden en de cursor over de kaart bewegen."
+      },
+      {
+        "title": "Wat is het Wplace.live-klassement?",
+        "description": "Wplace.live heeft een klassement dat spelers, allianties, landen en regio's rangschikt op basis van het aantal pixels dat ze hebben getekend. De ranglijsten kunnen worden bekeken voor verschillende periodes, zoals dagelijks, wekelijks, maandelijks en aller tijden."
+      },
+      {
+        "title": "Wat betekent de knop 'Zoom in om de pixels te zien'?",
+        "description": "Wplace.live gebruikt OpenStreetMap-zoomniveaus van 1-19. De knop 'Zoom in om de pixels te zien' springt naar zoomniveau 10. Onder niveau 10 is pixelkunst niet zichtbaar, maar boven niveau 10 kunt u het pixelkunstwerk zien dat over het canvas ligt."
+      },
+      {
+        "title": "Waarom zie ik serverfoutmeldingen?",
+        "description": "Foutmeldingen zoals 'Geen internettoegang' of 'servers zijn offline' verschijnen meestal wanneer Wplace.live te maken heeft met veel verkeer of tijdelijk onderhoud. Controleer eerst uw internetverbinding en wacht dan een paar minuten en ververs de pagina."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Ontdek Wplace.live Nu",
+    "description": "Duik in de samenwerkingswereld van Wplace.live met onze complete gids.",
+    "buttons": [
+      {
+        "title": "Bezoek Wplace.live",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Wplace live Guide",
+      "description": "Uw uitgebreide gids voor Wplace.live - het samenwerkingsplatform voor pixelkunst. Krijg toegang tot tools, tutorials, scripts en communityhulpmiddelen.",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Guide"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Wplace live Guide Alle rechten voorbehouden.",
+    "nav": {
+      "items": [
+        {
+          "title": "Aan de slag",
+          "children": [
+            {
+              "title": "Wat is Wplace.live",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "Hoe speel je Wplace.live",
+              "url": "/#benefit",
+              "target": "_self"
+            },
+            {
+              "title": "Geavanceerde Tips & Strategieën",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Regels",
+              "url": "/#rules",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Winkel",
+              "url": "/#store",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Kleurenpalet",
+              "url": "/#colors",
+              "target": "_self"
+            },
+            {
+              "title": "Word lid van de Wplace.live Community",
+              "url": "/#community",
+              "target": "_self"
+            },
+            {
+              "title": "Getuigenissen van spelers",
+              "url": "/#testimonial",
+              "target": "_self"
+            },
+            {
+              "title": "Veelgestelde vragen",
+              "url": "/#faq",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Statistieken",
+              "url": "/#stats",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Tools & Hulpmiddelen",
+          "children": [
+            {
+              "title": "Afbeelding naar Pixel Wplace",
+              "url": "/image-to-pixel-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Kleurenpalet",
+              "url": "/wplace-colors-palette",
+              "target": "_self"
+            },
+            {
+              "title": "Zoeken in Wplace",
+              "url": "/search-in-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Storingsdetectie",
+              "url": "/wplace-down-detector",
+              "target": "_self"
+            },
+            {
+              "title": "Blue Marble",
+              "url": "/blue-marble",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Lees Wplace.live meer",
+          "children": [
+            {
+              "title": "Is Wplace.live down?",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            },
+            {
+              "title": "How to Import Pixel Arts or Images into Wplace live",
+              "url": "/posts/how-to-import-pixel-arts-or-images-into-wplace-live",
+              "target": "_self"
+            },
+            {
+              "title": "How to Search Cities in Wplace live",
+              "url": "/posts/how-to-search-cities-in-wplace-live",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacybeleid",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Servicevoorwaarden",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

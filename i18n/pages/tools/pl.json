@@ -1,0 +1,99 @@
+{
+  "badge": "Wplace Tools - Obraz na Piksele",
+  "title": "Wplace Tools – Szybki konwerter obrazów na piksele dla Wplace",
+  "description": "Prześlij i natychmiast przekonwertuj swój obraz na sztukę pikselową za pomocą narzędzi Wplace. Szybkie przetwarzanie obrazu na piksele na urządzeniu, mapujące kolory na oficjalną paletę Wplace. Konwerter obrazu na piksele Wplace z regulowanym rozmiarem pikseli, wybór kolorów darmowych/premium, podgląd na żywo z informacją o kolorze po najechaniu i pobieranie PNG w oryginalnej rozdzielczości obrazu.",
+  "buttons": {
+    "browse_tools": "Przeglądaj narzędzia Wplace",
+    "join_community": "Dołącz do społeczności Wplace"
+  },
+  "converter": {
+    "title": "Wplace Tools - Konwerter obrazu na piksele",
+    "description": "Przekształć swój obraz w sztukę pikselową za pomocą narzędzi Wplace, korzystając z oficjalnego mapowania kolorów Wplace.",
+    "upload_label": "Prześlij obraz do konwersji na piksele",
+    "controls": {
+      "scale": "Skala",
+      "zoom": "Powiększenie",
+      "pixel_size": "Rozmiar piksela",
+      "saturation": "Nasycenie",
+      "remove_semi": "Usuń półprzezroczyste piksele"
+    },
+    "palettes": {
+      "title": "Palety kolorów Wplace Tools",
+      "free_title": "Kolory darmowe",
+      "free_select_all": "Zaznacz wszystkie kolory darmowe",
+      "free_unselect_all": "Odznacz wszystkie kolory darmowe",
+      "paid_title": "Kolory płatne (2000💧 każdy)",
+      "paid_select_all": "Zaznacz wszystkie kolory płatne",
+      "paid_unselect_all": "Odznacz wszystkie kolory płatne"
+    },
+    "actions": {
+      "download": "Pobierz PNG",
+      "copy": "Kopiuj do schowka",
+      "go_wplace": "Przejdź do Wplace",
+      "reset": "Resetuj"
+    },
+    "metrics": {
+      "render_time": "Czas renderowania"
+    },
+    "hover_tip": "Najedź, aby zobaczyć podgląd koloru i współrzędnych"
+  },
+  "cta": {
+    "title": "Gotów, aby malować na Wplace z Wplace Tools?",
+    "description": "Konwertuj obraz na piksele w kilka sekund za pomocą narzędzi Wplace, eksportuj idealne PNG z oficjalnymi kolorami i zacznij malować na mapie świata.",
+    "button": "Odwiedź Wplace.live"
+  },
+  "seo": {
+    "why": {
+      "title": "Dlaczego warto użyć Wplace Tools - narzędzia do konwersji obrazu na piksele?",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "Błyskawiczna konwersja obrazu na piksele na urządzeniu",
+          "description": "Renderowanie po stronie klienta z Wplace tools - bez przesyłania na serwer — zazwyczaj trwa milisekundy dla średnich obrazów."
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "Mapowanie na oficjalną paletę Wplace",
+          "description": "Każdy piksel jest mapowany na oficjalne kolory Wplace, darmowe i płatne, zapewniając 100% kompatybilność z Wplace."
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "Precyzyjne kontrolki Wplace Tools",
+          "description": "Dostosuj rozmiar piksela, nasycenie, skalę i powiększenie podglądu za pomocą narzędzi Wplace, aby uzyskać idealne wyniki konwersji na każdym urządzeniu."
+        },
+        {
+          "icon": "RiEyeLine",
+          "title": "Eksportuj w oryginalnej rozdzielczości",
+          "description": "Pobierz przezroczysty plik PNG w natywnym rozmiarze obrazu, aby uzyskać wyraźne malowanie w Wplace za pomocą narzędzi Wplace."
+        }
+      ]
+    },
+    "how": {
+      "title": "Jak korzystać z Wplace Tools - narzędzie obraz na piksel",
+      "steps": [
+        "Prześlij swój obraz do konwertera pikseli (zalecany PNG dla przezroczystości)",
+        "Wybierz darmowe/płatne kolory za pomocą narzędzi Wplace (włącz/wyłącz wybór w razie potrzeby)",
+        "Dostosuj rozmiar piksela, skalę i nasycenie za pomocą narzędzi Wplace, aż będzie wyglądać dobrze",
+        "Najedź kursorem na podgląd, aby sprawdzić kolor + współrzędne w konwerterze obraz-na-piksel",
+        "Pobierz PNG i zacznij malować na Wplace.live za pomocą narzędzi Wplace"
+      ]
+    },
+    "faq": {
+      "title": "Wplace Tools - FAQ obraz na piksel",
+      "items": [
+        {
+          "q": "Czy eksportowany PNG z Wplace Tools będzie zawierał tylko kolory Wplace?",
+          "a": "Tak. Narzędzia Wplace kwantyzują do wybranej przez Ciebie oficjalnej palety (darmowej/płatnej), zapewniając dokładne dopasowanie kolorów."
+        },
+        {
+          "q": "Dlaczego widzę puste/przezroczyste obszary w konwerterze obraz-na-piksel Wplace?",
+          "a": "Jeśli odznaczysz wszystkie kolory w narzędziach Wplace lub włączysz 'usuń półprzezroczyste piksele', niektóre obszary mogą pozostać przezroczyste celowo."
+        },
+        {
+          "q": "Jakie typy obrazów są obsługiwane przez Wplace Tools?",
+          "a": "Popularne formaty takie jak PNG/JPEG/GIF/BMP działają z Wplace Tools. PNG z przezroczystością jest zalecany dla najlepszych efektów."
+        }
+      ]
+    }
+  }
+}

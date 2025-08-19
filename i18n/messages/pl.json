@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "title": "Przewodnik Wplace.live - Narzędzia, Skrypty & Kompletne Wprowadzenie",
+    "description": "Kompletny przewodnik po wplace.live z pomocnymi narzędziami, rozszerzeniami przeglądarkowymi, skryptami automatyzacji i szczegółowym wprowadzeniem. Wzbogać swoje doświadczenie z pixel artem dzięki naszym kompleksowym zasobom.",
+    "keywords": "przewodnik wplace.live, narzędzia wplace, skrypty pixel art, rozszerzenia przeglądarkowe, narzędzia automatyzacji, wprowadzenie do wplace, zasoby pixel art"
+  },
+  "user": {
+    "sign_in": "Zaloguj się",
+    "sign_out": "Wyloguj się",
+    "credits": "Środki",
+    "api_keys": "Klucze API",
+    "my_orders": "Moje zamówienia",
+    "my_images": "Moje obrazy",
+    "user_center": "Centrum użytkownika",
+    "admin_system": "System administracyjny"
+  },
+  "sign_modal": {
+    "sign_in_title": "Zaloguj się",
+    "sign_in_description": "Zaloguj się na swoje konto",
+    "sign_up_title": "Zarejestruj się",
+    "sign_up_description": "Utwórz konto",
+    "email_title": "Email",
+    "email_placeholder": "Wpisz swój email",
+    "password_title": "Hasło",
+    "password_placeholder": "Wpisz swoje hasło",
+    "forgot_password": "Zapomniałeś hasła?",
+    "or": "Lub",
+    "continue": "Kontynuuj",
+    "no_account": "Nie masz konta?",
+    "email_sign_in": "Zaloguj się przez Email",
+    "google_sign_in": "Zaloguj się przez Google",
+    "github_sign_in": "Zaloguj się przez GitHub",
+    "close_title": "Zamknij",
+    "cancel_title": "Anuluj"
+  },
+  "my_orders": {
+    "title": "Moje zamówienia",
+    "description": "zamówienia opłacone przez Przewodnik Wplace.live.",
+    "no_orders": "Brak zamówień",
+    "tip": "",
+    "activate_order": "Aktywuj zamówienie",
+    "actived": "Aktywowane",
+    "join_discord": "Dołącz do Discorda Wplace",
+    "read_docs": "Przeczytaj Przewodnik Wplace",
+    "table": {
+      "order_no": "Numer zamówienia",
+      "email": "Email",
+      "product_name": "Nazwa produktu",
+      "amount": "Kwota",
+      "paid_at": "Data płatności",
+      "github_username": "Nazwa użytkownika GitHub",
+      "status": "Status"
+    }
+  },
+  "my_credits": {
+    "title": "Moje środki",
+    "left_tip": "pozostałe środki: {left_credits}",
+    "no_credits": "Brak historii środków",
+    "recharge": "Doładuj",
+    "table": {
+      "trans_no": "Nr transakcji",
+      "trans_type": "Typ transakcji",
+      "credits": "Środki",
+      "updated_at": "Data aktualizacji",
+      "status": "Status"
+    }
+  },
+  "blog": {
+    "title": "Blog Wplace",
+    "description": "Aktualności, zasoby i informacje o narzędziach i przewodnikach Wplace.live",
+    "read_more_text": "Czytaj więcej o Wplace"
+  },
+  "down-detect": {
+    "title": "Detektor awarii Wplace.live",
+    "services": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "maps": "Mapy",
+      "tiles": "Kafelki"
+    },
+    "status": {
+      "loading": "Ładowanie...",
+      "error": "Sprawdzenie statusu Wplace nie powiodło się, spróbuj ponownie za 5 minut",
+      "last_updated": "Ostatnia aktualizacja: {time}",
+      "failed_to_fetch": "Nie udało się pobrać statusu"
+    },
+    "latency": {
+      "milliseconds": "{value}ms",
+      "seconds": "{value}s"
+    }
+  }
+}

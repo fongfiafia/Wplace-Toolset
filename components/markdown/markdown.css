@@ -1,0 +1,9 @@
+.markdown {
+  li {
+    list-style-type: square;
+    word-break: break-word;
+  }
+
+  background-color: var(--background);
+  color: var(--foreground);
+}

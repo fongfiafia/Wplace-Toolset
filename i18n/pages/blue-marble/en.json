@@ -1,0 +1,167 @@
+{
+  "hero": {
+    "title": "How to Use Blue Marble - Wplace Plugin Guide",
+    "description": "Step-by-step tutorial to install and use Blue Marble userscript for template overlays, coordinates and pixel placement on wplace.live."
+  },
+  "overview": {
+    "title": "What is Blue Marble Plugin?",
+    "paragraphs": [
+      "Blue Marble is a popular wplace plugin (userscript) that enhances your wplace.live experience with template overlays, coordinate helpers and drawing assistance.",
+      "This Blue Marble tutorial covers installation and usage across major browsers and provides best practices for precise pixel art."
+    ]
+  },
+  "learn": {
+    "title": "What You'll Learn",
+    "items": [
+      "Blue Marble installation on Chrome, Firefox and Edge",
+      "How to use template management effectively",
+      "Coordinate system and advanced tips",
+      "Transparent pixels handling and settings"
+    ]
+  },
+  "installation": {
+    "title": "Blue Marble Installation Guide - Step by Step",
+    "browsers": [
+      {
+        "name": "Chrome",
+        "steps": [
+          {
+            "text": "Install TamperMonkey for Chrome",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall1.png",
+            "alt": "Install button"
+          },
+          {
+            "text": "Open Extension management",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall2.png"
+          },
+          {
+            "text": "Enable Developer Mode",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall3.png"
+          },
+          { "text": "Download BlueMarble.user.js from GitHub releases" },
+          {
+            "text": "Open TamperMonkey Dashboard",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall4.png"
+          },
+          {
+            "text": "Drag BlueMarble.user.js into dashboard",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall5.png"
+          },
+          {
+            "text": "Click Install",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall6.png"
+          },
+          {
+            "text": "Enable the script",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall7.png"
+          },
+          { "text": "Refresh wplace.live" }
+        ]
+      },
+      {
+        "name": "Edge",
+        "steps": [
+          {
+            "text": "Install TamperMonkey from Edge Add-ons",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerEdgeInstall1.png"
+          },
+          {
+            "text": "Open Extension management",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerEdgeInstall2.png"
+          },
+          { "text": "Download BlueMarble.user.js" },
+          {
+            "text": "Open TamperMonkey Dashboard",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerEdgeInstall4.png"
+          },
+          { "text": "Drag to install" },
+          { "text": "Refresh wplace.live" }
+        ]
+      },
+      {
+        "name": "Firefox",
+        "steps": [
+          {
+            "text": "Install TamperMonkey from AMO",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerFirefoxInstall1.png"
+          },
+          { "text": "Download BlueMarble.user.js" },
+          {
+            "text": "Open Dashboard",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerFirefoxInstall2.png"
+          },
+          {
+            "text": "Drag to install",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerFirefoxInstall3.png"
+          },
+          {
+            "text": "Click Install",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall6.png"
+          },
+          {
+            "text": "Enable and refresh wplace.live",
+            "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/ComputerChromeInstall7.png"
+          }
+        ]
+      }
+    ]
+  },
+  "template_instructions": {
+    "title": "Template Instructions",
+    "steps": [
+      {
+        "text": "Find the pixel of the top-left corner and fill Tl X/Y and Px X/Y",
+        "img": "https://raw.githubusercontent.com/SwingTheVine/Wplace-BlueMarble/main/docs/assets/TemplateCoordinates1.png",
+        "alt": "Find template coordinates"
+      },
+      { "text": "Upload a PNG or WEBP image" },
+      { "text": "Click Enable to display the template" }
+    ]
+  },
+  "template_settings": {
+    "title": "Template Settings",
+    "transparent_pixels": {
+      "title": "Transparent Pixels",
+      "description": "If a pixel should be the 'Transparent' color, set it to #deface in the template; truly transparent pixels are ignored."
+    },
+    "coordinates": {
+      "title": "Coordinates",
+      "description": "Wplace uses tile-relative coordinates. Use the on-canvas display (tile and pixel) for precise alignment."
+    }
+  },
+  "versioning": {
+    "title": "How Versioning Works",
+    "description": "Blue Marble follows Semantic Versioning (X.Y.Z).",
+    "bullets": [
+      "X: major (breaking changes or wplace updates)",
+      "Y: minor (stable fixes and non-breaking features)",
+      "Z: patch (development builds)"
+    ]
+  },
+  "licenses": {
+    "title": "Licenses",
+    "description": "Most of the userscript is licensed under MPL-2.0; the NASA 'Blue Marble' image is under CC0 1.0."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Is Blue Marble safe?",
+        "a": "Yes. The source code is available to review; it contains no malicious code."
+      },
+      {
+        "q": "Does Blue Marble auto-place pixels?",
+        "a": "No. It assists with overlays and coordinates while respecting wplace.live terms."
+      },
+      {
+        "q": "How to hide the overlay?",
+        "a": "Disable the userscript in TamperMonkey and refresh wplace.live."
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "How to Use Blue Marble – Complete Wplace Plugin Guide",
+    "meta_description": "Comprehensive Blue Marble tutorial for wplace.live: installation, template overlays, coordinates and pixel placement tips.",
+    "keywords": "Blue Marble, wplace plugin, wplace userscript, Blue Marble tutorial, template overlays, Wplace guide"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Wplace服务状态监测器",
+  "subtitle": "Wplace.live服务的实时运行状态监控面板",
+  "seo": {
+    "meta_title": "Wplace服务状态监测器 - Wplace.live实时状态监控 | Wplace.live是否宕机？",
+    "meta_description": "通过我们的Wplace服务监测器实时检查Wplace.live运行状态。监控Wplace前端、后端、地图及瓦片服务性能。获取系统健康状态与响应时间的即时更新。",
+    "keywords": "Wplace宕机检测,Wplace状态监控,Wplace服务监测,Wplace健康检查,Wplace系统状态,Wplace性能监控,Wplace在线率,Wplace.live宕机检测"
+  },
+  "how_it_works": {
+    "title": "监测原理",
+    "paragraphs": [
+      "本监测器每10分钟自动对Wplace.live服务进行健康检查",
+      "通过测量响应时间及多组件可用性验证，确保Wplace.live服务可靠性",
+      "当检测到异常时，状态指示灯将变色并显示相关错误信息"
+    ]
+  },
+  "what_we_monitor": {
+    "title": "监控项目",
+    "services": [
+      {
+        "name": "前端服务",
+        "description": "Wplace.live网页界面可访问性与性能监控"
+      },
+      {
+        "name": "后端服务",
+        "description": "Wplace.live API接口与数据处理能力监控"
+      },
+      {
+        "name": "地图服务",
+        "description": "Wplace.live地图渲染与地理数据服务监控"
+      },
+      {
+        "name": "瓦片服务",
+        "description": "Wplace.live地图瓦片分发与缓存系统监控"
+      }
+    ]
+  },
+  "faq": {
+    "title": "常见问题",
+    "items": [
+      {
+        "q": "状态指示灯颜色代表什么含义？",
+        "a": "绿色表示服务正常且响应良好，红色表示服务中断或延迟异常"
+      },
+      {
+        "q": "状态更新频率是多少？",
+        "a": "每10分钟自动检测一次，最近更新时间显示在监控器底部"
+      },
+      {
+        "q": "遇到服务中断该怎么办？",
+        "a": "请先检查您的网络连接，若问题持续可通过Wplace官方支持渠道反馈"
+      },
+      {
+        "q": "响应时间数据是否准确？",
+        "a": "响应时间基于监测服务器测量，实际体验可能因用户地理位置存在细微差异"
+      }
+    ]
+  },
+  "footer": {
+    "automated_by": "Wplace.live自动化服务监控系统",
+    "updates_frequency": "每10分钟更新状态数据",
+    "support_text": "遇到技术问题？",
+    "support_link_text": "联系技术支持"
+  }
+}

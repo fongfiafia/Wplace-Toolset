@@ -1,0 +1,104 @@
+{
+  "badge": "Wplace Tools - 画像からピクセルアートへ",
+  "title": "Wplace Tools – Wplace向け高速画像ピクセルアート変換ツール",
+  "description": "Wplaceツールで画像をアップロードし、瞬時にピクセルアートに変換。端末内で超高速処理、公式Wplaceパレットへの色マッピング。ピクセルサイズ調整可能、無料/有料カラー選択、ホバーで色情報をライブプレビュー、元画像解像度でPNGダウンロード可能。",
+  "buttons": {
+    "browse_tools": "Wplaceツール一覧",
+    "join_community": "Wplaceコミュニティに参加"
+  },
+  "converter": {
+    "title": "Wplace Tools - 画像ピクセル変換ツール",
+    "description": "公式Wplaceカラーマッピングを使用して画像をピクセルアートに変換",
+    "upload_label": "画像をアップロード",
+    "controls": {
+      "scale": "スケール",
+      "zoom": "ズーム",
+      "pixel_size": "ピクセルサイズ",
+      "saturation": "彩度",
+      "remove_semi": "半透明ピクセルを削除"
+    },
+    "palettes": {
+      "title": "Wplaceカラーパレット",
+      "free_title": "無料カラー",
+      "free_select_all": "全無料カラー選択",
+      "free_unselect_all": "全無料カラー解除",
+      "paid_title": "有料カラー（各2000💧）",
+      "paid_select_all": "全有料カラー選択",
+      "paid_unselect_all": "全有料カラー解除"
+    },
+    "actions": {
+      "download": "PNGダウンロード",
+      "copy": "クリップボードにコピー",
+      "go_wplace": "Wplaceへ移動",
+      "reset": "リセット"
+    },
+    "metrics": {
+      "render_time": "レンダリング時間"
+    },
+    "hover_tip": "色と座標をプレビュー（マウスオーバー）"
+  },
+  "cta": {
+    "title": "Wplace Toolsでピクセルアートを作成しましょう",
+    "description": "Wplaceツールで数秒で画像をピクセルアート化、公式カラーでPNG出力し、ワールドマップに描画開始。",
+    "button": "Wplace.liveを訪問"
+  },
+  "seo": {
+    "why": {
+      "title": "Wplace Tools画像ピクセル変換ツールの特長",
+      "items": [
+        {
+          "icon": "RiFlashlightLine",
+          "title": "超高速・端末内処理",
+          "description": "Wplaceツールはクライアントサイドレンダリングで、中サイズ画像でもミリ秒単位で変換可能。アップロード不要。"
+        },
+        {
+          "icon": "RiColorFilterLine",
+          "title": "公式Wplaceパレット準拠",
+          "description": "無料/有料カラー完全対応で、Wplaceとの100%互換性を保証します。"
+        },
+        {
+          "icon": "RiContrastDrop2Line",
+          "title": "精密調整機能",
+          "description": "ピクセルサイズ・彩度・スケール・ズームを細かく調整可能なWplaceツール。"
+        },
+        {
+          "icon": "RiEyeLine",
+          "title": "リアルタイムプレビュー",
+          "description": "出力前にキャンバス上の正確な色と座標を確認可能。"
+        },
+        {
+          "icon": "RiDownloadLine",
+          "title": "原画質出力",
+          "description": "透明PNGを元画像解像度でダウンロード可能。"
+        }
+      ]
+    },
+    "how": {
+      "title": "Wplaceツールの使い方 - Wplace画像からピクセルへのツール",
+      "steps": [
+        "画像をピクセルコンバーターにアップロードします（透過にはPNG推奨）",
+        "Wplaceツールで無料/有料の色を選択（必要に応じて選択/非選択を切り替え）",
+        "ピクセルサイズ、スケール、彩度をWplaceツールで調整して見た目を整える",
+        "プレビューにカーソルを合わせて、ピクセルコンバーターで色＋座標を確認",
+        "PNGをダウンロードし、Wplace.liveでWplaceツールを使ってペイント開始"
+      ]
+    },
+    "faq": {
+      "title": "Wplaceツール - 画像からピクセルへのFAQ",
+      "items": [
+        {
+          "q": "WplaceツールからエクスポートされたPNGはWplaceの色だけですか？",
+          "a": "はい。Wplaceツールは選択した公式パレット（無料/有料）に量子化し、正確な色一致を保証します。"
+        },
+        {
+          "q": "Wplace画像からピクセルへのコンバーターで空白/透過部分が見えるのはなぜですか？",
+          "a": "すべての色を非選択にするか「半透明ピクセルを削除」を有効にすると、一部の領域は設計上透過のままになります。"
+        },
+        {
+          "q": "Wplaceツールはどの画像タイプをサポートしていますか？",
+          "a": "PNG/JPEG/GIF/BMPなどの一般的な形式がWplaceツールで使用できます。透過PNGが最も推奨されます。"
+        }
+      ]
+    }
+  }
+}

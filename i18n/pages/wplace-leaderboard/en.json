@@ -1,0 +1,89 @@
+{
+  "title": "Wplace Leaderboard",
+  "description": "Track top performers across regions, countries, players, and alliances in Wplace. View rankings for today, week, month, and all-time periods.",
+  "seo": {
+    "meta_title": "Wplace Leaderboard - Top Regions, Countries, Players & Alliances Rankings",
+    "meta_description": "Discover the Wplace.live top-performing regions, countries, players, and alliances. With daily, weekly, monthly, and all-time rankings.",
+    "keywords": "wplace leaderboard, wplace rankings, wplace top players, wplace regions rank, wplace countries rank, wplace alliances"
+  },
+  "sections": {
+    "regions": {
+      "title": "Wplace Leaderboard Region Rank",
+      "periods": {
+        "today": "Today's Region Wplace Leaderboard",
+        "week": "Weekly Region Wplace Leaderboard",
+        "month": "Monthly Region Wplace Leaderboard",
+        "all_time": "All-Time Region Wplace Leaderboard"
+      }
+    },
+    "countries": {
+      "title": "Wplace Leaderboard Countries Rank",
+      "periods": {
+        "today": "Today's Country Wplace Leaderboard",
+        "week": "Weekly Country Wplace Leaderboard",
+        "month": "Monthly Country Wplace Leaderboard",
+        "all_time": "All-Time Country Wplace Leaderboard"
+      }
+    },
+    "players": {
+      "title": "Wplace Leaderboard Players Rank",
+      "periods": {
+        "today": "Today's Player Wplace Leaderboard",
+        "week": "Weekly Player Wplace Leaderboard",
+        "month": "Monthly Player Wplace Leaderboard",
+        "all_time": "All-Time Player Wplace Leaderboard"
+      }
+    },
+    "alliances": {
+      "title": "Wplace Leaderboard Alliances Rank",
+      "periods": {
+        "today": "Today's Alliance Wplace Leaderboard",
+        "week": "Weekly Alliance Wplace Leaderboard",
+        "month": "Monthly Alliance Wplace Leaderboard",
+        "all_time": "All-Time Alliance Wplace Leaderboard"
+      }
+    }
+  },
+  "loading_text": "Loading leaderboard data...",
+  "no_data_text": "Wplace.live service down",
+  "seo_section": {
+    "about": {
+      "badge": "About Wplace Leaderboard",
+      "title": "What is Wplace Leaderboard?",
+      "description": "Discover everything about Wplace leaderboard system, rankings, and how to climb the Wplace leaderboard ranks.",
+      "items": [
+        {
+          "title": "What is Wplace Leaderboard Ranking System?",
+          "description": "Wplace leaderboard is the official ranking system for Wplace.live, tracking pixel painting performance across regions, countries, players, and alliances. The Wplace leaderboard provides real-time insights into who's leading the Wplace community."
+        },
+        {
+          "title": "What is Wplace Leaderboard Data Source?",
+          "description": "Wplace leaderboard data comes directly from Wplace.live servers, ensuring accurate and up-to-date rankings. The Wplace leaderboard refreshes regularly to reflect the latest pixel painting activity on Wplace."
+        }
+      ]
+    },
+    "faq": {
+      "badge": "Wplace Leaderboard FAQ",
+      "title": "Frequently Asked Questions About Wplace Leaderboard",
+      "description": "Get answers to common questions about Wplace leaderboard rankings, features, and how to use the Wplace leaderboard system.",
+      "items": [
+        {
+          "question": "What is Wplace and how does the Wplace leaderboard work?",
+          "answer": "Wplace is a collaborative pixel art platform where users paint pixels on a shared canvas. The Wplace leaderboard ranks participants by their pixel painting activity, updating in real-time to show today's, weekly, monthly, and all-time Wplace champions."
+        },
+        {
+          "question": "What is tracked in the Wplace leaderboard rankings?",
+          "answer": "The Wplace leaderboard tracks pixels painted by regions, countries, individual players, and alliances. Each Wplace leaderboard category shows the top 10 performers with their exact pixel counts and current rankings on Wplace."
+        },
+        {
+          "question": "What is the difference between Wplace leaderboard periods?",
+          "answer": "Wplace leaderboard offers four time periods: Today shows current day Wplace activity, Week displays 7-day Wplace performance, Month tracks monthly Wplace leaders, and All-Time shows the greatest Wplace contributors ever."
+        },
+        {
+          "question": "What is the refresh feature in Wplace leaderboard?",
+          "answer": "The Wplace leaderboard refresh feature allows you to update rankings with the latest data from Wplace. Click refresh on any Wplace leaderboard section to get real-time updates of current Wplace activity and rankings."
+        }
+      ]
+    }
+  }
+}

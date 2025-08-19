@@ -1,0 +1,1061 @@
+{
+  "template": "wplace-live-guide",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Wplace live Rehberi",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Rehberi"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Wplace Araçları",
+          "url": "#",
+          "children": [
+            {
+              "title": "Wplace için Resimden Piksele Dönüştür",
+              "url": "/image-to-pixel-wplace"
+            },
+            {
+              "title": "Wplace'de Ara",
+              "url": "/search-in-wplace"
+            },
+            {
+              "title": "Wplace için Piksel Çizimi",
+              "url": "/pixel-drawing-wplace"
+            },
+            {
+              "title": "Wplace Çökme Tespiti",
+              "url": "/wplace-down-detector"
+            }
+          ]
+        },
+        {
+          "title": "Wplace Betikleri",
+          "children": [
+            {
+              "title": "Renk Paleti",
+              "url": "/wplace-colors-palette"
+            },
+            {
+              "title": "Mavi Mermer",
+              "url": "/blue-marble"
+            }
+          ]
+        },
+        {
+          "title": "Sanatı Paylaş",
+          "url": "#"
+        },
+        {
+          "title": "Sıralama Tablosu",
+          "url": "/wplace-leaderboard"
+        },
+        {
+          "title": "Blog",
+          "url": "/posts"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Wplace.live İçin Kapsamlı Rehberiniz - Araçlar, Kaynaklar ve Script'ler",
+    "highlight_text": "Kapsamlı Rehber",
+    "description": "Temel araçlar, tarayıcı uzantıları ve otomasyon script'leri içeren kapsamlı rehberimizle wplace.live'a hakim olun. Uzman dersleri, topluluk kaynakları ve çarpıcı piksel sanat eserleri oluşturmak için ihtiyacınız olan her şeyle bu ortak piksel sanat platformunun tüm potansiyelini ortaya çıkarın.",
+    "announcement": {
+      "label": "Ücretsiz",
+      "title": "🎨 Görselden Pikselleme Araçları",
+      "url": "/image-to-pixel-wplace"
+    },
+    "buttons": [
+      {
+        "title": "Wplace.live'e Ziyaret Edin",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "variant": "default",
+        "type": "main"
+      },
+      {
+        "title": "Resimden Piksele",
+        "url": "/image-to-pixel-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live En İyi Araçları"
+      },
+      {
+        "title": "Wplace'da Ara",
+        "url": "/search-in-wplace",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live En İyi Araçları"
+      },
+      {
+        "title": "Wplace için Piksel Çizimi",
+        "url": "/pixel-drawing-wplace",
+        "hedef": "_blank",
+        "varyant": "outline",
+        "type": "tools",
+        "name": "Wplace.live En İyi Araçları"
+      },
+      {
+        "title": "Wplace Bakıma Girmiş Mi Kontrol Et",
+        "url": "/wplace-down-detector",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "tools",
+        "name": "Wplace.live En İyi Araçları"
+      },
+      {
+        "title": "Renk Paleti",
+        "url": "/wplace-colors-palette",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live Overlay Eklentileri ve Betikleri"
+      },
+      {
+        "title": "Mavi Mermer",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "plugin",
+        "name": "Wplace.live Overlay Eklentileri ve Betikleri"
+      },
+      {
+        "title": "Wplace Haberleri",
+        "url": "/blue-marble",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live Haberleri ve Tartışmaları"
+      },
+      {
+        "title": "Wplace Sıralaması",
+        "url": "/wplace-leaderboard",
+        "target": "_blank",
+        "variant": "outline",
+        "type": "news",
+        "name": "Wplace.live Haberleri, Tartışmaları ve Bilgileri"
+      }
+    ],
+    "show_happy_users": false,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "Wplace.live nedir?",
+    "label": "Giriş",
+    "description": "Wplace.live, dünya haritası üzerinde her 30 saniyede bir piksel boya yerleştirmenize olanak tanıyan ortak bir piksel sanat web sitesidir. Bu yenilikçi platform, Reddit'in r/Place'inin ruhani bir devamı olarak hizmet eder ve etkileşimli bir dünya haritası üzerine yerleştirilmiş 4 trilyon piksellik devasa bir tuvale sahiptir.",
+    "image": {
+      "src": "https://www.youtube.com/watch?v=xOXtd-WzRxA"
+    },
+    "items": [
+      {
+        "title": "Gerçek Zamanlı İşbirliği",
+        "description": "Google Haritalar'ın işlevselliği ile MS Paint'i birleştiren kalıcı bir tuval üzerinde dünya çapında milyonlarca kullanıcıyla birlikte boyayın.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Stratejik Oyun Oynama",
+        "description": "30 pikselle başlayın, her 30 saniyede birini geri kazanın. Büyük ölçekli sanat eserleri yaratmak ve kreasyonlarınızı korumak için başkalarıyla işbirliği yapın.",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "Küresel Tuval",
+        "description": "Floransa'daki Hannibal alıntılarından Las Vegas'taki Fallout anıtlarına kadar dünyanın dört bir yanından sanat eserlerini keşfedin.",
+        "icon": "MdExplore"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Wplace.live Nasıl Oynanır?",
+    "label": "Nasıl Oynanır",
+    "description": "Ortak tuvalde piksel sanat yolculuğunuza başlamak için bu basit adımları izleyin.",
+    "items": [
+      {
+        "title": "Tuvale Erişin",
+        "description": "Tarayıcınızdan wplace.live'ı ziyaret edin - indirme gerekmez. Devasa 4 trilyon piksellik dünya haritası tuvalini keşfedin ve dünya çapındaki kullanıcıların harika sanat eserlerini görün.",
+        "icon": "MdPublic"
+      },
+      {
+        "title": "Kuralları Anlayın",
+        "description": "30 pikselle başlayın, her 30 saniyede birini yerleştirin. Daha fazla oynadıkça piksel havuzunuz genişler, ancak bekleme süresi sabit kalır. Stratejinizi dikkatlice planlayın!",
+        "icon": "MdTimer"
+      },
+      {
+        "title": "İşbirliği Yapın ve Yaratın",
+        "description": "Discord topluluklarına katılın, diğer sanatçılarla koordinasyon kurun ve büyük ölçekli projelere katılın. Harika ortak sanat eserleri oluşturmak için şablonlar ve otomasyon araçları kullanın.",
+        "icon": "MdGroups"
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "Wplace.live İpuçları ve Stratejileri",
+    "description": "Bu profesyonel ipuçlarıyla Wplace.live'a hakim olun ve piksel sanat oyununuzu geliştirin:",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Hızlı Çizim Tekniği",
+        "description": "Daha hızlı piksel çizmek için imlecinizi harita üzerinde hareket ettirirken boşluk çubuğunu basılı tutun. Bu teknik, daha büyük projeler ve sanat eserinizi savunmak için çok önemlidir."
+      },
+      {
+        "title": "Şablon Katmanları Kullanın",
+        "description": "Tuval üzerine şablonlar yerleştirmek için Blue Marble gibi tarayıcı uzantılarını yükleyin. Bu, hassas, karmaşık tasarımlar oluşturmaya ve ekip projelerini koordine etmeye yardımcı olur."
+      },
+      {
+        "title": "Stratejik Konumlandırma",
+        "description": "Konumları akıllıca seçin - popüler alanlar hızla üzerine boyanır. Kalıcı sanat için uzak yerleri düşünün veya koruma için topluluklarla koordinasyon kurun."
+      },
+      {
+        "title": "Topluluk Koordinasyonu",
+        "description": "Büyük ölçekli ortak projelere katılmak için Discord sunucularına ve Reddit topluluklarına katılın. Başarılı piksel savaşları için zamanlama ve ekip çalışması çok önemlidir!"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Wplace live Rehberi ile Oluşturulan Muhteşem Piksel Sanatı",
+    "description": "İnanılmaz ortak sanat eserlerini ve topluluk projelerini keşfedin.",
+    "items": [
+      {
+        "title": "Piksel Sanatı Başyapıtı",
+        "description": "Ortak Topluluk Sanatı",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Dijital Manzara",
+        "description": "Büyük Ölçekli Çevre Sanatı",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Karakter Galerisi",
+        "description": "Topluluk Karakter Kreasyonları",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Soyut Desenler",
+        "description": "Geometrik ve Soyut Sanat",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Logo Yeniden Yaratma",
+        "description": "Marka ve Logo Piksel Sanatı",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Oyun Anıtları",
+        "description": "Video Oyunu Karakter Sanatı",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Bayrak Mozaik",
+        "description": "Uluslararası Bayrak Gösterileri",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Meme Kültürü",
+        "description": "İnternet Meme Piksel Sanatı",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      },
+      {
+        "title": "Topluluk Etkinlikleri",
+        "description": "Özel Etkinlik Kutlamaları",
+        "url": "https://wplace.live",
+        "target": "_blank"
+      }
+    ]
+  },
+  "rules": {
+    "name": "rules",
+    "label": "Topluluk Kuralları",
+    "title": "Wplace.live Kuralları",
+    "description": "Tüm sanatçılar için pozitif ve yaratıcı bir ortam sağlamaya yardımcı olmak için bu topluluk kurallarına uyun.",
+    "items": [
+      {
+        "title": "Sanat eserlerinin üzerine rastgele boya yapmayın",
+        "description": "Sadece ortalığı karıştırmak için rastgele renkler veya desenler kullanarak diğer sanat eserlerinin üzerine boya yapmayın. Diğer sanatçıların çalışmalarına saygı gösterin.",
+        "icon": "RiBrushFill",
+        "label": "dont"
+      },
+      {
+        "title": "Uygunsuz içerik yok",
+        "description": "+18 veya nefret grubuyla ilgili resimlere izin verilmez. Tuvali aile dostu ve kapsayıcı tutun.",
+        "icon": "RiProhibitedLine",
+        "label": "dont"
+      },
+      {
+        "title": "Uygunsuz web sitesi referansları yok",
+        "description": "Piksel sanat kreasyonlarınızda uygunsuz web sitelerine veya zararlı içeriğe atıfta bulunmayın.",
+        "icon": "RiLinkUnlink",
+        "label": "dont"
+      },
+      {
+        "title": "Kişi başına bir hesap",
+        "description": "Birden fazla hesapla boya yapmayın. Herkes sadece kendi hesabını kullanmalıdır.",
+        "icon": "RiUserFill",
+        "label": "dont"
+      },
+      {
+        "title": "Otomatik botlar yok",
+        "description": "Bot kullanımı yasaktır. Tüm piksel yerleşimi gerçek kullanıcılar tarafından manuel olarak yapılmalıdır.",
+        "icon": "RiRobot2Line",
+        "label": "dont"
+      },
+      {
+        "title": "Kişisel bilgileri koruyun",
+        "description": "Diğer kullanıcıların kişisel bilgilerini ifşa etmek yasaktır. Gizliliğe ve anonimliğe saygı gösterin.",
+        "icon": "RiShieldUserLine",
+        "label": "dont"
+      },
+      {
+        "title": "Mevcut sanat eserlerini tamamlayın",
+        "description": "Diğer sanat eserlerinin üzerine boya yaparak onları tamamlamak veya yeni bir ortak çizim oluşturmak teşvik edilir ve buna izin verilir.",
+        "icon": "RiPaletteFill",
+        "label": "do"
+      },
+      {
+        "title": "Siyasi içerik griefing'ine izin verilir",
+        "description": "Siyasi parti bayrakları veya politikacı portrelerinin üzerine boyama, yaratıcı ifadenin bir parçası olarak kabul edilir ve buna izin verilir.",
+        "icon": "RiFlagFill",
+        "label": "do"
+      }
+    ]
+  },
+  "store": {
+    "name": "store",
+    "label": "Sanal Mağaza",
+    "title": "Wplace.live Mağazası: Droplets Para Birimi ve Piksel Sanatı Öğeleri",
+    "description": "Droplets sanal para birimi ile wplace.live mağaza sistemini keşfedin. Boya şarjları, profil resimleri, ülke bayrakları satın alın ve dünya haritası tuvalindeki piksel sanat deneyiminizi geliştirin.",
+    "buttons": [
+      {
+        "title": "Droplets Kazan"
+      },
+      {
+        "title": "Öğeler Mağazası"
+      },
+      {
+        "title": "Profil"
+      },
+      {
+        "title": "Ülke Bayrakları"
+      }
+    ],
+    "items": [
+      {
+        "title": "Piksel Boya",
+        "description": "Wplace.live dünya haritası tuvaline boyadığınız her piksel için 1 Droplet kazanın",
+        "icon": "RiBrushFill",
+        "label": "earning"
+      },
+      {
+        "title": "Seviye Atla",
+        "description": "Wplace.live'da her seviye atladığınızda 500 Droplets bonusu kazanın",
+        "icon": "RiTrophyFill",
+        "label": "earning"
+      },
+      {
+        "title": "Droplets Satın Al",
+        "description": "6 farklı fiyat kademesiyle (5-100 dolar) Droplets satın alın, ortalama 1 dolara 5000 Droplets, daha yüksek paketler bonus para birimi içerir",
+        "icon": "RiShoppingCartFill",
+        "label": "earning"
+      },
+      {
+        "title": "+5 Maks. Şarj",
+        "description": "Genişletilmiş piksel sanat oturumları için maksimum boya şarjı kapasitenizi artırın",
+        "icon": "RiBatteryChargeFill",
+        "label": "store"
+      },
+      {
+        "title": "+30 Boya Şarjı",
+        "description": "Wplace.live'da piksel sanatı oluşturmaya devam etmek için boya malzemelerinizi yeniden şarj edin",
+        "icon": "RiRefreshFill",
+        "label": "store"
+      },
+      {
+        "title": "Profil Resmi",
+        "description": "Wplace.live'da kendi özel 16x16 piksel avatarınızı yükleyin ve görüntüleyin.",
+        "icon": "RiUser3Fill",
+        "label": "profile"
+      },
+      {
+        "title": "Ülke Bayrağı",
+        "description": "Kullanıcı adınızın yanında ülkenizin bayrağını görüntüleyin ve satın aldığınız ülke bayrağıyla eşleşen bölgelerde piksel sanatı oluştururken boya şarjlarınızın %10'unu geri kazanın",
+        "icon": "RiFlagFill",
+        "label": "flag"
+      }
+    ],
+    "currency": {
+      "title": "Droplets Para Birimi",
+      "subtitle": "Wplace.live için Sanal Para Birimi",
+      "description": "Droplets, Wplace.live'daki ana sanal para birimidir ve eşya satın almak ve dünya haritası tuvalindeki piksel boyama deneyiminizi geliştirmek için kullanılır."
+    },
+    "pricing": {
+      "droplets_suffix": " Droplets",
+      "earning_prefix": "+",
+      "cost_prefix": ""
+    },
+    "messages": {
+      "no_items": "Bu kategoride henüz ürün bulunmamaktadır.",
+      "cta_message": "Droplets kazanmaya başlayın ve piksel sanat deneyiminizi geliştirin!"
+    }
+  },
+  "community": {
+    "name": "community",
+    "label": "Topluluk",
+    "title": "Wplace.live Topluluğuna Katılın",
+    "description": "Dünya çapında binlerce piksel sanatçısıyla bağlantı kurun. Yaratıcılığınızı paylaşın, yardım alın, hataları bildirin ve birden çok platformdaki topluluk etkinliklerine katılın.",
+    "items": [
+      {
+        "title": "Discord Sunucusu",
+        "description": "Gerçek zamanlı sohbet, yardım ve topluluk etkinlikleri için aktif Discord topluluğumuza katılın",
+        "icon": "RiDiscordFill",
+        "url": "https://discord.gg/nKyDX9JhMT",
+        "target": "_blank",
+        "label": "discord"
+      },
+      {
+        "title": "Reddit Topluluğu",
+        "description": "Tartışmalara göz atın, sanat eseri paylaşın ve subreddit'imizdeki en son haberlerden haberdar olun",
+        "icon": "RiRedditFill",
+        "url": "https://www.reddit.com/r/WplaceLive/",
+        "target": "_blank",
+        "label": "reddit"
+      },
+      {
+        "title": "Hata Raporları",
+        "description": "Wplace.live'ı herkes için geliştirmeye yardımcı olmak için hataları bildirin ve özellik isteyin",
+        "icon": "RiBugFill",
+        "url": "https://www.reddit.com/r/WplaceLive/comments/1lhzmmq/bug_reports_and_feature_requests/",
+        "target": "_blank",
+        "label": "feedback"
+      },
+      {
+        "title": "Instagram",
+        "description": "Görsel güncellemeler, öne çıkan sanat eserleri ve perde arkası içerikler için bizi takip edin",
+        "icon": "RiInstagramFill",
+        "url": "https://www.instagram.com/wplace.live/",
+        "target": "_blank",
+        "label": "instagram"
+      }
+    ],
+    "platforms": {
+      "discord": "Canlı Sohbet",
+      "reddit": "Tartışmalar",
+      "feedback": "Hata Raporları",
+      "instagram": "Görsel Güncellemeler",
+      "join_title": "Büyüyen Topluluğumuza Katılın",
+      "join_description": "Binlerce piksel sanatçısıyla bağlantı kurun, yaratıcılığınızı paylaşın, yardım alın ve topluluk etkinliklerine katılın. İster yeni başlayan ister uzman olun, herkes hoş karşılanır!",
+      "join_discord": "Discord'a Katıl",
+      "browse_reddit": "Reddit'e Göz At",
+      "cta_message": "En yaratıcı piksel sanat topluluğunun bir parçası olun!"
+    }
+  },
+  "colors": {
+    "name": "colors",
+    "label": "Wplace.live Renk Paleti",
+    "title": "Wplace.live Renk Paleti: Tüm Mevcut Renkler",
+    "description": "Wplace.live'da bulunan renklerin tam koleksiyonunu keşfedin. Ücretsiz renkler arasından seçim yapın veya Droplets para birimi ile premium seçeneklerin kilidini açın.",
+    "items": [
+      {
+        "title": "Siyah",
+        "description": "#000000",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Gri",
+        "description": "#3c3c3c",
+        "label": "free"
+      },
+      {
+        "title": "Gri",
+        "description": "#787878",
+        "label": "free"
+      },
+      {
+        "title": "Açık Gri",
+        "description": "#d2d2d2",
+        "label": "free"
+      },
+      {
+        "title": "Beyaz",
+        "description": "#ffffff",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Kırmızı",
+        "description": "#600018",
+        "label": "free"
+      },
+      {
+        "title": "Kırmızı",
+        "description": "#ed1c24",
+        "label": "free"
+      },
+      {
+        "title": "Turuncu",
+        "description": "#ff7f27",
+        "label": "free"
+      },
+      {
+        "title": "Altın",
+        "description": "#f6aa09",
+        "label": "free"
+      },
+      {
+        "title": "Sarı",
+        "description": "#f9dd3b",
+        "label": "free"
+      },
+      {
+        "title": "Açık Sarı",
+        "description": "#fffabc",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Yeşil",
+        "description": "#0eb968",
+        "label": "free"
+      },
+      {
+        "title": "Yeşil",
+        "description": "#13e67b",
+        "label": "free"
+      },
+      {
+        "title": "Açık Yeşil",
+        "description": "#87ff5e",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Camgöbeği",
+        "description": "#0c816e",
+        "label": "free"
+      },
+      {
+        "title": "Camgöbeği",
+        "description": "#10ae82",
+        "label": "free"
+      },
+      {
+        "title": "Açık Camgöbeği",
+        "description": "#13e1be",
+        "label": "free"
+      },
+      {
+        "title": "Mavi-Yeşil",
+        "description": "#60f7f2",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Mavi",
+        "description": "#28509e",
+        "label": "free"
+      },
+      {
+        "title": "Mavi",
+        "description": "#4093e4",
+        "label": "free"
+      },
+      {
+        "title": "İndigo",
+        "description": "#6b50f6",
+        "label": "free"
+      },
+      {
+        "title": "Açık İndigo",
+        "description": "#99b1fb",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Mor",
+        "description": "#780c99",
+        "label": "free"
+      },
+      {
+        "title": "Mor",
+        "description": "#aa38b9",
+        "label": "free"
+      },
+      {
+        "title": "Açık Mor",
+        "description": "#e09ff9",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Pembe",
+        "description": "#cb007a",
+        "label": "free"
+      },
+      {
+        "title": "Pembe",
+        "description": "#ec1f80",
+        "label": "free"
+      },
+      {
+        "title": "Açık Pembe",
+        "description": "#f38da9",
+        "label": "free"
+      },
+      {
+        "title": "Koyu Kahverengi",
+        "description": "#684634",
+        "label": "free"
+      },
+      {
+        "title": "Kahverengi",
+        "description": "#95682a",
+        "label": "free"
+      },
+      {
+        "title": "Bej",
+        "description": "#f8b277",
+        "label": "free"
+      },
+      {
+        "title": "Şeffaf",
+        "description": "transparent",
+        "label": "free"
+      },
+      {
+        "title": "Orta Gri",
+        "description": "#aaaaaa",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Kırmızı",
+        "description": "#a50e1e",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Kırmızı",
+        "description": "#fa8072",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Turuncu",
+        "description": "#e45c1a",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Sarı",
+        "description": "#9c8431",
+        "label": "paid"
+      },
+      {
+        "title": "Sarımsı Kahverengi",
+        "description": "#c5ad31",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Sarımsı Kahverengi",
+        "description": "#e8d45f",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Zeytin",
+        "description": "#4a6b3a",
+        "label": "paid"
+      },
+      {
+        "title": "Zeytin",
+        "description": "#5a944a",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Zeytin",
+        "description": "#84c573",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Mavi-Yeşil",
+        "description": "#0f799f",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Mavi-Yeşil",
+        "description": "#bbfaf2",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Mavi",
+        "description": "#7dc7ff",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu İndigo",
+        "description": "#4d31b8",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Deniz Mavisi",
+        "description": "#4a4284",
+        "label": "paid"
+      },
+      {
+        "title": "Deniz Mavisi",
+        "description": "#7a71c4",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Deniz Mavisi",
+        "description": "#b5aef1",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Şeftali",
+        "description": "#9b5249",
+        "label": "paid"
+      },
+      {
+        "title": "Şeftali",
+        "description": "#d18078",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Şeftali",
+        "description": "#fab6a4",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Kahverengi",
+        "description": "#dba463",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Ten Rengi",
+        "description": "#7b6352",
+        "label": "paid"
+      },
+      {
+        "title": "Ten Rengi",
+        "description": "#9c846b",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Ten Rengi",
+        "description": "#d6b594",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Bej",
+        "description": "#d18051",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Bej",
+        "description": "#ffc5a5",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Taş",
+        "description": "#6d643f",
+        "label": "paid"
+      },
+      {
+        "title": "Taş",
+        "description": "#948c6b",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Taş",
+        "description": "#cdc59e",
+        "label": "paid"
+      },
+      {
+        "title": "Koyu Slate",
+        "description": "#333941",
+        "label": "paid"
+      },
+      {
+        "title": "Slate",
+        "description": "#6d758d",
+        "label": "paid"
+      },
+      {
+        "title": "Açık Slate",
+        "description": "#b3b9d1",
+        "label": "paid"
+      }
+    ],
+    "colors": {
+      "free_tab": "Ücretsiz Renkler",
+      "paid_tab": "Premium Renkler",
+      "free_count": "ücretsiz renk",
+      "paid_count": "premium renk",
+      "free_title": "Ücretsiz Wplace.live Renkleri",
+      "free_description": "Ödeme yapmadan tüm kullanıcılara açıktır",
+      "paid_title": "Premium Wplace.live Renkleri",
+      "paid_description": "Gelişmiş yaratıcılık için Droplets para birimiyle kilidini açın",
+      "info_title": "Tam Renk Koleksiyonu",
+      "info_description": "Wplace.live'da bulunan tüm renk yelpazesini keşfedin. Temel ücretsiz renklerden premium seçeneklere kadar, piksel sanat başyapıtınız için mükemmel tonu bulun.",
+      "start_painting": "Boyamaya Başla",
+      "no_colors": "Bu kategoride renk bulunmamaktadır.",
+      "cta_message": "Hex kodunu kopyalamak için herhangi bir renge tıklayın!"
+    }
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Referans",
+    "title": "Oyuncular Wplace.live Hakkında Ne Diyor?",
+    "description": "Araçlarımızla Wplace.live deneyimlerini geliştiren topluluk üyelerinden duyun.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Alex Rivera",
+        "label": "Dijital Sanatçı ve Topluluk Lideri",
+        "description": "Wplace live Rehberi, ortak piksel sanatına yaklaşımımı değiştirdi. Otomasyon araçları, büyük projelerde bana saatler kazandırdı ve topluluk özellikleri, harika grup sanat eserleri düzenlememe yardımcı oldu!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-1.png"
+        }
+      },
+      {
+        "title": "Maya Chen",
+        "label": "Oyun Geliştirici ve Piksel Sanat Meraklısı",
+        "description": "Görsel dönüştürücü inanılmaz! Konseptlerimi Wplace.live için hızla piksel sanatına dönüştürebiliyorum. Renk paleti araçları, tüm projelerimde tutarlılığı korumama yardımcı oluyor.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-2.png"
+        }
+      },
+      {
+        "title": "Jordan Smith",
+        "label": "Topluluk Organizatörü",
+        "description": "Wplace live Rehberi ile büyük ortak projeleri yönetmek çok daha kolay hale geldi. Planlama araçları ve otomasyon script'leri, yüzlerce katılımcıyı sorunsuz bir şekilde koordine etmeye yardımcı oluyor.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-3.png"
+        }
+      },
+      {
+        "title": "Luna Park",
+        "label": "Sanat Öğrencisi ve Yeni Başlayan",
+        "description": "Piksel sanatına yeni başlayan biri olarak, eğitimler ve rehberler benim için çok değerliydi. Sadece birkaç hafta içinde tam bir acemiden büyük topluluk projelerine katkıda bulunan birine dönüştüm!",
+        "image": {
+          "src": "/imgs/users/pixel-artist-4.png"
+        }
+      },
+      {
+        "title": "Sam Wilson",
+        "label": "Profesyonel Sanatçı",
+        "description": "Tuval navigasyon ve koordinat araçları, hassas çalışmalar için oyunun kurallarını değiştiriyor. Bu kadar büyük bir tuvalde mümkün olduğunu düşünmediğim bir doğrulukla detaylı sanat eserleri oluşturabiliyorum.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-5.png"
+        }
+      },
+      {
+        "title": "Zoe Martinez",
+        "label": "Yaratıcı Yönetmen",
+        "description": "Topluluk projesi özellikleri, ekibimizi daha önce hiç olmadığı kadar bir araya getirdi. Planlama ve koordinasyon araçlarını kullanarak en iyi ortak çalışmalarımızdan bazılarını yarattık.",
+        "image": {
+          "src": "/imgs/users/pixel-artist-6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "SSS",
+    "title": "Wplace.live Hakkında Sıkça Sorulan Sorular",
+    "description": "Ortak piksel sanat platformu hakkında bilmeniz gereken her şey.",
+    "items": [
+      {
+        "title": "Wplace.live nedir?",
+        "description": "Wplace.live, kullanıcıların ortak bir dijital tuval üzerine piksel yerleştirerek birlikte sanat eseri oluşturabildikleri bir ortak piksel sanat platformudur. Milyonlarca kullanıcının gerçek zamanlı olarak işbirliği yaptığı, bir dünya haritası üzerine yerleştirilmiş devasa bir tuvale sahiptir."
+      },
+      {
+        "title": "Nasıl katılabilirim?",
+        "description": "Sadece web tarayıcınızdan wplace.live'ı ziyaret edin ve tuval üzerine piksel yerleştirmeye başlayın. Kayıt veya özel bir yazılım gerekmez. Önce haritada bir konum seçin ve belirli bir seviyeye yakınlaştırın, ardından mevcut bir rengi seçin ve çizmek istediğiniz yere tıklayın."
+      },
+      {
+        "title": "Wplace.live'ı kullanmak ücretsiz mi?",
+        "description": "Wplace.live'daki çoğu özellik ücretsizdir, ancak bazı piksel renklerinin kilidini açmak için ödeme yapılması gerekir. Daha fazla renge erişmek ve premium özelliklerle gelişmiş bir deneyimin keyfini çıkarmak için ödeme yapabilirsiniz."
+      },
+      {
+        "title": "Wplace.live'da nasıl daha hızlı boya yapılır?",
+        "description": "Daha hızlı boya yapmak için BOŞLUK tuşunu basılı tutun ve imlecinizi harita üzerinde hareket ettirin. Bu teknik, daha büyük projeler ve daha fazla alanı hızlı bir şekilde kaplamanız gerektiğinde çok önemlidir."
+      },
+      {
+        "title": "Çizdiklerimi geri alabilir veya silebilir miyim?",
+        "description": "Evet, pikselleri kaldırmak için silgi aracını kullanabilirsiniz. Silgiyi seçtikten sonra, silmek istediğiniz pikselin üzerine tıklayın. Daha hızlı silmek için BOŞLUK tuşunu basılı tutabilir ve imlecinizi harita üzerinde hareket ettirebilirsiniz."
+      },
+      {
+        "title": "Wplace.live liderlik tablosu nedir?",
+        "description": "Wplace.live, oyuncuları, ittifakları, ülkeleri ve bölgeleri çizdikleri piksel sayısına göre sıralayan bir liderlik tablosuna sahiptir. Sıralamalar, günlük, haftalık, aylık ve tüm zamanlar gibi farklı zaman dilimleri için görüntülenebilir."
+      },
+      {
+        "title": "'Pikselleri görmek için yakınlaştır' düğmesi ne anlama geliyor?",
+        "description": "Wplace.live, 1-19 arasındaki OpenStreetMap yakınlaştırma seviyelerini kullanır. 'Pikselleri görmek için yakınlaştır' düğmesi, yakınlaştırma seviyesi 10'a atlar. Seviye 10'un altında piksel sanatı görünmezken, seviye 10'un üzerinde tuvalin üzerine yerleştirilmiş piksel sanatını görebilirsiniz."
+      },
+      {
+        "title": "Neden sunucu hatası mesajları görüyorum?",
+        "description": "'İnternet erişimi yok' veya 'sunucular çevrimdışı' gibi hata mesajları, genellikle Wplace.live'ın yüksek trafik yükü veya geçici bakımla karşılaştığı durumlarda ortaya çıkar. Önce internet bağlantınızı kontrol edin, ardından birkaç dakika bekleyin ve sayfayı yenileyin."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Wplace.live'ı Hemen Şimdi Keşfedin",
+    "description": "Kapsamlı rehberimizle Wplace.live'ın ortak dünyasına dalın.",
+    "buttons": [
+      {
+        "title": "Wplace.live'ı Ziyaret Et",
+        "url": "https://wplace.live",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Wplace live Rehberi",
+      "description": "Wplace.live'a, yani ortak piksel sanat platformuna yönelik kapsamlı rehberiniz. Araçlara, eğitimlere, script'lere ve topluluk kaynaklarına erişin.",
+      "logo": {
+        "src": "https://youke1.picui.cn/s1/2025/08/13/689ca9ec838a9.png",
+        "alt": "Wplace live Rehberi"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Wplace live Guide Tüm hakları saklıdır.",
+    "nav": {
+      "items": [
+        {
+          "title": "Başlarken",
+          "children": [
+            {
+              "title": "Wplace.live nedir",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Nasıl Oynanır",
+              "url": "/#benefit",
+              "target": "_self"
+            },
+            {
+              "title": "Gelişmiş İpuçları ve Stratejiler",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Kuralları",
+              "url": "/#rules",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Mağazası",
+              "url": "/#store",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Renk Paleti",
+              "url": "/#colors",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Topluluğuna Katılın",
+              "url": "/#community",
+              "target": "_self"
+            },
+            {
+              "title": "Oyuncu Yorumları",
+              "url": "/#testimonial",
+              "target": "_self"
+            },
+            {
+              "title": "Sıkça Sorulan Sorular",
+              "url": "/#faq",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live İstatistikleri",
+              "url": "/#stats",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Araçlar ve Kaynaklar",
+          "children": [
+            {
+              "title": "Görselden Piksele Wplace",
+              "url": "/image-to-pixel-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace Renk Paleti",
+              "url": "/wplace-colors-palette",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace'de Ara",
+              "url": "/search-in-wplace",
+              "target": "_self"
+            },
+            {
+              "title": "Kesinti Tespiti",
+              "url": "/wplace-down-detector",
+              "target": "_self"
+            },
+            {
+              "title": "Mavi Mermer",
+              "url": "/blue-marble",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Wplace.live Hakkında Daha Fazla",
+          "children": [
+            {
+              "title": "Wplace.live Down mi?",
+              "url": "/posts/wplace-live-down",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Down mi?",
+              "url": "/posts/how-to-import-pixel-arts-or-images-into-wplace-live",
+              "target": "_self"
+            },
+            {
+              "title": "Wplace.live Down mi?",
+              "url": "/posts/how-to-search-cities-in-wplace-live",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Gizlilik Politikası",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Hizmet Şartları",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

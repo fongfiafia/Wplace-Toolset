@@ -1,0 +1,89 @@
+{
+  "description": "Verfolgen Sie die besten Leistungsfähigen in Wplace nach Regionen, Ländern, Spielern und Verbünden. Sehen Sie sich die Rankings für heute, die Woche, den Monat und alle Zeiten an.",
+  "loading_text": "Lade Ranglistendaten...",
+  "no_data_text": "Wplace.live-Service nicht erreichbar",
+  "sections": {
+    "alliances": {
+      "periods": {
+        "all_time": "All-Time Wplace Rangliste für Verbündete",
+        "month": "Monatliche Wplace Rangliste für Verbündete",
+        "today": "Heutige Wplace Rangliste für Verbündete",
+        "week": "Wöchentliche Wplace Rangliste für Verbündete"
+      },
+      "title": "Wplace Rangliste - Verbündete-Rang"
+    },
+    "countries": {
+      "periods": {
+        "all_time": "All-Time Wplace Rangliste für Länder",
+        "month": "Monatliche Wplace Rangliste für Länder",
+        "today": "Heutige Wplace Rangliste für Länder",
+        "week": "Wöchentliche Wplace Rangliste für Länder"
+      },
+      "title": "Wplace Rangliste - Länder-Rang"
+    },
+    "players": {
+      "periods": {
+        "all_time": "All-Time Wplace Rangliste für Spieler",
+        "month": "Monatliche Wplace Rangliste für Spieler",
+        "today": "Heutige Wplace Rangliste für Spieler",
+        "week": "Wöchentliche Wplace Rangliste für Spieler"
+      },
+      "title": "Wplace Rangliste - Spieler-Rang"
+    },
+    "regions": {
+      "periods": {
+        "all_time": "All-Time Wplace Rangliste für Regionen",
+        "month": "Monatliche Wplace Rangliste für Regionen",
+        "today": "Heutige Wplace Rangliste für Regionen",
+        "week": "Wöchentliche Wplace Rangliste für Regionen"
+      },
+      "title": "Wplace Rangliste - Regions-Rang"
+    }
+  },
+  "seo": {
+    "keywords": "Wplace Rangliste, Wplace Rankings, Wplace Top-Spieler, Wplace Regions-Rang, Wplace Länder-Rang, Wplace Verbündete",
+    "meta_description": "Entdecken Sie die am besten abschneidenden Regionen, Länder, Spieler und Verbündete auf Wplace.live. Mit täglichen, wöchentlichen, monatlichen und All-Time-Rankings.",
+    "meta_title": "Wplace Rangliste - Top-Regionen, Länder, Spieler & Verbündete"
+  },
+  "seo_section": {
+    "about": {
+      "badge": "Über die Wplace Rangliste",
+      "description": "Entdecken Sie alles über das Wplace Ranglistsystem, die Rankings und wie Sie in der Wplace Rangliste aufsteigen können.",
+      "items": [
+        {
+          "description": "Die Wplace Rangliste ist das offizielle Rankingsystem für Wplace.live, das die Pixelmalleistungen nach Regionen, Ländern, Spielern und Verbünden verfolgt. Die Wplace Rangliste bietet Echtzeit-Einblicke in diejenigen, die die Wplace-Community an der Spitze führen.",
+          "title": "Was ist das Wplace Ranglistsystem?"
+        },
+        {
+          "description": "Die Daten der Wplace Rangliste stammen direkt von den Wplace.live-Servern, was genaue und aktuellste Rankings gewährleistet. Die Wplace Rangliste wird regelmäßig aktualisiert, um die neuesten Pixelmalaktivitäten auf Wplace widerzuspiegeln.",
+          "title": "Was ist die Datenquelle der Wplace Rangliste?"
+        }
+      ],
+      "title": "Was ist die Wplace Rangliste?"
+    },
+    "faq": {
+      "badge": "Wplace Rangliste - FAQ",
+      "description": "Rufen Sie Antworten auf häufig gestellte Fragen zur Wplace Rangliste, zu ihren Funktionen und zur Verwendung des Wplace Ranglistsystems ab.",
+      "items": [
+        {
+          "answer": "Wplace ist eine kollaborative Pixelkunstplattform, auf der Benutzer Pixel auf einer gemeinsamen Leinwand malen. Die Wplace Rangliste ordnet die Teilnehmer nach ihrer Pixelmalaktivität ein und aktualisiert sich in Echtzeit, um die heutigen, wöchentlichen, monatlichen und All-Time-Champions von Wplace anzuzeigen.",
+          "question": "Was ist Wplace und wie funktioniert die Wplace Rangliste?"
+        },
+        {
+          "answer": "Die Wplace Rangliste verfolgt die von Regionen, Ländern, einzelnen Spielern und Verbünden gemalten Pixel. Jede Kategorie der Wplace Rangliste zeigt die Top-10-Leistungsfähigen mit ihren genauen Pixelzahlen und ihrer aktuellen Platzierung auf Wplace.",
+          "question": "Was wird in den Wplace Ranglisten verfolgt?"
+        },
+        {
+          "answer": "Die Wplace Rangliste bietet vier Zeiträume: \"Heute\" zeigt die aktuelle Wplace-Aktivität des Tages, \"Woche\" zeigt die sieben-tägige Leistung auf Wplace, \"Monat\" verfolgt die monatlichen Wplace-Spitzenreiter und \"All-Time\" zeigt die größten Wplace-Beitragenden aller Zeiten.",
+          "question": "Was ist der Unterschied zwischen den Zeiträumen der Wplace Rangliste?"
+        },
+        {
+          "answer": "Die Aktualisierungsfunktion der Wplace Rangliste ermöglicht es Ihnen, die Rankings mit den neuesten Daten von Wplace zu aktualisieren. Klicken Sie auf \"Aktualisieren\" in einem beliebigen Abschnitt der Wplace Rangliste, um Echtzeit-Updates der aktuellen Wplace-Aktivität und der Rankings zu erhalten.",
+          "question": "Was ist die Aktualisierungsfunktion in der Wplace Rangliste?"
+        }
+      ],
+      "title": "Häufig gestellte Fragen zur Wplace Rangliste"
+    }
+  },
+  "title": "Wplace Rangliste"
+}
